@@ -17,6 +17,12 @@
 
 **Sutrava** fundamentally transforms the software requirement gathering lifecycle by autonomously extracting, classifying, and structuring requirements from unrefined communication channels. Whether dealing with email correspondence, Slack interactions, Jira tickets, or meeting transcripts, Sutrava distills unstructured data into actionable, structured Software Requirement Specification (SRS) documentation.
 
+## Graphical Abstract
+
+<div align="center">
+  <img src="Graphical%20Abstract.jpeg" alt="SUTRAVA Graphical Abstract" width="100%" />
+</div>
+
 ## Key Features
 
 - **AI-Powered NLP Pipeline**: 
