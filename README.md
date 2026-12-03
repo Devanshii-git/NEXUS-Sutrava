@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Sutrava_Frontend/public/sutrava-logo.png" alt="Sutrava Logo" width="140" />
+  <img src="Sutrava_Frontend/public/sutrava-logo.svg" alt="Sutrava Logo" width="140" />
   <h1>Sutrava</h1>
   <p><strong>Built By Team NEXUS</strong></p>
   <p><em>An AI-Driven System for Automated Requirements Engineering from Unstructured Stakeholder Communication.</em></p>
