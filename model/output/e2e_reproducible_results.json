@@ -1,0 +1,387 @@
+{
+  "metadata": {
+    "title": "Software Requirements Specification",
+    "generated_at": "2026-12-13T15:09:42.263148",
+    "total_requirements": 6,
+    "total_clusters": 6
+  },
+  "requirement_groups": [
+    {
+      "group_id": "REQ-004",
+      "group_name": "Critical Legal Compliance Issue",
+      "priority": "HIGH",
+      "summary": "This is a critical legal compliance issue.",
+      "silhouette_score": 0.0,
+      "explanation": "Cluster 'Critical Legal Compliance Issue' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: HIGH.",
+      "requirements": [
+        {
+          "sentence": "This is a critical legal compliance issue.",
+          "confidence": 0.5333,
+          "priority": "HIGH",
+          "priority_score": 10,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'critical' (+3)",
+            "High business value detected: 'legal' (+3)",
+            "User pain point identified showing negative sentiment: 'issue' (+4)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Business-critical feature: compliance",
+              "Urgency signal: 'critical'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": "critical legal compliance issue",
+            "all_features": [
+              "critical legal compliance issue"
+            ],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "The system shall critical legal compliance issue."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [
+              "critical legal compliance issue"
+            ],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-005",
+      "group_name": "Cluster 5",
+      "priority": "MEDIUM",
+      "summary": "it is unresponsive during peak hours and customers are complaining.",
+      "silhouette_score": 0.0,
+      "explanation": "Cluster 'Cluster 5' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "it is unresponsive during peak hours and customers are complaining.",
+          "confidence": 0.5579,
+          "priority": "MEDIUM",
+          "priority_score": 8,
+          "priority_reasons": [
+            "User pain point identified showing negative sentiment: 'complaining, unresponsive' (+4)",
+            "High risk impact word detected: 'unresponsive' (+4)",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.82,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Urgency signal: 'complain'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": true,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "non-functional",
+          "structured": {
+            "actor": "and",
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [
+              "during peak hours"
+            ],
+            "priority_indicator": null,
+            "canonical_statement": "and shall during peak hours."
+          },
+          "entities": {
+            "actors": [
+              "and",
+              "customers"
+            ],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [
+              "during peak hours"
+            ],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-001",
+      "group_name": "Login Page",
+      "priority": "MEDIUM",
+      "summary": "As an admin, I urgently need the login page to load under 2 seconds.",
+      "silhouette_score": 0.0,
+      "explanation": "Cluster 'Login Page' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need the login page to load under 2 seconds.",
+          "confidence": 0.556,
+          "priority": "MEDIUM",
+          "priority_score": 3,
+          "priority_reasons": [
+            "Contains critical time constraints: 'under 2 seconds' (+2)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: login; Moderate mandatory language: 'need'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.92,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: login",
+              "Moderate mandatory language: 'need'",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": false,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "non-functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": "login page",
+            "all_features": [
+              "login page"
+            ],
+            "quality_attribute": null,
+            "constraints": [
+              "under 2 seconds"
+            ],
+            "priority_indicator": null,
+            "canonical_statement": "The system shall login page under 2 seconds."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [
+              "login page"
+            ],
+            "quality_attributes": [],
+            "constraints": [
+              "under 2 seconds"
+            ],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-002",
+      "group_name": "Blocking Us Revenue",
+      "priority": "MEDIUM",
+      "summary": "This is blocking the release and will cost us revenue.",
+      "silhouette_score": 0.0,
+      "explanation": "Cluster 'Blocking Us Revenue' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "This is blocking the release and will cost us revenue.",
+          "confidence": 0.5553,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "High business value detected: 'revenue' (+3)",
+            "High importance due to mandatory requirement ('will') (+1)"
+          ],
+          "domain_overrides": {
+            "final_priority": "MEDIUM",
+            "confidence": 0.87,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Failure/blocking scenario: 'blocking the'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": true,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": "release",
+            "action": "blocking",
+            "feature": "us revenue",
+            "all_features": [
+              "us revenue"
+            ],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "release shall blocking us revenue."
+          },
+          "entities": {
+            "actors": [
+              "release"
+            ],
+            "actions": [
+              "blocking",
+              "cost"
+            ],
+            "features": [
+              "us revenue"
+            ],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-003",
+      "group_name": "Encrypt User Data",
+      "priority": "LOW",
+      "summary": "The system must encrypt user data at rest.",
+      "silhouette_score": 0.0,
+      "explanation": "Cluster 'Encrypt User Data' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: LOW.",
+      "requirements": [
+        {
+          "sentence": "The system must encrypt user data at rest.",
+          "confidence": 0.6973,
+          "priority": "LOW",
+          "priority_score": 1,
+          "priority_reasons": [
+            "High importance due to mandatory requirement ('must') (+1)"
+          ],
+          "domain_overrides": {
+            "final_priority": "LOW",
+            "confidence": 0.72,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Strong mandatory language: 'must'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": false,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "non-functional",
+          "structured": {
+            "actor": "system",
+            "action": "encrypt",
+            "feature": "user data",
+            "all_features": [
+              "user data"
+            ],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "system shall encrypt user data."
+          },
+          "entities": {
+            "actors": [
+              "The system"
+            ],
+            "actions": [
+              "encrypt"
+            ],
+            "features": [
+              "user data"
+            ],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-006",
+      "group_name": "Add Dark Mode",
+      "priority": "LOW",
+      "summary": "Add dark mode to the settings panel.",
+      "silhouette_score": 0.0,
+      "explanation": "Cluster 'Add Dark Mode' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: LOW.",
+      "requirements": [
+        {
+          "sentence": "Add dark mode to the settings panel.",
+          "confidence": 0.5419,
+          "priority": "LOW",
+          "priority_score": 0,
+          "priority_reasons": [
+            "Cosmetic/trivial change: 'dark mode'"
+          ],
+          "domain_overrides": {
+            "final_priority": "LOW",
+            "confidence": 0.82,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Cosmetic/trivial change: 'dark mode'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": false,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": true
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": "Add",
+            "feature": "dark mode",
+            "all_features": [
+              "dark mode"
+            ],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "The system shall Add dark mode."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [
+              "Add"
+            ],
+            "features": [
+              "dark mode"
+            ],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    }
+  ]
+}

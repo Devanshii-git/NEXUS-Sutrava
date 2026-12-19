@@ -1,0 +1,101 @@
+sentence,true_label,pred_label,prob_not_requirement,prob_requirement
+The system shall send a confirmation email after registration.,1,1,0.32812201976776123,0.6718779802322388
+Hope you are doing well.,0,0,0.5493595600128174,0.4506404399871826
+Users must be able to change their profile picture.,1,1,0.32434946298599243,0.6756505370140076
+See the attached meeting minutes.,0,0,0.5330829620361328,0.4669170379638672
+The platform should support dark mode.,1,1,0.32995790243148804,0.670042097568512
+Can we reschedule the call?,0,0,0.5445511043071747,0.4554488956928253
+API responses must include pagination metadata.,1,1,0.30043095350265503,0.699569046497345
+Happy birthday!,0,0,0.5679856538772583,0.4320143461227417
+The application must validate email format on signup.,1,1,0.3081551194190979,0.6918448805809021
+I will be late today.,0,0,0.5376302599906921,0.46236974000930786
+Users should be able to bookmark favorite items.,1,1,0.33965176343917847,0.6603482365608215
+Please share the drive link.,0,0,0.5202954709529877,0.47970452904701233
+The system must generate monthly usage reports.,1,1,0.30997246503829956,0.6900275349617004
+Let's discuss this offline.,0,0,0.5490723252296448,0.4509276747703552
+Password complexity rules must be enforced.,1,1,0.33854758739471436,0.6614524126052856
+The printer is out of paper.,0,1,0.45426756143569946,0.5457324385643005
+The system should support bulk data import via CSV.,1,1,0.2981652021408081,0.7018347978591919
+Anyone up for coffee?,0,0,0.5764385461807251,0.4235614538192749
+Real-time collaboration features must be available in the editor.,1,1,0.3138812780380249,0.6861187219619751
+Reminder to submit your hours.,0,0,0.5083147883415222,0.4916852116584778
+Let's catch up over the phone.,0,0,0.556576669216156,0.443423330783844
+The weather has been really nice lately.,0,0,0.5351090729236603,0.4648909270763397
+I forgot my umbrella at the office.,0,0,0.5416128635406494,0.4583871364593506
+I think I left my charger at your place.,0,0,0.5442052185535431,0.4557947814464569
+The traffic this morning was awful.,0,0,0.5158213376998901,0.48417866230010986
+Can we push our meeting to next week?,0,0,0.5557121634483337,0.44428783655166626
+Tooling does not honor no snapshot updates flags,1,1,0.41760116815567017,0.5823988318443298
+global autoRefresh logic does not work as expected,1,1,0.4399426579475403,0.5600573420524597
+Use modular OSGi dependencies,1,1,0.44977760314941406,0.5502223968505859
+Run with embedded JVM if present,1,1,0.4401743412017822,0.5598256587982178
+StringIndexOutOfBoundsException in ShellTable,1,1,0.47407037019729614,0.5259296298027039
+Documentation to add headers to the wrap deployer missing escape character,1,1,0.4056773781776428,0.5943226218223572
+Let's grab a coffee before the meeting.,0,0,0.5459083914756775,0.4540916085243225
+Add feature:list-bundle command,1,1,0.4318743944168091,0.5681256055831909
+Just checking in to see how you're doing.,0,0,0.5506802201271057,0.4493197798728943
+Update Active MQ in version 4.2.3,1,1,0.4627484679222107,0.5372515320777893
+shell:alias command not found in Apache Karaf 4.4.1,1,1,0.46044254302978516,0.5395574569702148
+"When rmiServerHost is 127.0.0.1, RMIServerImpl_Stub still uses hostname's IP",1,1,0.4422314763069153,0.5577685236930847
+I'm thinking about repainting the living room.,0,0,0.5242941677570343,0.4757058322429657
+Karaf client often hangs when executing multiple operations from the command line,1,1,0.40188926458358765,0.5981107354164124
+"Sorry, I missed your call earlier.",0,0,0.5651374757289886,0.43486252427101135
+My flight got delayed by two hours.,0,0,0.5196689665317535,0.48033103346824646
+Congrats on the new job!,0,0,0.5585324168205261,0.4414675831794739
+Upgrade maven-enforcer-plugin to 3.4.1,1,1,0.4608255624771118,0.5391744375228882
+Create feature for Spring Security 5.7.3,1,1,0.4502398371696472,0.5497601628303528
+How to get any configuration within the job context of a org.apache.karaf.scheduler.Job,1,1,0.4421970248222351,0.5578029751777649
+Let's grab lunch sometime this week.,0,0,0.5565959215164185,0.44340407848358154
+Thanks again for the ride yesterday.,0,0,0.5701564848423004,0.4298435151576996
+Add () notation to include feature in stage phase of boot features,1,1,0.38791489601135254,0.6120851039886475
+Assembly Mojo parameter translatedUrls is unusable,1,1,0.43364691734313965,0.5663530826568604
+Upgrade to Felix FileInstall 3.7.2,1,1,0.49123698472976685,0.5087630152702332
+Upgrade to Pax Web 7.3.25,1,1,0.4959281086921692,0.5040718913078308
+Karaf file monitoring doesn't seem to work inside a docker container,1,1,0.4551495313644409,0.5448504686355591
+Upgrade to Hibernate 5.6.7.Final,1,0,0.5000487267971039,0.4999512732028961
+bin/client fails with SSHD IllegalArgumentException,1,1,0.4374611973762512,0.5625388026237488
+The garden is finally starting to bloom.,0,0,0.5079919695854187,0.4920080304145813
+Karaf does not stop when stop command issued,1,1,0.4481040835380554,0.5518959164619446
+Have a safe drive home.,0,0,0.5427852869033813,0.45721471309661865
+The new cafe downtown has amazing pastries.,0,0,0.5347804129123688,0.4652195870876312
+The kids had a great time at the park.,0,0,0.5325861871242523,0.4674138128757477
+Hope you feel better soon.,0,0,0.5537308752536774,0.44626912474632263
+InstanceTest should use random generated instance name,1,1,0.3403283357620239,0.6596716642379761
+Console should use karaf.history instead of karaf41.history file name,1,1,0.3483889102935791,0.6516110897064209
+Are we still on for dinner tonight?,0,0,0.5765145719051361,0.4234854280948639
+Docker image apache/karaf:4.3.8 improperly built,1,1,0.46612221002578735,0.5338777899742126
+Upgrade to Felix WebConsole 4.6.2,1,1,0.4896661639213562,0.5103338360786438
+JDK11+: we should use full lib path when patch-module,1,1,0.40315181016921997,0.59684818983078
+I can't believe how fast this year is going.,0,0,0.5337021350860596,0.46629786491394043
+Great seeing you at the reunion.,0,0,0.5801044404506683,0.41989555954933167
+Karaf 4.3.1 Security Manager Log errors,1,1,0.4402649402618408,0.5597350597381592
+I'll send you the photos later tonight.,0,0,0.5305907130241394,0.4694092869758606
+It was so good catching up with you.,0,0,0.5564959347248077,0.44350406527519226
+The neighbors are having a barbecue this weekend.,0,0,0.5215002298355103,0.47849977016448975
+Completer should get a reference to the command with setted values,1,1,0.349551796913147,0.650448203086853
+I'll be out of office on Friday.,0,0,0.5246627628803253,0.4753372371196747
+Thanks for the birthday wishes everyone.,0,0,0.5508044362068176,0.4491955637931824
+I'll swing by after my appointment.,0,0,0.5195470154285431,0.4804529845714569
+Let me know if you need anything.,0,0,0.5371661186218262,0.46283388137817383
+Upgrade to easymock 5.0.1,1,1,0.4900050759315491,0.5099949240684509
+ref in marshal element not allowed,1,1,0.48303908109664917,0.5169609189033508
+Looking forward to the weekend.,0,0,0.566281646490097,0.43371835350990295
+Upgrade to Pax Web 7.3.29 / Jetty 9.4.52,1,1,0.4955947995185852,0.5044052004814148
+Upgrade to maven-dependency-tree 3.2.1,1,1,0.4725608825683594,0.5274391174316406
+Upgrade to dropwizard 4.2.7,1,1,0.4878106713294983,0.5121893286705017
+KARAF-6887 Dropped support for JAVA_MAX_MEM,1,1,0.4602663516998291,0.5397336483001709
+The concert tickets sold out fast.,0,0,0.5233286917209625,0.4766713082790375
+JsonConfigInstaller is continuously updating configurations,1,1,0.45259833335876465,0.5474016666412354
+The bakery down the street smells amazing.,0,0,0.5429960191249847,0.45700398087501526
+Remove unsupported jre.properties,1,1,0.4265294671058655,0.5734705328941345
+Can you forward me that email?,0,0,0.5528593957424164,0.4471406042575836
+Upgrade to Pax JDBC 1.5.4,1,1,0.4859660267829895,0.5140339732170105
+The movie was better than I expected.,0,0,0.5299456119537354,0.47005438804626465
+Add jdk19 section in jre.properties,1,1,0.46732383966445923,0.5326761603355408
+Did you catch the game last night?,0,0,0.5703034698963165,0.42969653010368347
+I need to pick up some groceries after work.,0,0,0.5204577445983887,0.47954225540161133
+Add configuration option to expire LDAP cache entries,1,1,0.3911188244819641,0.6088811755180359
+Thanks so much for your help earlier.,0,0,0.5745276808738708,0.42547231912612915
+Do you want coffee or tea?,0,0,0.5529014468193054,0.4470985531806946
+Let's plan a trip for the holidays.,0,0,0.5469233393669128,0.45307666063308716
+Hope your trip goes smoothly.,0,0,0.5335119068622589,0.4664880931377411

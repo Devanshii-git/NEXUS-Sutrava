@@ -1,0 +1,3778 @@
+[
+  {
+    "group_id": "REQ-024",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "When We Are Adding The Management Feature Available",
+    "sentence": "I believe when we are adding the management feature as bootFeatures this error log comes.",
+    "clf_confidence": 0.5651,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall when we are adding the management feature.",
+    "actors": "",
+    "actions": "",
+    "features": "when we are adding the management feature",
+    "reasons": "User pain point identified showing negative sentiment: 'error' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I believe when we are adding the management feature as bootFeatures this error log comes.",
+      "confidence": 0.5651,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "when we are adding the management feature",
+        "all_features": [
+          "when we are adding the management feature"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall when we are adding the management feature."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "when we are adding the management feature"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-024",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "When We Are Adding The Management Feature Available",
+    "sentence": "and further logs has entry persistence.xml appears like this: I believe dataSource is not available and hence this error is coming.",
+    "clf_confidence": 0.5619,
+    "priority": "HIGH",
+    "priority_score": 5,
+    "canonical_statement": "The system shall with available requirements.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'error' (+4) ; Specifies essential quality attributes: 'available' (+1)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "and further logs has entry persistence.xml appears like this: I believe dataSource is not available and hence this error is coming.",
+      "confidence": 0.5619,
+      "priority": "HIGH",
+      "priority_score": 5,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Specifies essential quality attributes: 'available' (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": "available",
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall with available requirements."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [
+          "available"
+        ],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-029",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Update 3Pp So",
+    "sentence": "Not tested any other 4.3 versions.",
+    "clf_confidence": 0.5231,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Not tested any other 4.3 versions.",
+      "confidence": 0.5231,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-029",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Update 3Pp So",
+    "sentence": "Until 11.0.12 it was working fine.",
+    "clf_confidence": 0.5191,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Until 11.0.12 it was working fine.",
+      "confidence": 0.5191,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-035",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Jdk 20 Available",
+    "sentence": "This error log is observed especially in java 11.0.13.",
+    "clf_confidence": 0.5604,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'error' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "This error log is observed especially in java 11.0.13.",
+      "confidence": 0.5604,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-035",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Jdk 20 Available",
+    "sentence": "I believe OpenJDK removed the sun.rmi.registry package from JDK.",
+    "clf_confidence": 0.5287,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I believe OpenJDK removed the sun.rmi.registry package from JDK.",
+      "confidence": 0.5287,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-035",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Jdk 20 Available",
+    "sentence": "JDK 1.8.",
+    "clf_confidence": 0.5168,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "JDK 1.8.",
+      "confidence": 0.5168,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-041",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Reproduced By",
+    "sentence": "Karaf client ssh idleTimeout not working.",
+    "clf_confidence": 0.5346,
+    "priority": "MEDIUM",
+    "priority_score": 0,
+    "canonical_statement": "client shall.",
+    "actors": "client",
+    "actions": "",
+    "features": "",
+    "reasons": "Failure/blocking scenario: 'not working' ; Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Karaf client ssh idleTimeout not working.",
+      "confidence": 0.5346,
+      "priority": "MEDIUM",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Failure/blocking scenario: 'not working'",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.81,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Failure/blocking scenario: 'not working'",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": "client",
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "client shall."
+      },
+      "entities": {
+        "actors": [
+          "client"
+        ],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-041",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Reproduced By",
+    "sentence": "Karaf client idle timeout doesn't work if longer than 60s (default for heart beat).",
+    "clf_confidence": 0.586,
+    "priority": "HIGH",
+    "priority_score": 8,
+    "canonical_statement": "The system shall if longer than 60s (default for heart beat.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'timeout' (+4) ; High risk impact word detected: 'timeout' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Karaf client idle timeout doesn't work if longer than 60s (default for heart beat).",
+      "confidence": 0.586,
+      "priority": "HIGH",
+      "priority_score": 8,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'timeout' (+4)",
+        "High risk impact word detected: 'timeout' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Failure/blocking scenario: 'doesn't work'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [
+          "if longer than 60s (default for heart beat"
+        ],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall if longer than 60s (default for heart beat."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [
+          "if longer than 60s (default for heart beat"
+        ],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-041",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Reproduced By",
+    "sentence": "This can be reproduced by: # Downloading vanilla karaf # Changing idle timeout in \"org.apache.karaf.shell.cfg\" to \"sshIdleTimeout = 90000\" # Start karaf with ./bin/karaf # Start client in separate terminal with ./bin/client Suspicion is that the bug was introduced here: Last tested and working version for me was 4.3.1.",
+    "clf_confidence": 0.5491,
+    "priority": "HIGH",
+    "priority_score": 8,
+    "canonical_statement": "The system shall reproduced.",
+    "actors": "",
+    "actions": "",
+    "features": "reproduced by",
+    "reasons": "User pain point identified showing negative sentiment: 'bug, timeout' (+4) ; High risk impact word detected: 'timeout' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "This can be reproduced by: # Downloading vanilla karaf # Changing idle timeout in \"org.apache.karaf.shell.cfg\" to \"sshIdleTimeout = 90000\" # Start karaf with ./bin/karaf # Start client in separate terminal with ./bin/client Suspicion is that the bug was introduced here: Last tested and working version for me was 4.3.1.",
+      "confidence": 0.5491,
+      "priority": "HIGH",
+      "priority_score": 8,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'bug, timeout' (+4)",
+        "High risk impact word detected: 'timeout' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "reproduced",
+        "all_features": [
+          "reproduced"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall reproduced."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "reproduced by"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-041",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Reproduced By",
+    "sentence": "I changed the configuration in etc/org.apache.karaf.shell.cfg with: Launching bin/client, after 10 seconds, the client is disconnected as exptected.",
+    "clf_confidence": 0.5718,
+    "priority": "LOW",
+    "priority_score": 1,
+    "canonical_statement": "The system shall configuration after 10 seconds.",
+    "actors": "",
+    "actions": "",
+    "features": "configuration",
+    "reasons": "Repeatedly requested feature ('configuration' mentioned in 28/646 items) (+1)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I changed the configuration in etc/org.apache.karaf.shell.cfg with: Launching bin/client, after 10 seconds, the client is disconnected as exptected.",
+      "confidence": 0.5718,
+      "priority": "LOW",
+      "priority_score": 1,
+      "priority_reasons": [
+        "Repeatedly requested feature ('configuration' mentioned in 28/646 items) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "configuration",
+        "all_features": [
+          "configuration"
+        ],
+        "quality_attribute": null,
+        "constraints": [
+          "after 10 seconds"
+        ],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall configuration after 10 seconds."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "configuration"
+        ],
+        "quality_attributes": [],
+        "constraints": [
+          "after 10 seconds"
+        ],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-041",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Reproduced By",
+    "sentence": "All required parameters are passed through configuration (like username, password, schema etc..) IMPORTANT: As I am upgrading from Apache Karaf 4.2.9 to 4.2.14 (and to 4.2.15 tomorrow), I have observed that in 4.2.9 JdbcEnvironmentInitiator > initiateService() was getting called twice, where connection was getting established in 2nd iteration.",
+    "clf_confidence": 0.5874,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: password ; Strong mandatory language: 'required' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "All required parameters are passed through configuration (like username, password, schema etc..) IMPORTANT: As I am upgrading from Apache Karaf 4.2.9 to 4.2.14 (and to 4.2.15 tomorrow), I have observed that in 4.2.9 JdbcEnvironmentInitiator > initiateService() was getting called twice, where connection was getting established in 2nd iteration.",
+      "confidence": 0.5874,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: password",
+        "Strong mandatory language: 'required'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: password",
+          "Strong mandatory language: 'required'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": true,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-043",
+    "issue_key": "KARAF-7365",
+    "jira_type": "Task",
+    "jira_priority": "Major",
+    "cluster_name": "Project Available",
+    "sentence": "Security scans on our software that uses Apache Karaf 4.3.6 showed CVE-2016-0956 related to Apache Sling commons johnzon This latest version of Karaf uses 1.2.6 version of sling while the latest available is 1.2.14.",
+    "clf_confidence": 0.554,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall while the.",
+    "actors": "",
+    "actions": "",
+    "features": "while the",
+    "reasons": "Business-critical feature: CVE-2016-0956 ; Failure/blocking scenario: 'CVE-2016-0956' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Security scans on our software that uses Apache Karaf 4.3.6 showed CVE-2016-0956 related to Apache Sling commons johnzon This latest version of Karaf uses 1.2.6 version of sling while the latest available is 1.2.14.",
+      "confidence": 0.554,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: CVE-2016-0956",
+        "Failure/blocking scenario: 'CVE-2016-0956'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: CVE-2016-0956",
+          "Failure/blocking scenario: 'CVE-2016-0956'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "while the",
+        "all_features": [
+          "while the"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall while the."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "while the"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-043",
+    "issue_key": "KARAF-7710",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Project Available",
+    "sentence": "Karaf 4.4.3 uses BouncyCastle 1.70 which is vulnerable to CVE-2023-33201.",
+    "clf_confidence": 0.5681,
+    "priority": "HIGH",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'vulnerable' (+4) ; Arbitration override to HIGH: Business-critical feature: vulnerable, CVE-2023-33201; Failure/blocking scenario: 'CVE-2023-33201'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Karaf 4.4.3 uses BouncyCastle 1.70 which is vulnerable to CVE-2023-33201.",
+      "confidence": 0.5681,
+      "priority": "HIGH",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'vulnerable' (+4)",
+        "Arbitration override to HIGH: Business-critical feature: vulnerable, CVE-2023-33201; Failure/blocking scenario: 'CVE-2023-33201'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: vulnerable, CVE-2023-33201",
+          "Failure/blocking scenario: 'CVE-2023-33201'",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-043",
+    "issue_key": "KARAF-7223",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Project Available",
+    "sentence": "We are using Apache Karaf 4.3.2 in our project and our security scans report CVE-2021-26291 ( on our package because Karaf by default packs maven 3.6.x.",
+    "clf_confidence": 0.5495,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "Apache shall using.",
+    "actors": "Apache",
+    "actions": "using",
+    "features": "",
+    "reasons": "Business-critical feature: CVE-2021-26291 ; Failure/blocking scenario: 'CVE-2021-26291' ; Cluster consistency: 7/11 siblings have higher priority \u2014 consider alignment ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "We are using Apache Karaf 4.3.2 in our project and our security scans report CVE-2021-26291 ( on our package because Karaf by default packs maven 3.6.x.",
+      "confidence": 0.5495,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: CVE-2021-26291",
+        "Failure/blocking scenario: 'CVE-2021-26291'",
+        "Cluster consistency: 7/11 siblings have higher priority \u2014 consider alignment",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: CVE-2021-26291",
+          "Failure/blocking scenario: 'CVE-2021-26291'",
+          "Cluster consistency: 7/11 siblings have higher priority \u2014 consider alignment",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": "Apache",
+        "action": "using",
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "Apache shall using."
+      },
+      "entities": {
+        "actors": [
+          "Apache"
+        ],
+        "actions": [
+          "using"
+        ],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-043",
+    "issue_key": "KARAF-7737",
+    "jira_type": "Task",
+    "jira_priority": "Minor",
+    "cluster_name": "Project Available",
+    "sentence": "Our security scanners flag CVE-2023-24988 on this because the karaf.webconsole uses vulnerable commons-fileupload 1.4 There is new version of this fileupload which is clear from the CVE.",
+    "clf_confidence": 0.5608,
+    "priority": "HIGH",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'vulnerable' (+4) ; Arbitration override to HIGH: Business-critical feature: vulnerable, CVE-2023-24988; Failure/blocking scenario: 'CVE-2023-24988'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Our security scanners flag CVE-2023-24988 on this because the karaf.webconsole uses vulnerable commons-fileupload 1.4 There is new version of this fileupload which is clear from the CVE.",
+      "confidence": 0.5608,
+      "priority": "HIGH",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'vulnerable' (+4)",
+        "Arbitration override to HIGH: Business-critical feature: vulnerable, CVE-2023-24988; Failure/blocking scenario: 'CVE-2023-24988'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: vulnerable, CVE-2023-24988",
+          "Failure/blocking scenario: 'CVE-2023-24988'",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-043",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Project Available",
+    "sentence": "Apache Karaf 4.2.14 is bundled with hibernate-core 5.4.32.Final version.",
+    "clf_confidence": 0.5516,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Cluster consistency: 8/11 siblings have higher priority \u2014 consider alignment",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Apache Karaf 4.2.14 is bundled with hibernate-core 5.4.32.Final version.",
+      "confidence": 0.5516,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Cluster consistency: 8/11 siblings have higher priority \u2014 consider alignment"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.58,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Cluster consistency: 8/11 siblings have higher priority \u2014 consider alignment"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-044",
+    "issue_key": "KARAF-7753",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Additional Dependencies Clear",
+    "sentence": "I have an issue with ecdsa on Karaf 4.4.4 but not with the same trace.",
+    "clf_confidence": 0.5347,
+    "priority": "HIGH",
+    "priority_score": 5,
+    "canonical_statement": "The system shall issue.",
+    "actors": "",
+    "actions": "",
+    "features": "issue",
+    "reasons": "User pain point identified showing negative sentiment: 'issue' (+4) ; Repeatedly requested feature ('issue' mentioned in 26/646 items) (+1)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I have an issue with ecdsa on Karaf 4.4.4 but not with the same trace.",
+      "confidence": 0.5347,
+      "priority": "HIGH",
+      "priority_score": 5,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)",
+        "Repeatedly requested feature ('issue' mentioned in 26/646 items) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "issue",
+        "all_features": [
+          "issue"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall issue."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "issue"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-044",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Additional Dependencies Clear",
+    "sentence": "I just tried with Karaf 4.5.0-SNAPSHOT (built on main ).",
+    "clf_confidence": 0.5228,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I just tried with Karaf 4.5.0-SNAPSHOT (built on main ).",
+      "confidence": 0.5228,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-044",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Additional Dependencies Clear",
+    "sentence": "From the karaf end, you might need to add the package or handle the class differently.",
+    "clf_confidence": 0.5939,
+    "priority": "LOW",
+    "priority_score": 1,
+    "canonical_statement": "The system shall add package or handle the class.",
+    "actors": "",
+    "actions": "add",
+    "features": "package or handle the class",
+    "reasons": "High importance due to mandatory requirement ('need') (+1)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "From the karaf end, you might need to add the package or handle the class differently.",
+      "confidence": 0.5939,
+      "priority": "LOW",
+      "priority_score": 1,
+      "priority_reasons": [
+        "High importance due to mandatory requirement ('need') (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.67,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Moderate mandatory language: 'need'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": true,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": "add",
+        "feature": "package or handle the class",
+        "all_features": [
+          "package or handle the class"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall add package or handle the class."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [
+          "add"
+        ],
+        "features": [
+          "package or handle the class"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-044",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Additional Dependencies Clear",
+    "sentence": "Issue persists in karaf 4.2.15 with aries-jpa version 2.7.3.",
+    "clf_confidence": 0.5542,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'issue' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Issue persists in karaf 4.2.15 with aries-jpa version 2.7.3.",
+      "confidence": 0.5542,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-044",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Additional Dependencies Clear",
+    "sentence": "Hi I just checked with the JpaExample from Karaf 4.2.x and it works without problem.",
+    "clf_confidence": 0.5136,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'problem' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Hi I just checked with the JpaExample from Karaf 4.2.x and it works without problem.",
+      "confidence": 0.5136,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'problem' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-002",
+    "issue_key": "KARAF-7223",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Upgrade Upgrade",
+    "sentence": "Upgrade maven artifacts to mitigate CVE-2021-26291.",
+    "clf_confidence": 0.5536,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall Upgrade maven artifacts.",
+    "actors": "",
+    "actions": "Upgrade",
+    "features": "maven artifacts",
+    "reasons": "Business-critical feature: CVE-2021-26291 ; Failure/blocking scenario: 'CVE-2021-26291' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Upgrade maven artifacts to mitigate CVE-2021-26291.",
+      "confidence": 0.5536,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: CVE-2021-26291",
+        "Failure/blocking scenario: 'CVE-2021-26291'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: CVE-2021-26291",
+          "Failure/blocking scenario: 'CVE-2021-26291'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": "Upgrade",
+        "feature": "maven artifacts",
+        "all_features": [
+          "maven artifacts"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Upgrade maven artifacts."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [
+          "Upgrade"
+        ],
+        "features": [
+          "maven artifacts"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-002",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Upgrade Upgrade",
+    "sentence": "Can you share the pom.xml you are using to create the distribution ?",
+    "clf_confidence": 0.5137,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall share pom.xml.",
+    "actors": "",
+    "actions": "share",
+    "features": "pom.xml",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Can you share the pom.xml you are using to create the distribution ?",
+      "confidence": 0.5137,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": "share",
+        "feature": "pom.xml",
+        "all_features": [
+          "pom.xml"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall share pom.xml."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [
+          "share"
+        ],
+        "features": [
+          "pom.xml"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-019",
+    "issue_key": "KARAF-7679",
+    "jira_type": "Improvement",
+    "jira_priority": "Major",
+    "cluster_name": "Using Upgrade",
+    "sentence": "Please upgrade to Apache Commons FileUpload 1.5, because of CVE-2023-24998.",
+    "clf_confidence": 0.5175,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: CVE-2023-24998 ; Failure/blocking scenario: 'CVE-2023-24998' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Please upgrade to Apache Commons FileUpload 1.5, because of CVE-2023-24998.",
+      "confidence": 0.5175,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: CVE-2023-24998",
+        "Failure/blocking scenario: 'CVE-2023-24998'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: CVE-2023-24998",
+          "Failure/blocking scenario: 'CVE-2023-24998'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-034",
+    "issue_key": "KARAF-7110",
+    "jira_type": "Bug",
+    "jira_priority": "Blocker",
+    "cluster_name": "Fix Warnings",
+    "sentence": "Configuration: Java Version: JDK 11 Karaf Version: 4.3.1 etc/system properties is configured as follows: java.security.policy==${karaf.etc}/all.policy org.osgi.framework.security=osgi When using Equinox as framework I get this error: ERROR [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=108, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1] java.security.AccessControlException: access denied (\"java.lang.RuntimePermission\" \"getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG\") When using Felix as framework I get this one: [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=31, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1]java.security.AccessControlException: access denied (\"java.lang.RuntimePermission\" \"getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG\") at java.security.AccessControlContext.checkPermission(AccessControlContext.java:472) [?:?] Please note, that such configuration is well working with Karaf 4.1.0 and I get this error when upgrading to Karaf 4.3.1.",
+    "clf_confidence": 0.5794,
+    "priority": "HIGH",
+    "priority_score": 4,
+    "canonical_statement": "The system shall When using Equinox as framework I get, When using Felix as framework I get this one, when upgrading to Karaf 4.3.1.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'error, problem' (+4) ; Arbitration override to HIGH: Business-critical feature: accesscontrolexception; Failure/blocking scenario: 'AccessControlException'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Configuration: Java Version: JDK 11 Karaf Version: 4.3.1 etc/system properties is configured as follows: java.security.policy==${karaf.etc}/all.policy org.osgi.framework.security=osgi When using Equinox as framework I get this error: ERROR [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=108, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1] java.security.AccessControlException: access denied (\"java.lang.RuntimePermission\" \"getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG\") When using Felix as framework I get this one: [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=31, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1]java.security.AccessControlException: access denied (\"java.lang.RuntimePermission\" \"getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG\") at java.security.AccessControlContext.checkPermission(AccessControlContext.java:472) [?:?] Please note, that such configuration is well working with Karaf 4.1.0 and I get this error when upgrading to Karaf 4.3.1.",
+      "confidence": 0.5794,
+      "priority": "HIGH",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'error, problem' (+4)",
+        "Arbitration override to HIGH: Business-critical feature: accesscontrolexception; Failure/blocking scenario: 'AccessControlException'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: accesscontrolexception",
+          "Failure/blocking scenario: 'AccessControlException'",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [
+          "When using Equinox as framework I get",
+          "When using Felix as framework I get this one",
+          "when upgrading to Karaf 4.3.1"
+        ],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall When using Equinox as framework I get, When using Felix as framework I get this one, when upgrading to Karaf 4.3.1."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [
+          "When using Equinox as framework I get",
+          "When using Felix as framework I get this one",
+          "when upgrading to Karaf 4.3.1."
+        ],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-034",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Fix Warnings",
+    "sentence": "karaf version - 4.3.5 and 4.3.6 java version - openjdk 11.0.13 - (2021-10-19).",
+    "clf_confidence": 0.53,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "karaf version - 4.3.5 and 4.3.6 java version - openjdk 11.0.13 - (2021-10-19).",
+      "confidence": 0.53,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-036",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Execute Use Of It",
+    "sentence": "Hibernate Core 5.4.32.Final issue resulting in no database connection.",
+    "clf_confidence": 0.5608,
+    "priority": "HIGH",
+    "priority_score": 4,
+    "canonical_statement": "The system shall Core.",
+    "actors": "",
+    "actions": "",
+    "features": "Core",
+    "reasons": "User pain point identified showing negative sentiment: 'issue' (+4) ; Arbitration override to HIGH: Business-critical feature: database; Failure/blocking scenario: 'no database connection'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Hibernate Core 5.4.32.Final issue resulting in no database connection.",
+      "confidence": 0.5608,
+      "priority": "HIGH",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)",
+        "Arbitration override to HIGH: Business-critical feature: database; Failure/blocking scenario: 'no database connection'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: database",
+          "Failure/blocking scenario: 'no database connection'",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "Core",
+        "all_features": [
+          "Core"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Core."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "Core"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-036",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Execute Use Of It",
+    "sentence": "But there seems some issue in fetching the database connection.",
+    "clf_confidence": 0.5235,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'issue' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "But there seems some issue in fetching the database connection.",
+      "confidence": 0.5235,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Business-critical feature: database"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-036",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Execute Use Of It",
+    "sentence": "In 4.2.14, there is just one invocation and database connection is not established.",
+    "clf_confidence": 0.5775,
+    "priority": "MEDIUM",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: database ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "In 4.2.14, there is just one invocation and database connection is not established.",
+      "confidence": 0.5775,
+      "priority": "MEDIUM",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: database",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: database",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-036",
+    "issue_key": "KARAF-7356",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Execute Use Of It",
+    "sentence": "Don't you have a connection issue (network or permission) to connect to your SQL server ?",
+    "clf_confidence": 0.5404,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall connection issue (network.",
+    "actors": "",
+    "actions": "",
+    "features": "connection issue (network",
+    "reasons": "User pain point identified showing negative sentiment: 'issue' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Don't you have a connection issue (network or permission) to connect to your SQL server ?",
+      "confidence": 0.5404,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Business-critical feature: permission"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "connection issue (network",
+        "all_features": [
+          "connection issue (network"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall connection issue (network."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "connection issue (network"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-042",
+    "issue_key": "KARAF-7393",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Exception",
+    "sentence": "Exception with 4.3.6 - Renci.SshNet.Common.SshAuthenticationException: Permission denied (password).",
+    "clf_confidence": 0.5561,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: password, permission ; Failure/blocking scenario: 'Permission denied' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Exception with 4.3.6 - Renci.SshNet.Common.SshAuthenticationException: Permission denied (password).",
+      "confidence": 0.5561,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: password, permission",
+        "Failure/blocking scenario: 'Permission denied'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: password, permission",
+          "Failure/blocking scenario: 'Permission denied'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-092",
+    "issue_key": "KARAF-7753",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Cluster 92",
+    "sentence": "Key authentication doesn't work with ecdsa keys.",
+    "clf_confidence": 0.5815,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: authentication ; Failure/blocking scenario: 'doesn't work' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Key authentication doesn't work with ecdsa keys.",
+      "confidence": 0.5815,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: authentication",
+        "Failure/blocking scenario: 'doesn't work'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: authentication",
+          "Failure/blocking scenario: 'doesn't work'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-093",
+    "issue_key": "KARAF-7753",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Cluster 93",
+    "sentence": "Key based authentication isn't working anymore.",
+    "clf_confidence": 0.5347,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: authentication ; Failure/blocking scenario: 'isn't working' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Key based authentication isn't working anymore.",
+      "confidence": 0.5347,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: authentication",
+        "Failure/blocking scenario: 'isn't working'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: authentication",
+          "Failure/blocking scenario: 'isn't working'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-155",
+    "issue_key": "KARAF-7314",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Cluster 155",
+    "sentence": "AccessControlException after enable framework-security.",
+    "clf_confidence": 0.5792,
+    "priority": "HIGH",
+    "priority_score": 0,
+    "canonical_statement": "The system shall after enable framework-security.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Business-critical feature: accesscontrolexception ; Failure/blocking scenario: 'AccessControlException' ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Sanity check: urgent + business-critical combination should be HIGH priority ; Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "AccessControlException after enable framework-security.",
+      "confidence": 0.5792,
+      "priority": "HIGH",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: accesscontrolexception",
+        "Failure/blocking scenario: 'AccessControlException'",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Sanity check: urgent + business-critical combination should be HIGH priority",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.98,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: accesscontrolexception",
+          "Failure/blocking scenario: 'AccessControlException'",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Sanity check: urgent + business-critical combination should be HIGH priority",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'HIGH'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [
+          "after enable framework-security"
+        ],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall after enable framework-security."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [
+          "after enable framework-security"
+        ],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7895",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "Upgrade to Spring Security 5.7.123.",
+    "clf_confidence": 0.5404,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall Spring Security.",
+    "actors": "",
+    "actions": "",
+    "features": "Spring Security",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Upgrade to Spring Security 5.7.123.",
+      "confidence": 0.5404,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "Spring Security",
+        "all_features": [
+          "Spring Security"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Spring Security."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "Spring Security"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7895",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "KARAF-7895: Upgrade to Spring Security 5.7.123.",
+    "clf_confidence": 0.534,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "KARAF-7895: Upgrade to Spring Security 5.7.123.",
+      "confidence": 0.534,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7415",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "Upgrade to Hibernate Validator 7.0.2.Final.",
+    "clf_confidence": 0.546,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Upgrade to Hibernate Validator 7.0.2.Final.",
+      "confidence": 0.546,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7415",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "[KARAF-7415] Upgrade to Hibernate Validator 7.0.2.Final.",
+    "clf_confidence": 0.5297,
+    "priority": "MEDIUM",
+    "priority_score": 3,
+    "canonical_statement": "The system shall Upgrade.",
+    "actors": "",
+    "actions": "",
+    "features": "Upgrade",
+    "reasons": "Highly requested feature ('Upgrade' mentioned in 172/646 items) (+3)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "[KARAF-7415] Upgrade to Hibernate Validator 7.0.2.Final.",
+      "confidence": 0.5297,
+      "priority": "MEDIUM",
+      "priority_score": 3,
+      "priority_reasons": [
+        "Highly requested feature ('Upgrade' mentioned in 172/646 items) (+3)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "Upgrade",
+        "all_features": [
+          "Upgrade"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Upgrade."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "Upgrade"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7319",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "Upgrade to Spring Security 5.6.1.",
+    "clf_confidence": 0.5487,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall Spring Security.",
+    "actors": "",
+    "actions": "",
+    "features": "Spring Security",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Upgrade to Spring Security 5.6.1.",
+      "confidence": 0.5487,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "Spring Security",
+        "all_features": [
+          "Spring Security"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Spring Security."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "Spring Security"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7319",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "[KARAF-7319] Upgrade to Spring Security 5.6.1.",
+    "clf_confidence": 0.5367,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "[KARAF-7319] Upgrade to Spring Security 5.6.1.",
+      "confidence": 0.5367,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7067",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "Provide Spring Security 5.4.21 feature.",
+    "clf_confidence": 0.5951,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall Provide Spring Security.",
+    "actors": "",
+    "actions": "Provide",
+    "features": "Spring Security",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Provide Spring Security 5.4.21 feature.",
+      "confidence": 0.5951,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": "Provide",
+        "feature": "Spring Security",
+        "all_features": [
+          "Spring Security"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Provide Spring Security."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [
+          "Provide"
+        ],
+        "features": [
+          "Spring Security"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7067",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "[KARAF-7067] Provide Spring Security 5.4.2 feature.",
+    "clf_confidence": 0.5903,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall Provide Spring Security 5.4.2.",
+    "actors": "",
+    "actions": "Provide",
+    "features": "Spring Security 5.4.2",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "[KARAF-7067] Provide Spring Security 5.4.2 feature.",
+      "confidence": 0.5903,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "non-functional",
+      "structured": {
+        "actor": null,
+        "action": "Provide",
+        "feature": "Spring Security 5.4.2",
+        "all_features": [
+          "Spring Security 5.4.2"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Provide Spring Security 5.4.2."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [
+          "Provide"
+        ],
+        "features": [
+          "Spring Security 5.4.2"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7059",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "Upgrade to Hibernate Validator 7.0.1.Final.",
+    "clf_confidence": 0.549,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Upgrade to Hibernate Validator 7.0.1.Final.",
+      "confidence": 0.549,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-004",
+    "issue_key": "KARAF-7059",
+    "jira_type": "Dependency upgrade",
+    "jira_priority": "Major",
+    "cluster_name": "Provide Upgrade",
+    "sentence": "[KARAF-7059] Upgrade to Hibernate Validator 7.0.1.Final.",
+    "clf_confidence": 0.5336,
+    "priority": "MEDIUM",
+    "priority_score": 3,
+    "canonical_statement": "The system shall Upgrade.",
+    "actors": "",
+    "actions": "",
+    "features": "Upgrade",
+    "reasons": "Highly requested feature ('Upgrade' mentioned in 172/646 items) (+3)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "[KARAF-7059] Upgrade to Hibernate Validator 7.0.1.Final.",
+      "confidence": 0.5336,
+      "priority": "MEDIUM",
+      "priority_score": 3,
+      "priority_reasons": [
+        "Highly requested feature ('Upgrade' mentioned in 172/646 items) (+3)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "Upgrade",
+        "all_features": [
+          "Upgrade"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall Upgrade."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "Upgrade"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-031",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Prototype Probably",
+    "sentence": "Please find the following build task below.",
+    "clf_confidence": 0.5395,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall following build task.",
+    "actors": "",
+    "actions": "",
+    "features": "following build task",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Please find the following build task below.",
+      "confidence": 0.5395,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "following build task",
+        "all_features": [
+          "following build task"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall following build task."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "following build task"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-039",
+    "issue_key": "KARAF-7753",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Include Upgrade",
+    "sentence": "To reproduce follow the manual but replace \"rsa\" with \"ecdsa\" for the key creation: sshd Log Karaf 4.4.4 Same part of the log with Karaf 4.4.3.",
+    "clf_confidence": 0.5783,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "To reproduce follow the manual but replace \"rsa\" with \"ecdsa\" for the key creation: sshd Log Karaf 4.4.4 Same part of the log with Karaf 4.4.3.",
+      "confidence": 0.5783,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-039",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Include Upgrade",
+    "sentence": "As I'm also planning to upgrade to sshd 2.13.1, so I will include a fix for this one.",
+    "clf_confidence": 0.551,
+    "priority": "LOW",
+    "priority_score": 1,
+    "canonical_statement": "The system shall include.",
+    "actors": "",
+    "actions": "include",
+    "features": "",
+    "reasons": "High importance due to mandatory requirement ('will') (+1)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "As I'm also planning to upgrade to sshd 2.13.1, so I will include a fix for this one.",
+      "confidence": 0.551,
+      "priority": "LOW",
+      "priority_score": 1,
+      "priority_reasons": [
+        "High importance due to mandatory requirement ('will') (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": "include",
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall include."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [
+          "include"
+        ],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-039",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Include Upgrade",
+    "sentence": "I just tested with sshd 2.13.1 and the problem is fixed (it's an issue in sshd 2.12.1).",
+    "clf_confidence": 0.5281,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'issue, problem' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I just tested with sshd 2.13.1 and the problem is fixed (it's an issue in sshd 2.12.1).",
+      "confidence": 0.5281,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'issue, problem' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-040",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Run Karaf Shell",
+    "sentence": "I stop Karaf and change etc/org.apache.karaf.shell.cfg with: I launch Karaf and the client (via bin/client ).",
+    "clf_confidence": 0.5495,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "Cluster consistency: 4/6 siblings have higher priority \u2014 consider alignment",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I stop Karaf and change etc/org.apache.karaf.shell.cfg with: I launch Karaf and the client (via bin/client ).",
+      "confidence": 0.5495,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Cluster consistency: 4/6 siblings have higher priority \u2014 consider alignment"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.58,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Cluster consistency: 4/6 siblings have higher priority \u2014 consider alignment"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-140",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Cluster 140",
+    "sentence": "o.a.k.management.internal.Activator.doStart 195 - Can't init JMXConnectorServer: sun/rmi/registry/RegistryImpl The above error log comes at the start of the karaf container.",
+    "clf_confidence": 0.5591,
+    "priority": "MEDIUM",
+    "priority_score": 4,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "User pain point identified showing negative sentiment: 'error' (+4)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "o.a.k.management.internal.Activator.doStart 195 - Can't init JMXConnectorServer: sun/rmi/registry/RegistryImpl The above error log comes at the start of the karaf container.",
+      "confidence": 0.5591,
+      "priority": "MEDIUM",
+      "priority_score": 4,
+      "priority_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-094",
+    "issue_key": "KARAF-7753",
+    "jira_type": "Bug",
+    "jira_priority": "Major",
+    "cluster_name": "Cluster 94",
+    "sentence": "I can confirm that the login with ecdsa keys is possible with Karaf 4.4.5 Thanks.",
+    "clf_confidence": 0.5608,
+    "priority": "MEDIUM",
+    "priority_score": 0,
+    "canonical_statement": "login shall confirm.",
+    "actors": "login",
+    "actions": "confirm",
+    "features": "",
+    "reasons": "Business-critical feature: login ; Sanity check: business-critical feature was marked LOW \u2014 correcting upward ; Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "I can confirm that the login with ecdsa keys is possible with Karaf 4.4.5 Thanks.",
+      "confidence": 0.5608,
+      "priority": "MEDIUM",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Business-critical feature: login",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: login",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": "login",
+        "action": "confirm",
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "login shall confirm."
+      },
+      "entities": {
+        "actors": [
+          "login"
+        ],
+        "actions": [
+          "confirm"
+        ],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-120",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Timed Out",
+    "sentence": "This is from test client: client should have timed out before 2nd date command, but it didn't.",
+    "clf_confidence": 0.5362,
+    "priority": "LOW",
+    "priority_score": 0.5,
+    "canonical_statement": "client shall timed out before 2nd date command.",
+    "actors": "client",
+    "actions": "",
+    "features": "timed out",
+    "reasons": "Medium importance due to expected requirement ('should') (+0.5)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "This is from test client: client should have timed out before 2nd date command, but it didn't.",
+      "confidence": 0.5362,
+      "priority": "LOW",
+      "priority_score": 0.5,
+      "priority_reasons": [
+        "Medium importance due to expected requirement ('should') (+0.5)"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.67,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Moderate mandatory language: 'should'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": true,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": "client",
+        "action": null,
+        "feature": "timed out",
+        "all_features": [
+          "timed out"
+        ],
+        "quality_attribute": null,
+        "constraints": [
+          "before 2nd date command"
+        ],
+        "priority_indicator": null,
+        "canonical_statement": "client shall timed out before 2nd date command."
+      },
+      "entities": {
+        "actors": [
+          "client"
+        ],
+        "actions": [],
+        "features": [
+          "timed out"
+        ],
+        "quality_attributes": [],
+        "constraints": [
+          "before 2nd date command"
+        ],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-121",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Cluster 121",
+    "sentence": "We only noticed that because our containers started running out of memory and it was caused by many \"client\" instances open within container.",
+    "clf_confidence": 0.551,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "We only noticed that because our containers started running out of memory and it was caused by many \"client\" instances open within container.",
+      "confidence": 0.551,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-122",
+    "issue_key": "KARAF-7839",
+    "jira_type": "Bug",
+    "jira_priority": "Minor",
+    "cluster_name": "Cluster 122",
+    "sentence": "After 90s, I confirm that the client is not disconnected whereas it should.",
+    "clf_confidence": 0.5574,
+    "priority": "LOW",
+    "priority_score": 0.5,
+    "canonical_statement": "client shall After 90s.",
+    "actors": "the client",
+    "actions": "",
+    "features": "",
+    "reasons": "Medium importance due to expected requirement ('should') (+0.5)",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "After 90s, I confirm that the client is not disconnected whereas it should.",
+      "confidence": 0.5574,
+      "priority": "LOW",
+      "priority_score": 0.5,
+      "priority_reasons": [
+        "Medium importance due to expected requirement ('should') (+0.5)"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": "client",
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [
+          "After 90s"
+        ],
+        "priority_indicator": null,
+        "canonical_statement": "client shall After 90s."
+      },
+      "entities": {
+        "actors": [
+          "the client"
+        ],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [
+          "After 90s"
+        ],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-139",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Init Jmxconnectorserver",
+    "sentence": "Can't init JMXConnectorServer.",
+    "clf_confidence": 0.5046,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall init JMXConnectorServer.",
+    "actors": "",
+    "actions": "",
+    "features": "init JMXConnectorServer.",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Can't init JMXConnectorServer.",
+      "confidence": 0.5046,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "init JMXConnectorServer",
+        "all_features": [
+          "init JMXConnectorServer"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall init JMXConnectorServer."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "init JMXConnectorServer."
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-141",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Cluster 141",
+    "sentence": "Karaf is built by karaf-maven-plugin.",
+    "clf_confidence": 0.5439,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall.",
+    "actors": "",
+    "actions": "",
+    "features": "",
+    "reasons": "No strong signals; deferring to upstream priority",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Karaf is built by karaf-maven-plugin.",
+      "confidence": 0.5439,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": null,
+        "all_features": [],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  },
+  {
+    "group_id": "REQ-142",
+    "issue_key": "KARAF-7366",
+    "jira_type": "Bug",
+    "jira_priority": "Critical",
+    "cluster_name": "Race Condition",
+    "sentence": "Yes, but it could be a race condition depending how you build your karaf distribution.",
+    "clf_confidence": 0.5218,
+    "priority": "LOW",
+    "priority_score": 0,
+    "canonical_statement": "The system shall race condition.",
+    "actors": "",
+    "actions": "",
+    "features": "race condition",
+    "reasons": "Weak/optional language: 'could'",
+    "domain_overrides": "final_priority ; confidence ; override ; agreement_with_previous_layers ; reason ; signals_detected",
+    "raw_item": {
+      "sentence": "Yes, but it could be a race condition depending how you build your karaf distribution.",
+      "confidence": 0.5218,
+      "priority": "LOW",
+      "priority_score": 0,
+      "priority_reasons": [
+        "Weak/optional language: 'could'"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.63,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Weak/optional language: 'could'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      },
+      "requirement_type": "functional",
+      "structured": {
+        "actor": null,
+        "action": null,
+        "feature": "race condition",
+        "all_features": [
+          "race condition"
+        ],
+        "quality_attribute": null,
+        "constraints": [],
+        "priority_indicator": null,
+        "canonical_statement": "The system shall race condition."
+      },
+      "entities": {
+        "actors": [],
+        "actions": [],
+        "features": [
+          "race condition"
+        ],
+        "quality_attributes": [],
+        "constraints": [],
+        "priority_indicators": []
+      }
+    }
+  }
+]

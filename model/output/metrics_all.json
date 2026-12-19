@@ -1,0 +1,643 @@
+{
+  "provenance": {
+    "git_commit": "bf3aa0c",
+    "seeds": {
+      "classifier": 42,
+      "classical_cv": 42,
+      "ner_archived": 42,
+      "ner_multiseed": [
+        42,
+        123,
+        7,
+        100,
+        2024
+      ]
+    },
+    "run_dates": {
+      "pipeline_and_karaf_v1": "2026-09-07",
+      "gemini_baseline": "2026-09-07",
+      "ner_archived_single_run": "2026-09-09",
+      "classifier_48_12_retrain": "2026-12-09",
+      "fixed_cascade_and_3seed_baseline": "2026-12-10",
+      "ner_5seed_unrepaired_ablation_and_reproducible_karaf_e2e": "2026-12-13"
+    }
+  },
+  "classifier": {
+    "source": "model/output/classifier_metrics.json",
+    "n_samples": 100,
+    "selection_protocol": "Internal stratified 48/12 train/val split (seed=42); single evaluation on untouched test.csv",
+    "accuracy": 0.98,
+    "precision": 0.98,
+    "recall": 0.98,
+    "f1": 0.98,
+    "roc_auc": 0.9928,
+    "average_precision": 0.9913997008854575,
+    "confusion_matrix": [
+      [
+        49,
+        1
+      ],
+      [
+        1,
+        49
+      ]
+    ],
+    "wilson_95ci_accuracy": [
+      0.93,
+      0.9945
+    ]
+  },
+  "classical_baselines_5fold_cv": {
+    "source": "model/evaluation/reproduce_classical_cv_and_mcnemar.py",
+    "n_samples": 100,
+    "models": {
+      "tfidf_logreg": {
+        "label": "TF-IDF + Logistic Regression",
+        "accuracy_mean": 0.8400000000000001,
+        "accuracy_sd": 0.11937336386313324,
+        "precision_mean": 0.9244444444444445,
+        "precision_sd": 0.07345108391572626,
+        "recall_mean": 0.74,
+        "recall_sd": 0.23021728866442678,
+        "f1_mean": 0.8067543859649122,
+        "f1_sd": 0.1580723903110204
+      },
+      "tfidf_linearsvc": {
+        "label": "TF-IDF + SVM (linear kernel)",
+        "accuracy_mean": 0.8400000000000001,
+        "accuracy_sd": 0.11937336386313324,
+        "precision_mean": 0.9244444444444445,
+        "precision_sd": 0.07345108391572626,
+        "recall_mean": 0.74,
+        "recall_sd": 0.23021728866442678,
+        "f1_mean": 0.8067543859649122,
+        "f1_sd": 0.1580723903110204
+      },
+      "tfidf_mnb": {
+        "label": "TF-IDF + Multinomial Naive Bayes",
+        "accuracy_mean": 0.85,
+        "accuracy_sd": 0.10606601717798213,
+        "precision_mean": 0.9577777777777777,
+        "precision_sd": 0.057948465824023555,
+        "recall_mean": 0.74,
+        "recall_sd": 0.23021728866442678,
+        "f1_mean": 0.8150877192982456,
+        "f1_sd": 0.14679084812500906
+      }
+    },
+    "mcnemar_vs_best_classical": {
+      "comparator": "TF-IDF + Multinomial Naive Bayes",
+      "both_correct": 83,
+      "distilbert_only": 15,
+      "mnb_only": 2,
+      "both_wrong": 0,
+      "exact_two_sided_p": 0.00235
+    }
+  },
+  "llm_baseline": {
+    "source": "model/output/gemini_baseline_results.json",
+    "model": "gemini-3.1-flash-lite",
+    "n_samples": 100,
+    "accuracy": 0.83,
+    "precision": 1.0,
+    "recall": 0.66,
+    "f1": 0.7951807228915663
+  },
+  "ner_archived_single_run": {
+    "source": "model/output/ner_metrics.json",
+    "run_date": "2026-09-09",
+    "seed": 42,
+    "n_docs": 592,
+    "ents_p": 0.9602587800369686,
+    "ents_r": 0.9647168059424327,
+    "ents_f": 0.9624826308476147
+  },
+  "ner_converged_7500step_token_balanced_accuracy": {
+    "note": "Single hard-prediction operating point (TPR + TNR)/2 from 7,500-step seed=42 Unrepaired Merged 5,472 confusion_matrix_ner_token.csv; transition-based spaCy NER does not emit continuous probability ROC curves.",
+    "token_accuracy": 0.9946432919405892,
+    "correct_tokens": 16340,
+    "total_tokens": 16428,
+    "macro_balanced_accuracy": 0.9959687007717714,
+    "per_class": {
+      "ACTION": {
+        "balanced_accuracy": 0.9957596681734613,
+        "tpr": 0.9915824915824916,
+        "tnr": 0.999936844764431,
+        "support_tokens": 594
+      },
+      "ACTOR": {
+        "balanced_accuracy": 0.9981423336585911,
+        "tpr": 0.996606334841629,
+        "tnr": 0.9996783324755533,
+        "support_tokens": 884
+      },
+      "CONSTRAINT": {
+        "balanced_accuracy": 0.9951343966521553,
+        "tpr": 0.9927953890489913,
+        "tnr": 0.9974734042553192,
+        "support_tokens": 1388
+      },
+      "FEATURE": {
+        "balanced_accuracy": 0.9892328695831952,
+        "tpr": 0.9790528233151184,
+        "tnr": 0.999412915851272,
+        "support_tokens": 1098
+      },
+      "O": {
+        "balanced_accuracy": 0.9945096413270119,
+        "tpr": 0.9959595959595959,
+        "tnr": 0.9930596866944279,
+        "support_tokens": 11385
+      },
+      "PRIORITY": {
+        "balanced_accuracy": 1.0,
+        "tpr": 1.0,
+        "tnr": 1.0,
+        "support_tokens": 578
+      },
+      "QUALITY": {
+        "balanced_accuracy": 0.999001996007984,
+        "tpr": 0.998003992015968,
+        "tnr": 1.0,
+        "support_tokens": 501
+      }
+    }
+  },
+  "ner_multiseed_7500step": {
+    "source": "model/output/ner_multiseed_metrics.json",
+    "run_date": "2026-12-13",
+    "max_steps": 7500,
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      123,
+      7,
+      100,
+      2024
+    ],
+    "clean_4722": {
+      "test592_micro_f1_mean": 0.9894768145049332,
+      "test592_micro_f1_sd": 0.0034427022634198954,
+      "real92_micro_f1_mean": 0.8527810259046011,
+      "real92_micro_f1_sd": 0.04843812726473252,
+      "karaf120_micro_f1_mean": 0.23647061484009665,
+      "karaf120_micro_f1_sd": 0.050110091359802655
+    },
+    "unrepaired_merged_5472": {
+      "test592_micro_f1_mean": 0.9902523358513363,
+      "test592_micro_f1_sd": 0.0033113240760133064,
+      "real92_micro_f1_mean": 0.8639486866659827,
+      "real92_micro_f1_sd": 0.04591255027498876,
+      "karaf120_micro_f1_mean": 0.32794656605602973,
+      "karaf120_micro_f1_sd": 0.1162142889439674
+    },
+    "repaired_merged_5472": {
+      "test592_micro_f1_mean": 0.9897540692869538,
+      "test592_micro_f1_sd": 0.0028274069362161946,
+      "real92_micro_f1_mean": 0.8564265411511058,
+      "real92_micro_f1_sd": 0.03887426621262698,
+      "karaf120_micro_f1_mean": 0.2896887425623702,
+      "karaf120_micro_f1_sd": 0.09924386750383218
+    },
+    "welch_tests": {
+      "unrepaired_vs_clean": {
+        "test": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.9902523358513363,
+          "mean_b": 0.9894768145049333,
+          "t_stat": 0.3630353025836241,
+          "p_value_two_sided": 0.7259974819705874
+        },
+        "real_formal_92": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.8639486866659827,
+          "mean_b": 0.8527810259046011,
+          "t_stat": 0.3741637022119395,
+          "p_value_two_sided": 0.7180322742141038
+        },
+        "karaf_ood_120": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.32794656605602973,
+          "mean_b": 0.23647061484009665,
+          "t_stat": 1.616234233166634,
+          "p_value_two_sided": 0.16225580136757464
+        }
+      },
+      "unrepaired_vs_repaired": {
+        "test": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.9902523358513363,
+          "mean_b": 0.9897540692869538,
+          "t_stat": 0.2558809307896884,
+          "p_value_two_sided": 0.8046543870819615
+        },
+        "real_formal_92": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.8639486866659827,
+          "mean_b": 0.8564265411511058,
+          "t_stat": 0.2795903580580338,
+          "p_value_two_sided": 0.7870730118678093
+        },
+        "karaf_ood_120": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.32794656605602973,
+          "mean_b": 0.2896887425623702,
+          "t_stat": 0.5597760821411248,
+          "p_value_two_sided": 0.5913227739871454
+        }
+      },
+      "repaired_vs_clean": {
+        "test": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.9897540692869538,
+          "mean_b": 0.9894768145049333,
+          "t_stat": 0.13916270499017452,
+          "p_value_two_sided": 0.8928882801427003
+        },
+        "real_formal_92": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.8564265411511058,
+          "mean_b": 0.8527810259046011,
+          "t_stat": 0.1312481417912271,
+          "p_value_two_sided": 0.898968211709242
+        },
+        "karaf_ood_120": {
+          "n_a": 5,
+          "n_b": 5,
+          "mean_a": 0.2896887425623702,
+          "mean_b": 0.23647061484009665,
+          "t_stat": 1.0703576555226062,
+          "p_value_two_sided": 0.3261774197988144
+        }
+      }
+    }
+  },
+  "model_manifest_source": "model/output/model_manifest.json",
+  "reproducible_karaf_and_e2e": {
+    "elapsed_seconds": 347.24,
+    "dedup_input_sentences": 840,
+    "e2e_reproducible": {
+      "n_groups": 6,
+      "n_multi_member_clusters": 0,
+      "n_singletons": 6,
+      "multi_member_total_reqs": 0,
+      "multi_member_size_range": [
+        0,
+        0
+      ],
+      "silhouette_non_noise": 0.0,
+      "n_requirements": 6,
+      "priority_counts": {
+        "HIGH": 1,
+        "MEDIUM": 3,
+        "LOW": 2
+      },
+      "no_action": 3,
+      "no_feature": 1,
+      "no_actor": 3,
+      "stub_exact_the_system_shall": 0,
+      "ends_with_shall_dot": 0,
+      "markup_code_or_noformat_hits": 0,
+      "malformed_group_names": [],
+      "guard_demotions": 2,
+      "overrides_logged": 1,
+      "unexplained_high": 0,
+      "conf_min": 0.5333,
+      "conf_median": 0.55565,
+      "conf_max": 0.6973
+    },
+    "karaf_reproducible": {
+      "n_groups": 156,
+      "n_multi_member_clusters": 44,
+      "n_singletons": 112,
+      "multi_member_total_reqs": 534,
+      "multi_member_size_range": [
+        4,
+        37
+      ],
+      "silhouette_non_noise": 0.6629,
+      "n_requirements": 646,
+      "priority_counts": {
+        "HIGH": 46,
+        "MEDIUM": 154,
+        "LOW": 446
+      },
+      "no_action": 468,
+      "no_feature": 358,
+      "no_actor": 613,
+      "stub_exact_the_system_shall": 275,
+      "ends_with_shall_dot": 284,
+      "markup_code_or_noformat_hits": 0,
+      "malformed_group_names": [],
+      "guard_demotions": 0,
+      "overrides_logged": 58,
+      "unexplained_high": 0,
+      "conf_min": 0.5008,
+      "conf_median": 0.5461,
+      "conf_max": 0.6816
+    },
+    "karaf_reproducible_ablation": {
+      "n": 646,
+      "l1_only": {
+        "HIGH": 19,
+        "MEDIUM": 131,
+        "LOW": 496
+      },
+      "l1_plus_guard": {
+        "counts": {
+          "HIGH": 19,
+          "MEDIUM": 131,
+          "LOW": 496
+        },
+        "guard_demotions": 0
+      },
+      "l1_plus_arbitration": {
+        "HIGH": 46,
+        "MEDIUM": 154,
+        "LOW": 446
+      },
+      "full_fixed_3layer": {
+        "counts": {
+          "HIGH": 46,
+          "MEDIUM": 154,
+          "LOW": 446
+        },
+        "overrides": 58,
+        "guard_demotions": 0,
+        "unexplained_high": 0
+      }
+    },
+    "urgent_stress_18_ablation": {
+      "n": 18,
+      "l1_only": {
+        "HIGH": 0,
+        "MEDIUM": 14,
+        "LOW": 4
+      },
+      "l1_plus_guard": {
+        "counts": {
+          "HIGH": 0,
+          "MEDIUM": 14,
+          "LOW": 4
+        },
+        "guard_demotions": 0
+      },
+      "l1_plus_arbitration": {
+        "HIGH": 14,
+        "MEDIUM": 0,
+        "LOW": 4
+      },
+      "full_fixed_3layer": {
+        "counts": {
+          "HIGH": 5,
+          "MEDIUM": 9,
+          "LOW": 4
+        },
+        "overrides": 14,
+        "guard_demotions": 9,
+        "unexplained_high": 0
+      }
+    }
+  },
+  "karaf_single_author_audits": {
+    "detection_100": {
+      "n": 100,
+      "tp": 59,
+      "fp": 17,
+      "tn": 22,
+      "fn": 2,
+      "gold_pos": 61,
+      "pred_pos": 76,
+      "precision": 0.7763,
+      "precision_95ci": [
+        0.6707,
+        0.8554
+      ],
+      "recall": 0.9672,
+      "recall_95ci": [
+        0.8881,
+        0.991
+      ],
+      "f1": 0.8613,
+      "accuracy": 0.81,
+      "accuracy_95ci": [
+        0.7222,
+        0.8749
+      ]
+    },
+    "cluster_purity_10": {
+      "n_clusters": 10,
+      "total_items": 125,
+      "matched_items": 113,
+      "micro_weighted_purity": 0.904,
+      "micro_95ci": [
+        0.8397,
+        0.9442
+      ],
+      "macro_purity": 0.8729,
+      "per_cluster": [
+        {
+          "group_id": "REQ-037",
+          "group_name": "Before Invoking",
+          "dominant_topic": "OSGi Configuration Service PID & JSON extension handling",
+          "matched": 10,
+          "size": 10,
+          "purity": 1.0
+        },
+        {
+          "group_id": "REQ-030",
+          "group_name": "Limit Dependency",
+          "dominant_topic": "Feature & third-party dependency loading scope",
+          "matched": 3,
+          "size": 8,
+          "purity": 0.375
+        },
+        {
+          "group_id": "REQ-034",
+          "group_name": "Fix Warnings",
+          "dominant_topic": "JDK / Java runtime compatibility and build requirements",
+          "matched": 11,
+          "size": 11,
+          "purity": 1.0
+        },
+        {
+          "group_id": "REQ-014",
+          "group_name": "Thread Pile Up",
+          "dominant_topic": "LDAP login module cache synchronization & cleanup",
+          "matched": 10,
+          "size": 10,
+          "purity": 1.0
+        },
+        {
+          "group_id": "REQ-041",
+          "group_name": "Reproduced By",
+          "dominant_topic": "SSH client idleTimeout and ssh.net connection failures",
+          "matched": 6,
+          "size": 7,
+          "purity": 0.8571
+        },
+        {
+          "group_id": "REQ-036",
+          "group_name": "Execute Use Of It",
+          "dominant_topic": "Database / SQL / JDBC connection issues",
+          "matched": 5,
+          "size": 8,
+          "purity": 0.625
+        },
+        {
+          "group_id": "REQ-010",
+          "group_name": "Prepared Add Websocket Proxy",
+          "dominant_topic": "Jetty & Pax Web servlet proxy upgrades",
+          "matched": 13,
+          "size": 14,
+          "purity": 0.9286
+        },
+        {
+          "group_id": "REQ-002",
+          "group_name": "Upgrade Upgrade",
+          "dominant_topic": "Maven plugin, POM, and build artifact upgrades",
+          "matched": 33,
+          "size": 35,
+          "purity": 0.9429
+        },
+        {
+          "group_id": "REQ-016",
+          "group_name": "Upgrade",
+          "dominant_topic": "Pax Web / Pax URL OSGi container upgrades",
+          "matched": 10,
+          "size": 10,
+          "purity": 1.0
+        },
+        {
+          "group_id": "REQ-006",
+          "group_name": "Provide Upgrade",
+          "dominant_topic": "Apache CXF upgrades and vulnerability scoping",
+          "matched": 12,
+          "size": 12,
+          "purity": 1.0
+        }
+      ],
+      "cluster_bootstrap_10000_micro_95ci": [
+        0.7895,
+        0.9737
+      ],
+      "cluster_bootstrap_10000_macro_95ci": [
+        0.7353,
+        0.98
+      ],
+      "ci_method": "10,000-resample cluster-level bootstrap (seed=42); item-level micro_95ci retained only for backward provenance"
+    },
+    "priority_audit_50": {
+      "plausible_count": 45,
+      "n": 50,
+      "rate": 0.9,
+      "wilson_95ci": [
+        0.7864,
+        0.9565
+      ]
+    }
+  },
+  "prioritization_fixed_cascade_ablation": {
+    "karaf_206": {
+      "n": 206,
+      "l1_only": {
+        "HIGH": 12,
+        "MEDIUM": 39,
+        "LOW": 155
+      },
+      "l1_plus_guard": {
+        "counts": {
+          "HIGH": 12,
+          "MEDIUM": 39,
+          "LOW": 155
+        },
+        "guard_demotions": 0
+      },
+      "l1_plus_arbitration": {
+        "HIGH": 17,
+        "MEDIUM": 56,
+        "LOW": 133
+      },
+      "full_fixed_3layer": {
+        "counts": {
+          "HIGH": 17,
+          "MEDIUM": 56,
+          "LOW": 133
+        },
+        "overrides": 25,
+        "guard_demotions": 0,
+        "unexplained_high": 0
+      }
+    },
+    "urgent_stress_18": {
+      "n": 18,
+      "l1_only": {
+        "HIGH": 0,
+        "MEDIUM": 14,
+        "LOW": 4
+      },
+      "l1_plus_guard": {
+        "counts": {
+          "HIGH": 0,
+          "MEDIUM": 14,
+          "LOW": 4
+        },
+        "guard_demotions": 0
+      },
+      "l1_plus_arbitration": {
+        "HIGH": 14,
+        "MEDIUM": 0,
+        "LOW": 4
+      },
+      "full_fixed_3layer": {
+        "counts": {
+          "HIGH": 5,
+          "MEDIUM": 9,
+          "LOW": 4
+        },
+        "overrides": 14,
+        "guard_demotions": 9,
+        "unexplained_high": 0
+      }
+    },
+    "karaf_reproducible": {
+      "n": 646,
+      "l1_only": {
+        "HIGH": 19,
+        "MEDIUM": 131,
+        "LOW": 496
+      },
+      "l1_plus_guard": {
+        "counts": {
+          "HIGH": 19,
+          "MEDIUM": 131,
+          "LOW": 496
+        },
+        "guard_demotions": 0
+      },
+      "l1_plus_arbitration": {
+        "HIGH": 46,
+        "MEDIUM": 154,
+        "LOW": 446
+      },
+      "full_fixed_3layer": {
+        "counts": {
+          "HIGH": 46,
+          "MEDIUM": 154,
+          "LOW": 446
+        },
+        "overrides": 58,
+        "guard_demotions": 0,
+        "unexplained_high": 0
+      }
+    }
+  }
+}

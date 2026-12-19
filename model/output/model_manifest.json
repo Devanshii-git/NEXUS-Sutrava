@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-13T14:57:25",
+  "note": "Exact SHA-256 weight manifest for exported DistilBERT classifier and Unrepaired Merged 5,472 seed=42 NER checkpoint (recommended for exact reproduction alongside Zenodo/HF binary archival due to CUDA non-determinism across retrains).",
+  "classifier_saved_model": [
+    {
+      "path": "requirement_classifier/saved_model/config.json",
+      "bytes": 593,
+      "sha256": "3dc4ddd85c0a3b3ce29ab4c94a24b467846ac43aba2dc037c4c35ee95edcfe3d"
+    },
+    {
+      "path": "requirement_classifier/saved_model/model.safetensors",
+      "bytes": 267832560,
+      "sha256": "270600d8d90c089bc4c63b130b7a5a130c6430447bb194711cd42789f1195376"
+    },
+    {
+      "path": "requirement_classifier/saved_model/special_tokens_map.json",
+      "bytes": 132,
+      "sha256": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6"
+    },
+    {
+      "path": "requirement_classifier/saved_model/tokenizer_config.json",
+      "bytes": 1336,
+      "sha256": "3f25eda29d7545aaf921c7a2c18bc68f686283afc9076b9da0e30adbea8b12b5"
+    },
+    {
+      "path": "requirement_classifier/saved_model/training_log.json",
+      "bytes": 1438,
+      "sha256": "5effcfe7de6f638750514845436faa123403fda7964446f5fbd64d5fdc4506c8"
+    },
+    {
+      "path": "requirement_classifier/saved_model/vocab.txt",
+      "bytes": 262030,
+      "sha256": "b49e80874c5efbc7f4cde245a812673b05ef1360ced56b8bc8c750eaeef3fe0f"
+    }
+  ],
+  "ner_model_best": [
+    {
+      "path": "ner_model/output/model-best/config.cfg",
+      "bytes": 3361,
+      "sha256": "a06e781ba866fd5db0a01387cc8784fb9f3e59802583c7b1b826b42212e2eef9"
+    },
+    {
+      "path": "ner_model/output/model-best/meta.json",
+      "bytes": 1474,
+      "sha256": "52cbeadff17dbd1eb2fc36fa19bc2a07e61f18bbd4f992ffb3385089adde4aa8"
+    },
+    {
+      "path": "ner_model/output/model-best/tokenizer",
+      "bytes": 77066,
+      "sha256": "b014e8bba4958b120af2d0c1c63eabb7c00379f2bacaf10df7c5325efd2ea467"
+    },
+    {
+      "path": "ner_model/output/model-best/ner/cfg",
+      "bytes": 233,
+      "sha256": "113c55d357dd1387357a8db30f3c4587e640e0d4084a9dab9ff933f9d9fa6e5d"
+    },
+    {
+      "path": "ner_model/output/model-best/ner/model",
+      "bytes": 304951,
+      "sha256": "65d05cc8b5c1e73b5def69febe077d1c725acf40f19b79893c5ee37987e54d57"
+    },
+    {
+      "path": "ner_model/output/model-best/ner/moves",
+      "bytes": 444,
+      "sha256": "e11daf667d32a39bdfa9d5078899f3a1edaf6cd46e1ddfb85ce952336aef3fe8"
+    },
+    {
+      "path": "ner_model/output/model-best/transformer/cfg",
+      "bytes": 30,
+      "sha256": "43e36e81cfc9080d265a618125fd8192489a33af80f612b97151f4ee759f33b8"
+    },
+    {
+      "path": "ner_model/output/model-best/transformer/model",
+      "bytes": 438953443,
+      "sha256": "e825e9595a76251222003b3933111e300db57480068595ef1af9613982fb685d"
+    },
+    {
+      "path": "ner_model/output/model-best/vocab/key2row",
+      "bytes": 1,
+      "sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71"
+    },
+    {
+      "path": "ner_model/output/model-best/vocab/lookups.bin",
+      "bytes": 1,
+      "sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71"
+    },
+    {
+      "path": "ner_model/output/model-best/vocab/strings.json",
+      "bytes": 59743,
+      "sha256": "3913fe6f3e2f4cf1860591804318e9e9778c199985648c349c3dab69d27b20cf"
+    },
+    {
+      "path": "ner_model/output/model-best/vocab/vectors",
+      "bytes": 128,
+      "sha256": "14772b683e726436d5948ad3fff2b43d036ef2ebbe3458aafed6004e05a40706"
+    },
+    {
+      "path": "ner_model/output/model-best/vocab/vectors.cfg",
+      "bytes": 24,
+      "sha256": "5ca432d5142d99500226cb799551e02041e688a90afdf9633fdc7ae6730063a5"
+    }
+  ]
+}

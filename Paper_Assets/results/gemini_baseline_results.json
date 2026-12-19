@@ -1,0 +1,11 @@
+{
+    "model": "gemini-3.1-flash-lite",
+    "dataset_size": 100,
+    "prompt_used": "You are an expert software engineer.\nDetermine if the following sentence describes a software requirement (functional or non-functional).\nAnswer ONLY with \"YES\" if it is a requirement, or \"NO\" if it is not. Do not include any other text.\nSentence: \"Hope your trip goes smoothly.\"\n",
+    "metrics": {
+        "accuracy": 0.83,
+        "precision": 1.0,
+        "recall": 0.66,
+        "f1": 0.7951807228915663
+    }
+}

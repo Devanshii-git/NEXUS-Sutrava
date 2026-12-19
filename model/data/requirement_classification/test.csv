@@ -19,83 +19,83 @@ The system should support bulk data import via CSV.,1
 Anyone up for coffee?,0
 Real-time collaboration features must be available in the editor.,1
 Reminder to submit your hours.,0
-Upgrade to Apache POM 28,1
-Scheduler should deal with array service pid,1
-Upgrade to OSGi R8,1
-Upgrade to ActiveMQ 5.17.3,1
-Some REST example features fail to install,1
-Upgrade to maven wagon 3.5.2,1
-Upgrade to Pax Logging 1.11.12,1
-Upgrade to equinox 3.17.100,1
-Add recursive folder / regex scanning in file collector,1
-Support JDK JAAS API migration ,1
-Upgrade to Pax Logging 1.11.15,1
-Upgrade to bndlib 6.3.1,1
-Upgrade to commons-lang3 3.14.0,1
-Apache karaf throwing message exception when it hits StringUtils.containsIgnoreCase in code( commons-lang3 jar),1
-Factory PIDs not working with static config admin,1
-camel 4 jms + pax,1
-Remove karaf.specs.*,1
+Let's catch up over the phone.,0
+The weather has been really nice lately.,0
+I forgot my umbrella at the office.,0
+I think I left my charger at your place.,0
+The traffic this morning was awful.,0
+Can we push our meeting to next week?,0
+Tooling does not honor no snapshot updates flags,1
+global autoRefresh logic does not work as expected,1
+Use modular OSGi dependencies,1
+Run with embedded JVM if present,1
+StringIndexOutOfBoundsException in ShellTable,1
+Documentation to add headers to the wrap deployer missing escape character,1
+Let's grab a coffee before the meeting.,0
+Add feature:list-bundle command,1
+Just checking in to see how you're doing.,0
+Update Active MQ in version 4.2.3,1
+shell:alias command not found in Apache Karaf 4.4.1,1
+"When rmiServerHost is 127.0.0.1, RMIServerImpl_Stub still uses hostname's IP",1
+I'm thinking about repainting the living room.,0
+Karaf client often hangs when executing multiple operations from the command line,1
+"Sorry, I missed your call earlier.",0
+My flight got delayed by two hours.,0
+Congrats on the new job!,0
+Upgrade maven-enforcer-plugin to 3.4.1,1
+Create feature for Spring Security 5.7.3,1
 How to get any configuration within the job context of a org.apache.karaf.scheduler.Job,1
-Upgrade to jakarta.el-api 3.0.3,1
-Upgrade to Pax Web 8.0.30,1
-"Update Pax Transx, Pax JMS and Pax JDBC",1
-Upgrade to Felix SCR 2.2.12,1
-Upgrade to Spring 5.3.6,1
-Upgrade sling-commons-johnzon to 1.2.14,1
-Upgrade to Pax URL 2.6.16,1
-Upgrade to CXF 3.6.5,1
-Add support for JDK 20,1
-Upgrade to easymock 4.3,1
-Upgrade to Felix WebConsole 4.7.0,1
-Upgrade to lucene 8.11.1,1
-Add JDK20 packages in etc/jre.properties,1
-Unable to consume from Kafka topic using Karaf 4.3.1 with Camel 3.7.4,1
-Upgrade to Felix WebConsole 4.8.2,1
-Upgrade to orientdb-client 3.2.15,1
-Upgrade to org.osgi.util.promise 1.3.0,1
-Upgrade to exec-maven-plugin 3.0.0,1
-Test and example of JSON configuration,1
-Upgrade to modello-maven-plugin 2.0.0,1
-HawtIO-offline feature shows error in Terminal window,1
-Use maven-invoker-plugin version from Apache POM,1
-Hope you are having a great day.,0
-When is the next meeting?,0
-Can we talk about this tomorrow?,0
-I will be on vacation next week.,0
-Did you see my email?,0
-Let's sync up later.,0
-The weather is nice today.,0
-I need a coffee break.,0
-Can someone review my PR?,0
-I just pushed the code.,0
-Thanks for the help!,0
-Good morning team.,0
-See you at the all-hands.,0
-Is the server down?,0
-I can't log in.,0
-Happy Friday!,0
-Have a good weekend.,0
-I am looking into it.,0
-Please find attached the report.,0
-What time is the demo?,0
-Who is the owner of this repo?,0
-I will fix the typo.,0
-Just approved the changes.,0
-Can we delay the release?,0
-The build is broken.,0
-I am getting a weird error.,0
-Let's revert the commit.,0
-Can you share your screen?,0
-I am stepping away for a minute.,0
-Back online.,0
-Did the tests pass?,0
-I am running late.,0
-Traffic was terrible today.,0
-Can we order pizza?,0
-I will send a calendar invite.,0
-Please update the wiki.,0
-I need you to build a new feature.,0
-We must do better next time.,0
-The system is so slow.,0
-You should support my ideas.,0
+Let's grab lunch sometime this week.,0
+Thanks again for the ride yesterday.,0
+Add () notation to include feature in stage phase of boot features,1
+Assembly Mojo parameter translatedUrls is unusable,1
+Upgrade to Felix FileInstall 3.7.2,1
+Upgrade to Pax Web 7.3.25,1
+Karaf file monitoring doesn't seem to work inside a docker container,1
+Upgrade to Hibernate 5.6.7.Final,1
+bin/client fails with SSHD IllegalArgumentException,1
+The garden is finally starting to bloom.,0
+Karaf does not stop when stop command issued,1
+Have a safe drive home.,0
+The new cafe downtown has amazing pastries.,0
+The kids had a great time at the park.,0
+Hope you feel better soon.,0
+InstanceTest should use random generated instance name,1
+Console should use karaf.history instead of karaf41.history file name,1
+Are we still on for dinner tonight?,0
+Docker image apache/karaf:4.3.8 improperly built,1
+Upgrade to Felix WebConsole 4.6.2,1
+JDK11+: we should use full lib path when patch-module,1
+I can't believe how fast this year is going.,0
+Great seeing you at the reunion.,0
+Karaf 4.3.1 Security Manager Log errors,1
+I'll send you the photos later tonight.,0
+It was so good catching up with you.,0
+The neighbors are having a barbecue this weekend.,0
+Completer should get a reference to the command with setted values,1
+I'll be out of office on Friday.,0
+Thanks for the birthday wishes everyone.,0
+I'll swing by after my appointment.,0
+Let me know if you need anything.,0
+Upgrade to easymock 5.0.1,1
+ref in marshal element not allowed,1
+Looking forward to the weekend.,0
+Upgrade to Pax Web 7.3.29 / Jetty 9.4.52,1
+Upgrade to maven-dependency-tree 3.2.1,1
+Upgrade to dropwizard 4.2.7,1
+KARAF-6887 Dropped support for JAVA_MAX_MEM,1
+The concert tickets sold out fast.,0
+JsonConfigInstaller is continuously updating configurations,1
+The bakery down the street smells amazing.,0
+Remove unsupported jre.properties,1
+Can you forward me that email?,0
+Upgrade to Pax JDBC 1.5.4,1
+The movie was better than I expected.,0
+Add jdk19 section in jre.properties,1
+Did you catch the game last night?,0
+I need to pick up some groceries after work.,0
+Add configuration option to expire LDAP cache entries,1
+Thanks so much for your help earlier.,0
+Do you want coffee or tea?,0
+Let's plan a trip for the holidays.,0
+Hope your trip goes smoothly.,0

@@ -1,0 +1,95 @@
+{
+  "karaf_206": {
+    "n": 206,
+    "l1_only": {
+      "HIGH": 12,
+      "MEDIUM": 39,
+      "LOW": 155
+    },
+    "l1_plus_guard": {
+      "counts": {
+        "HIGH": 12,
+        "MEDIUM": 39,
+        "LOW": 155
+      },
+      "guard_demotions": 0
+    },
+    "l1_plus_arbitration": {
+      "HIGH": 17,
+      "MEDIUM": 56,
+      "LOW": 133
+    },
+    "full_fixed_3layer": {
+      "counts": {
+        "HIGH": 17,
+        "MEDIUM": 56,
+        "LOW": 133
+      },
+      "overrides": 25,
+      "guard_demotions": 0,
+      "unexplained_high": 0
+    }
+  },
+  "urgent_stress_18": {
+    "n": 18,
+    "l1_only": {
+      "HIGH": 0,
+      "MEDIUM": 14,
+      "LOW": 4
+    },
+    "l1_plus_guard": {
+      "counts": {
+        "HIGH": 0,
+        "MEDIUM": 14,
+        "LOW": 4
+      },
+      "guard_demotions": 0
+    },
+    "l1_plus_arbitration": {
+      "HIGH": 14,
+      "MEDIUM": 0,
+      "LOW": 4
+    },
+    "full_fixed_3layer": {
+      "counts": {
+        "HIGH": 5,
+        "MEDIUM": 9,
+        "LOW": 4
+      },
+      "overrides": 14,
+      "guard_demotions": 9,
+      "unexplained_high": 0
+    }
+  },
+  "karaf_reproducible": {
+    "n": 646,
+    "l1_only": {
+      "HIGH": 19,
+      "MEDIUM": 131,
+      "LOW": 496
+    },
+    "l1_plus_guard": {
+      "counts": {
+        "HIGH": 19,
+        "MEDIUM": 131,
+        "LOW": 496
+      },
+      "guard_demotions": 0
+    },
+    "l1_plus_arbitration": {
+      "HIGH": 46,
+      "MEDIUM": 154,
+      "LOW": 446
+    },
+    "full_fixed_3layer": {
+      "counts": {
+        "HIGH": 46,
+        "MEDIUM": 154,
+        "LOW": 446
+      },
+      "overrides": 58,
+      "guard_demotions": 0,
+      "unexplained_high": 0
+    }
+  }
+}

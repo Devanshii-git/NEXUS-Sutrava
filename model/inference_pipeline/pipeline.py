@@ -8,7 +8,7 @@ All 8 phases with improvements:
     Phase 3: Requirement Detection       (DistilBERT classifier)
     Phase 4: Named Entity Recognition    (spaCy + BERT NER)
     Phase 4b: Requirement Structuring    (actor-action-constraint)  ★ NEW
-    Phase 5: Requirement Clustering      (Sentence-BERT + Agglomerative)  ★ IMPROVED
+    Phase 5: Requirement Clustering      (Sentence-BERT + UMAP + HDBSCAN)  ★ IMPROVED
     Phase 6: Prioritization              (Multi-signal scoring)  ★ IMPROVED
     Phase 7: Summarization               (T5/BART, dynamic length)  ★ FIXED
     Phase 7b: Explainability             (Transparent reasoning)  ★ NEW
@@ -70,10 +70,8 @@ class RequirementsEngineeringPipeline:
         print(f"[Phase 7] Loading summarization model ({summarizer_model}) ...")
         self.summarizer = RequirementSummarizer(model_key=summarizer_model)
 
-        print("[Phase 6b] Initializing semantic priority corrector ...")
-        self.semantic_corrector = SemanticPriorityCorrector()
-
-        print("[Phase 6c] Initializing final priority arbiter ...")
+        print("[Phase 6b] Initializing deterministic semantic arbiter ...")
+        self.semantic_corrector = None  # Subsumed by FinalPriorityArbiter
         self.final_arbiter = FinalPriorityArbiter()
 
         self._enable_llm_audit = enable_llm_audit
@@ -107,11 +105,17 @@ class RequirementsEngineeringPipeline:
         return [s.strip() for s in raw_sentences if s.strip()]
 
     def _detect_and_extract(self, text: str) -> list[dict[str, Any]]:
-        """Phases 2-4b: segment -> classify -> NER -> structure."""
+        """Phases 2-4b: segment -> deduplicate -> classify -> NER -> structure."""
         sentences = self.segment_sentences(text)
+        seen_norm: set[str] = set()
         requirements = []
 
         for sentence in sentences:
+            norm = re.sub(r"\s+", " ", sentence.strip().lower())
+            if not norm or norm in seen_norm:
+                continue
+            seen_norm.add(norm)
+
             classification = self.classifier.predict(sentence)
 
             if (
@@ -200,7 +204,7 @@ class RequirementsEngineeringPipeline:
         print(f"  Types: {func_count} functional, {nfr_count} non-functional")
 
         # --- Phase 5: Clustering -------------------------------------------
-        print("\n> Phase 5: Clustering similar requirements (Agglomerative) ...")
+        print("\n> Phase 5: Clustering similar requirements (UMAP + HDBSCAN) ...")
         clusters = self.clusterer.cluster(requirements)
         sil = clusters[0].get("silhouette_score", -1) if clusters else -1
         print(f"  Formed {len(clusters)} cluster(s).")
@@ -220,29 +224,34 @@ class RequirementsEngineeringPipeline:
             f"{priority_counts['LOW']} LOW"
         )
 
-        # --- Phase 6b: Semantic Priority Correction -------------------------
-        print("\n> Phase 6b: Semantic priority correction ...")
-        clusters = self.semantic_corrector.correct_clusters(clusters)
-        override_count = sum(c.get("semantic_overrides", 0) for c in clusters)
-        if override_count:
-            print(f"  * {override_count} priority override(s) applied by semantic analysis")
-        # Recount after correction
-        priority_counts = {"HIGH": 0, "MEDIUM": 0, "LOW": 0}
-        for c in clusters:
-            priority_counts[c.get("cluster_priority", "LOW")] += 1
-        print(
-            f"  Corrected priorities: "
-            f"{priority_counts['HIGH']} HIGH, "
-            f"{priority_counts['MEDIUM']} MEDIUM, "
-            f"{priority_counts['LOW']} LOW"
-        )
-
-        # --- Phase 6c: Final Priority Arbitration ----------------------------
-        print("\n> Phase 6c: Final priority arbitration ...")
+        # --- Phase 6b: Deterministic Semantic Arbitration (unified) ---------
+        print("\n> Phase 6b: Deterministic semantic arbitration ...")
         clusters = self.final_arbiter.arbitrate_clusters(clusters)
         final_overrides = sum(c.get("final_overrides", 0) for c in clusters)
+        for c in clusters:
+            for req in c["requirements"]:
+                fa = req.get("final_arbitration", {})
+                if req.get("priority_reasons") == ["No priority signals detected"] and fa.get("reason"):
+                    req["priority_reasons"] = list(fa["reason"])
+                elif fa.get("override") and fa.get("reason"):
+                    req["priority_reasons"] = list(req.get("priority_reasons", [])) + [
+                        f"Arbitration override to {req['priority']}: " + "; ".join(fa["reason"][:2])
+                    ]
         if final_overrides:
-            print(f"  * {final_overrides} final override(s) by arbitration layer")
+            print(f"  * {final_overrides} arbitration override(s) applied")
+
+        # --- Phase 6c: Post-Arbitration Batch Distribution Guard ------------
+        print("\n> Phase 6c: Applying batch-wide 30% HIGH distribution guard ...")
+        flat_reqs = [req for c in clusters for req in c["requirements"]]
+        self.prioritizer.apply_batch_distribution_guard(flat_reqs, max_high_ratio=0.30)
+        priority_order = {"HIGH": 0, "MEDIUM": 1, "LOW": 2}
+        for c in clusters:
+            if c["requirements"]:
+                best = min(
+                    c["requirements"],
+                    key=lambda r: priority_order.get(r.get("priority", "LOW"), 2),
+                )
+                c["cluster_priority"] = best["priority"]
         priority_counts = {"HIGH": 0, "MEDIUM": 0, "LOW": 0}
         for c in clusters:
             priority_counts[c.get("cluster_priority", "LOW")] += 1

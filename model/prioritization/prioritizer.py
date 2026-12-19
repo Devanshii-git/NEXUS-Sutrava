@@ -3,14 +3,16 @@ prioritizer.py — Multi-Signal Requirement Prioritization
 ==========================================================
 Assigns priority (HIGH / MEDIUM / LOW) using multiple signals:
 
-  1. PRIORITY_INDICATOR entities from NER  (+5)
-  2. Urgency keywords in text              (+5)
-  3. Time constraints in CONSTRAINT        (+2)
-  4. Sentiment analysis (negative = urgent) (+4)
-  5. QUALITY_ATTRIBUTE presence             (+1)
-  6. Frequency of mentions (repeated reqs)  (+3)
-  7. Impact words (data loss, downtime)     (+4)
-  8. Modal verbs (must > should > could)    (+1)
+  1. PRIORITY_INDICATOR entities from NER  (+3)
+  2. Urgency keywords in text              (+3)
+  3. Business value keywords              (+3)
+  4. Time constraints in CONSTRAINT        (+2)
+  5. Sentiment analysis (negative = urgent) (+4)
+  6. Impact words (data loss, downtime)     (+4)
+  7. QUALITY_ATTRIBUTE presence             (+1)
+  8. Cosmetic/minor words                   (-2)
+  9. Modal verbs (must > should > could)    (+1 / +0.5)
+ 10. Frequency of mentions (batch context)  (+3 / +1)
 
 Scoring:  score >= 5 → HIGH | score >= 2 → MEDIUM | else LOW
 
@@ -22,9 +24,18 @@ Usage:
     scored = prioritizer.prioritize_requirement(req_dict)
 """
 
+import math
 import re
 from collections import Counter
 from typing import Any
+
+
+GENERIC_FREQ_STOPWORDS = {"pick", "work", "use", "get", "set", "add", "run", "test", "make"}
+
+
+def _contains_term(text: str, term: str) -> bool:
+    """Match term using word boundaries so substrings inside identifiers do not collide."""
+    return bool(re.search(rf"\b{re.escape(term)}\b", text))
 
 
 # ---------------------------------------------------------------------------
@@ -111,14 +122,14 @@ class RequirementPrioritizer:
         # --- Signal 2: Urgency keywords in text (+3) ------------------------
         if not priority_indicators:
             for keyword in HIGH_PRIORITY_KEYWORDS:
-                if keyword in sentence_lower:
+                if _contains_term(sentence_lower, keyword):
                     score += 3
                     reasons.append(f"Elevated priority due to urgency keyword: '{keyword}' (+3)")
                     break
 
         # --- Signal 3: Business Value keywords (+3) -------------------------
         for keyword in BUSINESS_VALUE_WORDS:
-            if keyword in sentence_lower:
+            if _contains_term(sentence_lower, keyword):
                 score += 3
                 reasons.append(f"High business value detected: '{keyword}' (+3)")
                 break
@@ -132,7 +143,7 @@ class RequirementPrioritizer:
                 break
 
         # --- Signal 5: Sentiment analysis (+4 for negative) -----------------
-        neg_found = words & NEGATIVE_WORDS
+        neg_found = {nw for nw in NEGATIVE_WORDS if _contains_term(sentence_lower, nw)}
         if neg_found:
             score += 4
             reasons.append(
@@ -141,7 +152,7 @@ class RequirementPrioritizer:
 
         # --- Signal 6: Impact words (+4) ------------------------------------
         for impact in IMPACT_WORDS:
-            if impact in sentence_lower:
+            if _contains_term(sentence_lower, impact):
                 score += 4
                 reasons.append(f"High risk impact word detected: '{impact}' (+4)")
                 break
@@ -156,35 +167,44 @@ class RequirementPrioritizer:
 
         # --- Signal 8: Cosmetic/Negative signals (-2) -----------------------
         for cosmetic in COSMETIC_WORDS:
-            if cosmetic in sentence_lower:
+            if _contains_term(sentence_lower, cosmetic):
                 score -= 2
                 reasons.append(f"Cosmetic/minor classification: '{cosmetic}' (-2)")
                 break
 
         # --- Signal 9: Modal verb strength (+1 strong, +0.5 medium) ---------
-        if words & STRONG_MODALS:
+        strong_found = {m for m in STRONG_MODALS if _contains_term(sentence_lower, m)}
+        med_found = {m for m in MEDIUM_MODALS if _contains_term(sentence_lower, m)}
+        if strong_found:
             score += 1
-            found = words & STRONG_MODALS
-            reasons.append(f"High importance due to mandatory requirement ('{', '.join(found)}') (+1)")
-        elif words & MEDIUM_MODALS:
+            reasons.append(f"High importance due to mandatory requirement ('{', '.join(sorted(strong_found))}') (+1)")
+        elif med_found:
             score += 0.5
-            found = words & MEDIUM_MODALS
-            reasons.append(f"Medium importance due to expected requirement ('{', '.join(found)}') (+0.5)")
+            reasons.append(f"Medium importance due to expected requirement ('{', '.join(sorted(med_found))}') (+0.5)")
 
-        # --- Signal 10: Frequency (if batch context provided) (+3) -----------
+        # --- Signal 10: Batch-normalized document frequency (+3 / +1) -------
         if all_sentences:
-            # Count how many sentences mention similar key terms
+            n_docs = len(all_sentences)
+            high_thresh = max(3, math.ceil(0.05 * n_docs))
+            low_thresh = max(2, math.ceil(0.02 * n_docs))
             key_features = grouped.get("FEATURE", [])
             freq_bonus = 0
             for feat in key_features:
-                count = sum(1 for s in all_sentences if feat.lower() in s.lower())
-                if count >= 3:
+                feat_clean = feat.strip().lower()
+                if len(feat_clean) < 3 or feat_clean in GENERIC_FREQ_STOPWORDS:
+                    continue
+                count = sum(1 for s in all_sentences if _contains_term(s.lower(), feat_clean))
+                if count >= high_thresh:
                     freq_bonus = 3
-                    reasons.append(f"Highly requested feature ('{feat}' mentioned {count}x) (+3)")
+                    reasons.append(
+                        f"Highly requested feature ('{feat}' mentioned in {count}/{n_docs} items) (+3)"
+                    )
                     break
-                elif count >= 2:
+                elif count >= low_thresh:
                     freq_bonus = max(freq_bonus, 1)
-                    reasons.append(f"Repeatedly requested feature ('{feat}' mentioned {count}x) (+1)")
+                    reasons.append(
+                        f"Repeatedly requested feature ('{feat}' mentioned in {count}/{n_docs} items) (+1)"
+                    )
             score += freq_bonus
 
         # --- Map score to priority level ------------------------------------
@@ -241,28 +261,74 @@ class RequirementPrioritizer:
                 
         return requirements
 
+    def apply_batch_distribution_guard(
+        self,
+        requirements: list[dict[str, Any]],
+        max_high_ratio: float = 0.30,
+    ) -> list[dict[str, Any]]:
+        """
+        Apply a batch-wide distribution guard post-arbitration so HIGH priority
+        assignments do not exceed `max_high_ratio` of the batch (for N >= 4).
+        Demotes the weakest HIGH items first using a deterministic severity-aware
+        key: (severity_tier, priority_score, arb_confidence, clf_confidence, sentence).
+        """
+        if not requirements or len(requirements) < 4:
+            return requirements
+
+        highs = [r for r in requirements if r.get("priority") == "HIGH"]
+        if (len(highs) / len(requirements)) > max_high_ratio:
+            target_high_count = max(1, int(len(requirements) * max_high_ratio))
+
+            def _guard_keep_key(req: dict[str, Any]) -> tuple:
+                arb = req.get("final_arbitration", {})
+                sigs = arb.get("signals_detected", {})
+                severity_tier = (
+                    (2 if sigs.get("business_critical") else 0)
+                    + (2 if sigs.get("urgency") else 0)
+                    + (1 if sigs.get("high_user_impact") else 0)
+                )
+                return (
+                    severity_tier,
+                    float(req.get("priority_score", 0)),
+                    float(arb.get("confidence", 0.0)),
+                    float(req.get("confidence", 0.0)),
+                    req.get("sentence", ""),
+                )
+
+            highs.sort(key=_guard_keep_key)
+            demote_count = len(highs) - target_high_count
+            for i in range(demote_count):
+                highs[i]["priority"] = "MEDIUM"
+                reasons = list(highs[i].get("priority_reasons", []))
+                reasons.append(
+                    f"Demoted to MEDIUM by post-arbitration batch distribution guard (cap {int(max_high_ratio*100)}% HIGH)"
+                )
+                highs[i]["priority_reasons"] = reasons
+
+        return requirements
+
     def prioritize_clusters(
         self,
         clusters: list[dict[str, Any]],
     ) -> list[dict[str, Any]]:
         """
-        Prioritize requirements within clusters, then assign cluster priority.
+        Compute Layer 1 multi-signal scores within clusters and assign initial cluster priority.
+        Note: Distribution guarding is applied batch-wide post-arbitration in the pipeline
+        rather than per-cluster inside Layer 1.
         """
         priority_order = {"HIGH": 0, "MEDIUM": 1, "LOW": 2}
 
-        # Collect ALL sentences for frequency analysis
+        # Collect ALL sentences for batch frequency analysis
         all_sentences = []
         for cluster in clusters:
             for req in cluster["requirements"]:
                 all_sentences.append(req.get("sentence", ""))
 
         for cluster in clusters:
-            reqs = cluster["requirements"]
-            # Prioritize individual requirements and apply guard
             reqs = [
-                self.prioritize_requirement(r, all_sentences) for r in reqs
+                self.prioritize_requirement(r, all_sentences)
+                for r in cluster["requirements"]
             ]
-            reqs = self._apply_distribution_guard(reqs)
             cluster["requirements"] = reqs
 
             if reqs:

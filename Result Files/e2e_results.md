@@ -39,7 +39,7 @@
 
 > **Canonical:** admin shall load login page under 2 seconds.
 
-**Priority: HIGH** | Confidence: 55.4%
+**Priority: HIGH** | Classifier Confidence: 0.5535
   - Elevated priority due to urgency keyword: 'urgent' (+3)
   - Contains critical time constraints: 'under 2 seconds' (+2)
   - High importance due to mandatory requirement ('need') (+1)
@@ -66,7 +66,7 @@
 
 > **Canonical:** The system shall blocking release and.
 
-**Priority: MEDIUM** | Confidence: 52.1%
+**Priority: MEDIUM** | Classifier Confidence: 0.5215
   - High business value detected: 'revenue' (+3)
   - High importance due to mandatory requirement ('will') (+1)
 
@@ -91,7 +91,7 @@
 
 > **Canonical:** The system shall unresponsive during peak hours.
 
-**Priority: MEDIUM** | Confidence: 55.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5522
   - User pain point identified showing negative sentiment: 'unresponsive' (+4)
   - High risk impact word detected: 'unresponsive' (+4)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -116,7 +116,7 @@
 
 > **Canonical:** The system shall when you.
 
-**Priority: LOW** | Confidence: 50.5%
+**Priority: LOW** | Classifier Confidence: 0.5048
   - Cosmetic/minor classification: 'minor' (-2)
 
 ---
@@ -140,7 +140,7 @@
 
 > **Canonical:** The system shall encrypt system.
 
-**Priority: LOW** | Confidence: 64.2%
+**Priority: LOW** | Classifier Confidence: 0.6419
   - High importance due to mandatory requirement ('must') (+1)
 
 ---
@@ -164,7 +164,7 @@
 
 > **Canonical:** The system shall make dashboard.
 
-**Priority: LOW** | Confidence: 50.3%
+**Priority: LOW** | Classifier Confidence: 0.5028
   - No priority signals detected
 
 ---
@@ -187,18 +187,18 @@
 
 > **Canonical:** The system shall Add dark.
 
-**Priority: LOW** | Confidence: 56.0%
+**Priority: LOW** | Classifier Confidence: 0.5599
   - No priority signals detected
 
 ---
 
-## Limitations & Future Improvements
+## Limitations & Operational Scope
 
-While the current pipeline demonstrates a functional end-to-end AI Requirements Engineering system, there are several avenues for future enhancement:
+While SUTRAVA outputs structured, clustered, and prioritised drafts, the following operational boundaries apply:
 
-- **Clustering Algorithms:** The current Agglomerative approach works well for small datasets. For larger corpora, transitioning to **BERTopic** would provide dynamic, topic-aware groupings.
-- **NER Accuracy:** The Named Entity Recognition model is currently trained on a highly restricted dataset. Expanding this dataset with diverse domain-specific requirements will dramatically improve boundary detection and recall.
-- **Real-time Integration:** The system currently processes static text chunks. Future iterations should integrate with **Jira, Slack, or Trello APIs** to pull requirements dynamically and log structured outputs directly into project management tools.
-- **Advanced Prioritization:** Currently, prioritization is driven by a rule-based multi-signal engine. Transitioning to a **learning-based model** (e.g., fine-tuning a transformer on historical project priority data) would yield more nuanced and context-aware scoring.
+- **Clustering Behaviour:** Uses Sentence-BERT embeddings with UMAP dimensionality reduction and HDBSCAN density clustering (noise points `-1` are promoted to singleton groups). Dense groups may exhibit mixed topical purity when shared technical terms co-occur.
+- **NER Domain Shift:** Model performance is strong on in-distribution templates but degrades on out-of-distribution issue-tracker jargon, package paths, and stack traces; empty canonical stubs (`The system shall.`) require analyst review.
+- **Ingestion Scope:** Architectural OAuth2 REST connectors exist for Jira, Slack, and JSON payloads via MongoDB persistence, while empirical validation covers annotated conversational corpora and public Apache Karaf Jira issues.
+- **Prioritisation Governance:** Deterministic 3-layer cascade (10-signal heuristic scoring, unified semantic arbitration, and post-arbitration 30% HIGH batch guard with optional uninvoked LLM audit hook). Priority labels are triage drafts and not substitutes for practitioner judgement.
 
 ---

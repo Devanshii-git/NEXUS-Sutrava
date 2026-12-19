@@ -26,9 +26,18 @@ FEATURES = [
 ]
 
 CONSTRAINTS = [
-    "within 2 seconds", "under heavy load", "during peak hours",
-    "before next release", "at all times", "in real-time",
+    "within 2 seconds", "under 1 second", "during peak hours",
+    "under heavy load", "before next release", "in real-time",
     "every 24 hours", "after authentication"
+]
+
+QUALITIES = [
+    "secure", "reliable", "fast", "responsive", "scalable",
+    "stable", "accessible", "efficient", "robust", "usable"
+]
+
+PRIORITIES = [
+    "urgent", "critical", "asap", "high priority", "p0", "p1"
 ]
 
 # Contrastive templates:
@@ -36,14 +45,13 @@ CONSTRAINTS = [
 # e.g., "The admin must view the user list within 2 seconds"
 # Here "user list" is FEATURE. "admin" is ACTOR.
 
-# Type 2: [ACTOR] operates on a [FEATURE] that shares no words.
-# e.g., "The user must view the dashboard within 2 seconds"
+# Type 2: [ACTOR] operates on a [FEATURE] that shares no words, plus QUALITY/PRIORITY clauses.
 
 TEMPLATES = [
-    ("The {A1} must {V} the {A2} {F_BASE} {C}", ["A1", "V", "A2", "F_BASE", "C"]),
-    ("{A1} shall {V} {A2}'s {F_BASE} {C}", ["A1", "V", "A2", "F_BASE", "C"]),
-    ("Ensure {A1} can {V} the {F_BASE} {C}", ["A1", "V", "F_BASE", "C"]),
-    ("The {F_BASE} must be {V}ed by the {A1} {C}", ["F_BASE", "V", "A1", "C"]),
+    ("The {A1} must {V} the {A2} {F_BASE} {C}. Also keep it {Q}.", ["A1", "V", "A2", "F_BASE", "C", "Q"]),
+    ("{A1} shall {V} {A2}'s {F_BASE} {C}. This is {P}.", ["A1", "V", "A2", "F_BASE", "C", "P"]),
+    ("Ensure {A1} can {V} the {F_BASE} {C} and keep it {Q}. This is {P}.", ["A1", "V", "F_BASE", "C", "Q", "P"]),
+    ("The {F_BASE} must be {V}ed by the {A1} {C}; ensure {Q} operation. Priority: {P}.", ["F_BASE", "V", "A1", "C", "Q", "P"]),
 ]
 
 SLOT_POOLS = {
@@ -51,7 +59,9 @@ SLOT_POOLS = {
     "A2": ACTORS,
     "V": ACTIONS,
     "F_BASE": ["dashboard", "settings", "profile", "log", "records", "panel", "module"],
-    "C": CONSTRAINTS
+    "C": CONSTRAINTS,
+    "Q": QUALITIES,
+    "P": PRIORITIES,
 }
 
 def generate_contrastive_sample():
@@ -113,6 +123,20 @@ def generate_contrastive_sample():
         idx = text.find("{C}")
         text = text.replace("{C}", val, 1)
         entities.append((idx, idx + len(val), "CONSTRAINT"))
+
+    # Process QUALITY
+    if "Q" in slots:
+        val = picks["Q"]
+        idx = text.find("{Q}")
+        text = text.replace("{Q}", val, 1)
+        entities.append((idx, idx + len(val), "QUALITY"))
+
+    # Process PRIORITY
+    if "P" in slots:
+        val = picks["P"]
+        idx = text.find("{P}")
+        text = text.replace("{P}", val, 1)
+        entities.append((idx, idx + len(val), "PRIORITY"))
         
     entities.sort(key=lambda e: e[0])
     

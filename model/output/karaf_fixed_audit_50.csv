@@ -1,0 +1,51 @@
+karaf_index,fixed_priority,layer1_score,override,author_plausible,audit_note,sentence
+163,MEDIUM,0,True,True,Plausible triage priority for issue/upgrade context,Please Upgrade to fix a potential DOS attack vector ->.
+28,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to Felix ConfigAdmin plugin interpolation 1.2.2.
+6,LOW,0,False,True,Plausible triage priority for issue/upgrade context,However sshconnection to Karaf server-4.3.1 is working fine via above library.
+189,LOW,0,False,True,Plausible triage priority for issue/upgrade context,"I would like to programmatically read the karaf.log file of an executed pax exam karaf integration test, to be able to assert if the file contains the text ""Exception""."
+70,MEDIUM,3,False,False,Implausible: non-urgent camel route config elevated by repeated 'When I' (+3),"When I'm trying to collect Camel metrics from multiple routes, I'm adding something like this: object.name.routes=org.apache.camel:context=camelContext,type=routes,name= to org.apache.karaf.decanter.collector.jmx-local.cfg."
+62,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Java 17 is not supported is minimum javase version.
+57,MEDIUM,0,True,True,Plausible triage priority for issue/upgrade context,Add JAAS Subject to Karaf shell session.
+35,MEDIUM,4,False,False,Implausible (under-rated): Critical DB failure ('no database connection') dropped to MEDIUM,Hibernate Core 5.4.32.Final issue resulting in no database connection.
+188,LOW,1,False,True,Plausible triage priority for issue/upgrade context,Add a way to get the path to the executing karaf in KarafTestSupport.
+26,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to Apache POM 28.
+173,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to commons-logging 1.3.4.
+202,LOW,1,False,False,Implausible (under-rated): runtime exception bug scored LOW,It gives me a message exception and when I have debugged the code remotely I see it throws exceptions at the following method: StringUtils.containsIgnoreCase().
+139,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to jansi 2.4.2.
+22,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to Felix WebConsole 4.8.2.
+151,MEDIUM,0,True,True,Plausible triage priority for issue/upgrade context,So please plan to update the 3pp so as to not miss the recent software and security updates.
+108,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to org.osgi.service.event 1.4.1.
+8,HIGH,9,False,True,Plausible triage priority for issue/upgrade context,Karaf client idle timeout doesn't work if longer than 60s (default for heart beat).
+7,HIGH,5,False,True,Plausible triage priority for issue/upgrade context,Karaf client ssh idleTimeout not working.
+23,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to Pax Logging 1.11.15.
+55,LOW,1,False,True,Plausible triage priority for issue/upgrade context,Require Java 11 to build karaf.git.
+59,LOW,1,False,True,Plausible triage priority for issue/upgrade context,karaf/shell/console ShellUtil: {noformat} AccessControlContext acc = AccessController.getContext(); final Subject subject = Subject.getSubject(acc); {noformat}.
+129,MEDIUM,3,False,False,Implausible: environment version metadata elevated by repeated 'karaf version' (+3),karaf version - 4.3.5 and 4.3.6 java version - openjdk 11.0.13 - (2021-10-19).
+154,MEDIUM,0.5,True,True,Plausible triage priority for issue/upgrade context,In CXF are two new security vulnerabilities reportet ([ [ So CXF should be updated to Version 3.5.5.
+203,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Yet it is failing to run this line.
+143,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to equinox 3.17.100.
+50,LOW,1,False,True,Plausible triage priority for issue/upgrade context,Add bootstrapping support for JDK 20.
+166,LOW,0,False,True,Plausible triage priority for issue/upgrade context,"Setting maven.compiler.release=17 results in: {noformat} [ERROR] Failed to execute goal org.apache.karaf.tooling:karaf-maven-plugin:4.3.6:assembly (process-resources) on project karaf4-parent: Unable to build assembly: Java version ""17"" is not supported -> [Help 1] org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.karaf.tooling:karaf-maven-plugin:4.3.6:assembly (process-resources) on project karaf4-parent: Unable to build assembly at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:215) at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156) at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148) at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117) at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (Lifecycl."
+193,LOW,1,False,True,Plausible triage priority for issue/upgrade context,After the creation of a vanilla Karaf installation w/ some additional components I did wrap the installation into a docker image/container.
+107,MEDIUM,3,False,False,Implausible: bundle version clause elevated by repeated 'Java 11' (+3),"packages if the bundle either requires Java 11, or later, or imports the org.osgi.framework package at a version >= 1.9."
+56,LOW,0,False,True,Plausible triage priority for issue/upgrade context,karaf.git effectively requires Java 11 to build.
+114,LOW,1,False,False,Implausible (under-rated): broken .kar deploy bug scored LOW,"But in {}4.2.14{}, on starting karaf {{FeaturesService > listFeatures()}} doesn't have entries for kar file feature."
+150,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to CXF 3.6.5.
+71,LOW,0.5,False,True,Plausible triage priority for issue/upgrade context,As a result I expect to see at least one metric for every route in Prometeus.
+1,HIGH,2,True,False,Implausible: verbose AccessControlException log elevated to HIGH despite 'color' (-2),"Configuration: Java Version: JDK 11 Karaf Version: 4.3.1 etc/system properties is configured as follows: java.security.policy==${karaf.etc}/all.policy org.osgi.framework.security=osgi When using Equinox as framework I get this error: ERROR [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=108, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1] java.security.AccessControlException: access denied (""java.lang.RuntimePermission"" ""getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG"") When using Felix as framework I get this one: [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.o."
+40,LOW,0,False,True,Plausible triage priority for issue/upgrade context,"Once connection done, we are trying to execute following command list | grep -i <bundleName>."
+190,LOW,1,False,True,Plausible triage priority for issue/upgrade context,"If Karaf is restarted, the configuration will be recreated."
+87,MEDIUM,0,True,True,Plausible triage priority for issue/upgrade context,Exception with 4.3.6 - Renci.SshNet.Common.SshAuthenticationException: Permission denied (password).
+195,LOW,0,False,True,Plausible triage priority for issue/upgrade context,"packages can be disabled with the instruction -noimportjava: true.{noformat} This also cross-references [OSGi R7| Attempting to use JDK11-specific features with the updated plugin and Karaf-4.3.7 ends up with: {noformat} [ERROR] SingleFeatureTest.installFeatureCatchAndLog(org.opendaylight.odlparent.featuretest.SingleFeatureTest)[repoUrl: file:/home/nite/odl/infrautils/features/odl-infrautils-diagstatus/target/feature/feature.xml, Feature: odl-infrautils-diagstatus 3."
+39,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to Hibernate Validator 7.0.2.Final.
+186,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to easymock 4.3.
+86,MEDIUM,3,False,False,Implausible: narrative intro sentence elevated by repeated 'karaf server' (+3),We are trying to connect to karaf server 4.3.6 via ssh in C# using ssh.net library ([ .
+196,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to orientdb-client 3.2.15.
+187,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Prototype whether this idea works and implement it if it does.
+97,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Codify that requirement in maven-enforcer-plugin.
+24,HIGH,6,False,True,Plausible triage priority for issue/upgrade context,"Karaf: Upgrade org.apache.felix.cm.json due to vulnerability Version org.apache.felix.cm.json-1.0.6.jar is marked with a vulnerability The vulnerability looks like a red-herring, but still users complain, and it will be easier if we could use a slightly newer version."
+91,LOW,0,False,True,Plausible triage priority for issue/upgrade context,"When starting child instance (in the InstanceService), the path used in --patch-module is not fully correct (relative to root instance instead of absolute path)."
+88,LOW,0,False,True,Plausible triage priority for issue/upgrade context,"This is from test client: {code:java} karaf@root()> date Jun Mon 17 14:41:50 2024 karaf@root()> date Jun Mon 17 14:50:08 2024 karaf@root(config)> config:list | grep ssh ssh = org.apache.karaf.shell.ssh featuresBoot = instance/4.4.6, package/4.4.6, log/4.4.6, ssh/4.4.6, framework/4.4.6, system/."
+183,LOW,0,False,True,Plausible triage priority for issue/upgrade context,Upgrade to geronimo-json1.1spec 1.5.
+67,LOW,0,False,True,Plausible triage priority for issue/upgrade context,I can't use pax connection factory because camel are now expected to jakarta.jms.ConnectionFactory not the oldest javax.jms.ConnectionFactory so how to do ?
+11,HIGH,7,False,False,Implausible: narrative opener elevated to HIGH by 'When I' (+3) + 'error' (+4),When I run the karaf shell I get the following error in log.

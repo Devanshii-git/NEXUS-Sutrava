@@ -1,0 +1,881 @@
+[
+  [
+    "Upgrade to OSGi R8.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          18,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to org.osgi.util.promise 1.3.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          38,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to Felix SCR 2.2.12.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          27,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to Felix eventadmin 1.6.4.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          33,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to Felix Framework 7.0.4.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          32,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "We should update target to v4.4.9.",
+    {
+      "entities": [
+        [
+          0,
+          2,
+          "ACTOR"
+        ],
+        [
+          10,
+          16,
+          "ACTION"
+        ],
+        [
+          17,
+          23,
+          "FEATURE"
+        ],
+        [
+          24,
+          33,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Add JDK20 packages in etc/jre.properties.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          18,
+          "FEATURE"
+        ],
+        [
+          19,
+          40,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Add constants for up to Java 18.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          13,
+          "FEATURE"
+        ],
+        [
+          18,
+          31,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Remove karaf.specs.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTION"
+        ],
+        [
+          7,
+          18,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Add additional dependencies to karaf-bom.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          27,
+          "FEATURE"
+        ],
+        [
+          28,
+          40,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to modello-maven-plugin 2.0.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          37,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to maven-javadoc-plugin 3.3.2.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          37,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade maven-assembly-plugin to 3.6.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          8,
+          29,
+          "FEATURE"
+        ],
+        [
+          30,
+          38,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade maven artifacts to mitigate CVE-2021-26291.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          8,
+          23,
+          "FEATURE"
+        ],
+        [
+          24,
+          50,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to maven-gpg-plugin 3.2.7.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          33,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to maven-dependency-plugin 3.3.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          40,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to maven-filtering 3.3.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          32,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to Pax Logging 1.11.12.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          30,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade sling-commons-johnzon to 1.2.14.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          8,
+          29,
+          "FEATURE"
+        ],
+        [
+          30,
+          39,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to commons-pool2 2.9.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          30,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to commons-io 2.10.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          28,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to commons-lang 3.13.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          30,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to commons-compress 1.27.1.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          34,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to xmlunit 1.6.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          22,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to commons-io 2.19.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          28,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Make the inclusion of camel history configurable.",
+    {
+      "entities": [
+        [
+          0,
+          4,
+          "ACTION"
+        ],
+        [
+          9,
+          35,
+          "FEATURE"
+        ],
+        [
+          36,
+          48,
+          "QUALITY"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to lucene 8.9.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          23,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to lucene 9.5.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          23,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Upgrade to easymock 5.4.0.",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          11,
+          25,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "KARAF-7727: Fix org.osgi.util.promise version and use properties.",
+    {
+      "entities": [
+        [
+          12,
+          15,
+          "ACTION"
+        ],
+        [
+          16,
+          45,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Resolver parallelism can fail on kubernetes as the resolverParallelism is not accurate.",
+    {
+      "entities": [
+        [
+          0,
+          20,
+          "FEATURE"
+        ],
+        [
+          30,
+          43,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The default should be at least 2.",
+    {
+      "entities": [
+        [
+          4,
+          11,
+          "FEATURE"
+        ],
+        [
+          22,
+          32,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "KARAF-7690: add jdk.net to the exported packages.",
+    {
+      "entities": [
+        [
+          12,
+          15,
+          "ACTION"
+        ],
+        [
+          16,
+          23,
+          "FEATURE"
+        ],
+        [
+          24,
+          48,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Fix export packages globally for jre.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          19,
+          "FEATURE"
+        ],
+        [
+          29,
+          36,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Add missing java.nio.file.spi to etc/jre.properties.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          29,
+          "FEATURE"
+        ],
+        [
+          30,
+          51,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Karaf server SSH connection not happing via ssh.net dll.",
+    {
+      "entities": [
+        [
+          0,
+          12,
+          "ACTOR"
+        ],
+        [
+          13,
+          27,
+          "FEATURE"
+        ],
+        [
+          40,
+          55,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Apache Karaf should update to use later versions of Maven resolver etc so that this vulnerability is mitigated.",
+    {
+      "entities": [
+        [
+          0,
+          12,
+          "ACTOR"
+        ],
+        [
+          20,
+          26,
+          "ACTION"
+        ],
+        [
+          52,
+          66,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Set default resolution parallelism to 2.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          34,
+          "FEATURE"
+        ],
+        [
+          35,
+          39,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The examples and itests are missing and need a JSON configuration use case.",
+    {
+      "entities": [
+        [
+          4,
+          23,
+          "FEATURE"
+        ],
+        [
+          40,
+          44,
+          "ACTION"
+        ],
+        [
+          47,
+          74,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Cache is cleared on every login via the initialize method 2.",
+    {
+      "entities": [
+        [
+          0,
+          5,
+          "FEATURE"
+        ],
+        [
+          9,
+          16,
+          "ACTION"
+        ],
+        [
+          17,
+          31,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Fix influxdb appender headers.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          29,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Add JAAS Subject to SSH shell session.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          16,
+          "FEATURE"
+        ],
+        [
+          17,
+          37,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Equinox 3.17.100 should fix warnings when starting Karaf with Java 17.",
+    {
+      "entities": [
+        [
+          0,
+          16,
+          "ACTOR"
+        ],
+        [
+          24,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          36,
+          "FEATURE"
+        ],
+        [
+          37,
+          69,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Not tested any other 4.3 versions.",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "I use Oracle JDK 11.0.13.",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "I pushed fixed images.",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "Tested with Karaf 4.3.5/JDK11, no problem, no exception in the log.",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "Hi, I have installed Apache karaf 4.4.6 .",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "4.2.10, 4.2.11 and 4.3.0 AFAIR.",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "I will include in a 4.4.9.",
+    {
+      "entities": []
+    }
+  ],
+  [
+    "Issue(s): 1.",
+    {
+      "entities": []
+    }
+  ]
+]

@@ -1,0 +1,126 @@
+{
+  "elapsed_seconds": 347.24,
+  "dedup_input_sentences": 840,
+  "e2e_reproducible": {
+    "n_groups": 6,
+    "n_multi_member_clusters": 0,
+    "n_singletons": 6,
+    "multi_member_total_reqs": 0,
+    "multi_member_size_range": [
+      0,
+      0
+    ],
+    "silhouette_non_noise": 0.0,
+    "n_requirements": 6,
+    "priority_counts": {
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 2
+    },
+    "no_action": 3,
+    "no_feature": 1,
+    "no_actor": 3,
+    "stub_exact_the_system_shall": 0,
+    "ends_with_shall_dot": 0,
+    "markup_code_or_noformat_hits": 0,
+    "malformed_group_names": [],
+    "guard_demotions": 2,
+    "overrides_logged": 1,
+    "unexplained_high": 0,
+    "conf_min": 0.5333,
+    "conf_median": 0.55565,
+    "conf_max": 0.6973
+  },
+  "karaf_reproducible": {
+    "n_groups": 156,
+    "n_multi_member_clusters": 44,
+    "n_singletons": 112,
+    "multi_member_total_reqs": 534,
+    "multi_member_size_range": [
+      4,
+      37
+    ],
+    "silhouette_non_noise": 0.6629,
+    "n_requirements": 646,
+    "priority_counts": {
+      "HIGH": 46,
+      "MEDIUM": 154,
+      "LOW": 446
+    },
+    "no_action": 468,
+    "no_feature": 358,
+    "no_actor": 613,
+    "stub_exact_the_system_shall": 275,
+    "ends_with_shall_dot": 284,
+    "markup_code_or_noformat_hits": 0,
+    "malformed_group_names": [],
+    "guard_demotions": 0,
+    "overrides_logged": 58,
+    "unexplained_high": 0,
+    "conf_min": 0.5008,
+    "conf_median": 0.5461,
+    "conf_max": 0.6816
+  },
+  "karaf_reproducible_ablation": {
+    "n": 646,
+    "l1_only": {
+      "HIGH": 19,
+      "MEDIUM": 131,
+      "LOW": 496
+    },
+    "l1_plus_guard": {
+      "counts": {
+        "HIGH": 19,
+        "MEDIUM": 131,
+        "LOW": 496
+      },
+      "guard_demotions": 0
+    },
+    "l1_plus_arbitration": {
+      "HIGH": 46,
+      "MEDIUM": 154,
+      "LOW": 446
+    },
+    "full_fixed_3layer": {
+      "counts": {
+        "HIGH": 46,
+        "MEDIUM": 154,
+        "LOW": 446
+      },
+      "overrides": 58,
+      "guard_demotions": 0,
+      "unexplained_high": 0
+    }
+  },
+  "urgent_stress_18_ablation": {
+    "n": 18,
+    "l1_only": {
+      "HIGH": 0,
+      "MEDIUM": 14,
+      "LOW": 4
+    },
+    "l1_plus_guard": {
+      "counts": {
+        "HIGH": 0,
+        "MEDIUM": 14,
+        "LOW": 4
+      },
+      "guard_demotions": 0
+    },
+    "l1_plus_arbitration": {
+      "HIGH": 14,
+      "MEDIUM": 0,
+      "LOW": 4
+    },
+    "full_fixed_3layer": {
+      "counts": {
+        "HIGH": 5,
+        "MEDIUM": 9,
+        "LOW": 4
+      },
+      "overrides": 14,
+      "guard_demotions": 9,
+      "unexplained_high": 0
+    }
+  }
+}

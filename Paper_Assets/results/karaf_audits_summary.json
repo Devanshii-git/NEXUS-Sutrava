@@ -1,0 +1,138 @@
+{
+  "detection_100": {
+    "n": 100,
+    "tp": 59,
+    "fp": 17,
+    "tn": 22,
+    "fn": 2,
+    "gold_pos": 61,
+    "pred_pos": 76,
+    "precision": 0.7763,
+    "precision_95ci": [
+      0.6707,
+      0.8554
+    ],
+    "recall": 0.9672,
+    "recall_95ci": [
+      0.8881,
+      0.991
+    ],
+    "f1": 0.8613,
+    "accuracy": 0.81,
+    "accuracy_95ci": [
+      0.7222,
+      0.8749
+    ]
+  },
+  "cluster_purity_10": {
+    "n_clusters": 10,
+    "total_items": 125,
+    "matched_items": 113,
+    "micro_weighted_purity": 0.904,
+    "micro_95ci": [
+      0.8397,
+      0.9442
+    ],
+    "macro_purity": 0.8729,
+    "per_cluster": [
+      {
+        "group_id": "REQ-037",
+        "group_name": "Before Invoking",
+        "dominant_topic": "OSGi Configuration Service PID & JSON extension handling",
+        "matched": 10,
+        "size": 10,
+        "purity": 1.0
+      },
+      {
+        "group_id": "REQ-030",
+        "group_name": "Limit Dependency",
+        "dominant_topic": "Feature & third-party dependency loading scope",
+        "matched": 3,
+        "size": 8,
+        "purity": 0.375
+      },
+      {
+        "group_id": "REQ-034",
+        "group_name": "Fix Warnings",
+        "dominant_topic": "JDK / Java runtime compatibility and build requirements",
+        "matched": 11,
+        "size": 11,
+        "purity": 1.0
+      },
+      {
+        "group_id": "REQ-014",
+        "group_name": "Thread Pile Up",
+        "dominant_topic": "LDAP login module cache synchronization & cleanup",
+        "matched": 10,
+        "size": 10,
+        "purity": 1.0
+      },
+      {
+        "group_id": "REQ-041",
+        "group_name": "Reproduced By",
+        "dominant_topic": "SSH client idleTimeout and ssh.net connection failures",
+        "matched": 6,
+        "size": 7,
+        "purity": 0.8571
+      },
+      {
+        "group_id": "REQ-036",
+        "group_name": "Execute Use Of It",
+        "dominant_topic": "Database / SQL / JDBC connection issues",
+        "matched": 5,
+        "size": 8,
+        "purity": 0.625
+      },
+      {
+        "group_id": "REQ-010",
+        "group_name": "Prepared Add Websocket Proxy",
+        "dominant_topic": "Jetty & Pax Web servlet proxy upgrades",
+        "matched": 13,
+        "size": 14,
+        "purity": 0.9286
+      },
+      {
+        "group_id": "REQ-002",
+        "group_name": "Upgrade Upgrade",
+        "dominant_topic": "Maven plugin, POM, and build artifact upgrades",
+        "matched": 33,
+        "size": 35,
+        "purity": 0.9429
+      },
+      {
+        "group_id": "REQ-016",
+        "group_name": "Upgrade",
+        "dominant_topic": "Pax Web / Pax URL OSGi container upgrades",
+        "matched": 10,
+        "size": 10,
+        "purity": 1.0
+      },
+      {
+        "group_id": "REQ-006",
+        "group_name": "Provide Upgrade",
+        "dominant_topic": "Apache CXF upgrades and vulnerability scoping",
+        "matched": 12,
+        "size": 12,
+        "purity": 1.0
+      }
+    ],
+    "cluster_bootstrap_10000_micro_95ci": [
+      0.7895,
+      0.9737
+    ],
+    "cluster_bootstrap_10000_macro_95ci": [
+      0.7353,
+      0.98
+    ],
+    "ci_method": "10,000-resample cluster-level bootstrap (seed=42); item-level micro_95ci retained only for backward provenance"
+  },
+  "priority_audit_50": {
+    "plausible_count": 45,
+    "n": 50,
+    "rate": 0.9,
+    "wilson_95ci": [
+      0.7864,
+      0.9565
+    ]
+  }
+}

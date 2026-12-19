@@ -224,6 +224,20 @@ Requirement #2
 
 ---
 
+## Implementation & Reproducibility Notes (Module-Level Details)
+
+- **Classifier validation protocol (`requirement_classifier/train.py`):** Carves an internal stratified `80/20` (`48` train / `12` validation, `seed=42`) split from `data/requirement_classification/train.csv` for checkpoint selection; `test.csv` (`100` sentences) is evaluated once post-training to avoid selection leakage, saving `output/classifier_metrics.json`, `output/classifier_predictions.csv`, `output/classifier_training_log.json`, and ROC plots.
+- **Classical CV & McNemar test (`evaluation/reproduce_classical_cv_and_mcnemar.py`):** Reproduces Table 4's stratified five-fold cross-validation (`TF-IDF` unigrams+bigrams, `stop_words='english'`, `seed=42`) for Logistic Regression, `LinearSVC`, and `MultinomialNB`, and computes McNemar's exact test against DistilBERT.
+- **Prioritisation cascade & batch distribution guard (`prioritization/prioritizer.py`, `prioritization/final_arbiter.py`, `inference_pipeline/pipeline.py`, `output_generator/generator.py`):**
+  - *Layer 1 (`RequirementPrioritizer`):* Scores 10 signals (`PRIORITY_INDICATOR` `+3`, urgency keywords `+3`, business value `+3`, time constraints `+2`, negative sentiment `+4`, impact words `+4`, `QUALITY_ATTRIBUTE` `+1`, cosmetic `-2`, modal strength `+1`/`+0.5`, batch mention frequency `+3`/`+1`).
+  - *Layer 2 (`FinalPriorityArbiter`):* Applies unified domain-semantic arbitration (business criticality, failure/blocking patterns, urgency, mandatory modals, user-impact scope, cosmetic demotion) and logs overrides onto `priority_reasons` and JSON `domain_overrides`. (`semantic_corrector.py` is retained only for legacy reference; `FinalPriorityArbiter` subsumes its checks.)
+  - *Layer 3 (`apply_batch_distribution_guard`):* Runs once **batch-wide after arbitration** to cap `HIGH` priority share at `<= 30%`.
+  - *Optional Layer 4 (`prioritization/llm_auditor.py`):* Advisory LLM disagreement hook (`enable_llm_audit=False` by default, no override path; disabled in all experiments).
+  - Run `python evaluation/reproduce_guard_fix.py` to reproduce the 150 sampled Karaf issue export (`karaf_150_sampled_issues.csv`), the fixed Karaf (`206` items) & E2E (`7` items) cascade outputs, and the 18-item urgent stress test.
+- **Multi-seed NER validation (`evaluation/run_ner_multiseed.py`):** Trains `ner_model/config.cfg` (`spacy.batch_by_words.v1`, `16–32` words/batch, `max_steps=2500`, `grad_factor=1.0`) across multiple seeds (`42`, `123`) on `train.spacy` (`4,722`) / `dev.spacy` (`591`) and evaluates on `test.spacy` (`592`).
+
+---
+
 ## License
 
 Academic research project — for educational purposes.

@@ -1,0 +1,151 @@
+Issue key,Issue Type,Priority,Created,Updated
+KARAF-7620,Dependency upgrade,Major,26/Nov/22 12:51,26/Nov/22 16:44
+KARAF-7113,Bug,Major,19/Apr/21 05:43,04/May/21 06:44
+KARAF-7646,Dependency upgrade,Major,31/Jan/23 15:20,16/Feb/23 17:49
+KARAF-7644,Dependency upgrade,Major,31/Jan/23 15:19,03/Feb/23 14:33
+KARAF-7639,Bug,Major,21/Jan/23 23:24,03/Jul/25 05:02
+KARAF-7510,Dependency upgrade,Major,06/Jul/22 05:58,06/Jul/22 07:24
+KARAF-7301,Dependency upgrade,Major,19/Dec/21 06:27,19/Dec/21 15:04
+KARAF-7394,Dependency upgrade,Major,20/Feb/22 12:43,20/Mar/22 10:30
+KARAF-7439,Improvement,Major,25/May/22 13:43,05/Feb/25 15:21
+KARAF-7977,Improvement,Major,10/Jul/25 14:01,02/Sep/25 17:10
+KARAF-7399,Dependency upgrade,Major,01/Mar/22 11:40,26/May/22 05:12
+KARAF-7472,Dependency upgrade,Major,24/Jun/22 09:17,03/Jul/22 19:02
+KARAF-7788,Dependency upgrade,Major,13/Dec/23 16:06,15/Dec/23 04:40
+KARAF-7944,Question,Major,26/Feb/25 19:56,26/Feb/25 19:56
+KARAF-7686,Bug,Major,03/Apr/23 08:50,17/Apr/23 11:41
+KARAF-7968,Bug,Major,29/Jun/25 10:44,03/Jul/25 03:26
+KARAF-7768,Improvement,Major,27/Sep/23 16:28,29/Sep/25 11:43
+KARAF-7105,Question,Minor,13/Apr/21 16:45,14/Apr/21 07:47
+KARAF-7574,Improvement,Major,12/Oct/22 09:11,13/Oct/22 07:31
+KARAF-7934,Dependency upgrade,Major,16/Jan/25 16:19,17/Jan/25 16:08
+KARAF-7057,Dependency upgrade,Major,03/Mar/21 08:29,03/Mar/21 14:49
+KARAF-7836,Dependency upgrade,Major,13/Jun/24 07:32,05/Nov/24 12:55
+KARAF-7139,Dependency upgrade,Major,06/May/21 08:04,06/May/21 13:42
+KARAF-7365,Task,Major,30/Jan/22 06:10,19/Apr/22 09:10
+KARAF-7936,Dependency upgrade,Major,16/Jan/25 16:52,17/Jan/25 06:56
+KARAF-7940,Dependency upgrade,Major,22/Jan/25 05:34,20/Feb/25 15:27
+KARAF-7696,Task,Major,14/Jun/23 14:51,21/Jul/23 05:41
+KARAF-7140,Dependency upgrade,Major,07/May/21 15:52,08/May/21 04:03
+KARAF-7253,Dependency upgrade,Major,10/Sep/21 12:02,12/Sep/21 05:34
+KARAF-7346,Dependency upgrade,Major,12/Jan/22 10:04,02/Feb/22 09:27
+KARAF-7681,Task,Major,22/Mar/23 08:47,05/Sep/23 13:03
+KARAF-7184,Bug,Major,22/Jun/21 15:17,22/Jun/21 15:41
+KARAF-7442,Dependency upgrade,Major,26/May/22 05:03,05/Jun/22 04:56
+KARAF-7660,Dependency upgrade,Major,31/Jan/23 15:50,07/Feb/23 17:35
+KARAF-7727,Dependency upgrade,Major,21/Jul/23 05:02,02/Jan/24 17:42
+KARAF-7495,Dependency upgrade,Major,24/Jun/22 11:59,26/Jun/22 06:16
+KARAF-7708,Improvement,Minor,10/Jul/23 18:23,21/Jul/23 05:57
+KARAF-7497,Dependency upgrade,Major,24/Jun/22 12:00,25/Jun/22 12:00
+KARAF-7355,Bug,Major,13/Jan/22 16:20,14/Jan/22 07:34
+KARAF-7984,Dependency upgrade,Major,25/Jul/25 05:29,26/Jul/25 09:17
+KARAF-7557,Dependency upgrade,Major,05/Oct/22 09:08,07/Oct/22 09:25
+KARAF-7588,Improvement,Minor,17/Oct/22 15:46,18/Oct/22 06:24
+KARAF-7785,Dependency upgrade,Major,13/Dec/23 16:02,15/Dec/23 04:42
+KARAF-7470,Dependency upgrade,Major,24/Jun/22 09:14,06/Jul/22 07:33
+KARAF-7373,Dependency upgrade,Major,07/Feb/22 06:16,03/Apr/22 05:14
+KARAF-7054,Dependency upgrade,Major,01/Mar/21 13:40,03/Mar/21 15:54
+KARAF-7216,Dependency upgrade,Major,03/Jul/21 05:13,06/Jul/21 11:22
+KARAF-7384,Dependency upgrade,Major,07/Feb/22 06:22,31/Mar/22 15:26
+KARAF-7272,Dependency upgrade,Major,04/Nov/21 14:14,06/Nov/21 05:46
+KARAF-7228,Dependency upgrade,Major,26/Jul/21 12:45,24/Aug/21 08:57
+KARAF-7638,Improvement,Major,15/Jan/23 09:52,12/Feb/23 06:48
+KARAF-7411,Dependency upgrade,Major,03/Apr/22 06:12,18/Dec/22 15:11
+KARAF-7898,Bug,Major,20/Dec/24 16:04,13/Jan/25 07:02
+KARAF-7528,Dependency upgrade,Major,08/Aug/22 06:01,02/Sep/22 09:00
+KARAF-7451,Improvement,Major,13/Jun/22 08:18,28/Jun/22 03:37
+KARAF-7811,Dependency upgrade,Major,28/Mar/24 09:36,31/Mar/24 06:16
+KARAF-7529,Dependency upgrade,Major,08/Aug/22 06:26,01/Sep/22 12:17
+KARAF-7690,Bug,Major,30/Apr/23 21:50,08/Sep/23 06:30
+KARAF-7553,Task,Major,19/Sep/22 16:42,05/Oct/22 08:42
+KARAF-7490,Dependency upgrade,Major,24/Jun/22 11:56,28/Jun/22 03:59
+KARAF-7865,Dependency upgrade,Major,26/Sep/24 13:08,02/Oct/24 16:41
+KARAF-7863,Dependency upgrade,Major,26/Sep/24 13:04,02/Oct/24 16:44
+KARAF-7764,Task,Major,24/Sep/23 23:10,02/Oct/23 05:46
+KARAF-7691,Bug,Minor,02/May/23 12:03,28/Mar/24 13:57
+KARAF-7162,Dependency upgrade,Major,25/May/21 05:54,08/Jun/21 09:53
+KARAF-7963,Dependency upgrade,Major,07/May/25 13:38,05/Jul/25 15:04
+KARAF-7753,Bug,Major,20/Sep/23 07:06,15/Mar/24 12:12
+KARAF-7448,Bug,Critical,06/Jun/22 16:04,05/Sep/22 18:04
+KARAF-7215,Dependency upgrade,Major,03/Jul/21 05:11,06/Jul/21 11:22
+KARAF-7078,Dependency upgrade,Major,23/Mar/21 14:01,27/Mar/21 18:02
+KARAF-7143,Dependency upgrade,Major,07/May/21 15:54,23/Nov/21 15:57
+KARAF-7756,Dependency upgrade,Major,22/Sep/23 21:22,23/Sep/23 05:29
+KARAF-7710,Bug,Major,19/Jul/23 09:01,21/Jul/23 06:01
+KARAF-7167,Dependency upgrade,Major,29/May/21 04:53,14/Jun/21 08:28
+KARAF-7400,Bug,Major,06/Mar/22 10:42,28/Mar/24 13:17
+KARAF-7155,Bug,Major,19/May/21 22:33,12/Dec/21 06:08
+KARAF-7679,Improvement,Major,13/Mar/23 07:49,06/Sep/23 09:32
+KARAF-7625,Dependency upgrade,Major,19/Dec/22 09:52,19/Dec/22 17:09
+KARAF-7110,Bug,Blocker,18/Apr/21 23:59,19/Apr/21 00:14
+KARAF-7127,Bug,Major,29/Apr/21 08:48,07/Sep/21 16:02
+KARAF-7743,Dependency upgrade,Major,03/Sep/23 04:34,03/Sep/23 09:25
+KARAF-7947,Dependency upgrade,Major,08/Apr/25 08:42,28/Jul/25 05:29
+KARAF-7794,Dependency upgrade,Major,24/Dec/23 06:06,28/Jul/25 06:33
+KARAF-7223,Dependency upgrade,Major,18/Jul/21 07:14,14/Oct/22 12:19
+KARAF-7582,Dependency upgrade,Major,14/Oct/22 13:27,14/Oct/22 16:43
+KARAF-7919,Dependency upgrade,Major,03/Jan/25 06:47,05/Jan/25 06:25
+KARAF-7941,IT Help,Major,24/Jan/25 17:51,20/Feb/25 15:29
+KARAF-7671,Task,Major,22/Feb/23 20:02,05/Oct/25 06:54
+KARAF-7895,Dependency upgrade,Major,19/Dec/24 14:35,28/Dec/24 05:48
+KARAF-7830,Question,Major,05/Jun/24 08:35,19/Jun/24 06:59
+KARAF-7075,Bug,Major,17/Mar/21 09:12,16/May/21 05:44
+KARAF-7776,Question,Major,25/Oct/23 07:51,10/Jul/25 06:48
+KARAF-7116,Dependency upgrade,Major,19/Apr/21 14:09,23/Apr/21 11:50
+KARAF-7066,Dependency upgrade,Major,05/Mar/21 14:57,07/Mar/21 06:05
+KARAF-7619,Dependency upgrade,Major,26/Nov/22 05:52,28/Nov/22 10:29
+KARAF-7737,Task,Minor,08/Aug/23 05:37,28/Aug/23 11:49
+KARAF-7415,Dependency upgrade,Major,07/Apr/22 05:42,07/Apr/22 08:59
+KARAF-7868,Dependency upgrade,Major,26/Sep/24 13:10,01/Oct/24 15:08
+KARAF-7605,Bug,Minor,06/Nov/22 19:23,18/Dec/22 15:26
+KARAF-7929,Bug,Minor,11/Jan/25 07:23,13/Jan/25 07:03
+KARAF-7867,Dependency upgrade,Major,26/Sep/24 13:09,01/Oct/24 13:35
+KARAF-7839,Bug,Minor,17/Jun/24 13:41,13/Jul/24 05:16
+KARAF-7420,Dependency upgrade,Major,10/Apr/22 09:34,19/Apr/22 09:10
+KARAF-7544,Story,Major,06/Sep/22 10:08,19/Dec/23 18:06
+KARAF-7669,Bug,Major,11/Feb/23 05:57,07/Sep/23 08:17
+KARAF-7499,Improvement,Major,25/Jun/22 05:54,09/Jan/23 09:08
+KARAF-7539,Dependency upgrade,Major,01/Sep/22 09:19,05/Sep/22 13:33
+KARAF-7736,Improvement,Minor,30/Jul/23 16:42,08/Sep/23 03:46
+KARAF-7063,Dependency upgrade,Major,05/Mar/21 14:54,07/Mar/21 06:07
+KARAF-7354,Bug,Major,13/Jan/22 14:42,13/Jan/22 16:11
+KARAF-7650,Dependency upgrade,Major,31/Jan/23 15:29,13/Feb/23 16:41
+KARAF-7319,Dependency upgrade,Major,06/Jan/22 13:07,08/Jan/22 10:06
+KARAF-7795,Bug,Major,09/Jan/24 12:40,30/Mar/24 06:26
+KARAF-7704,Bug,Major,27/Jun/23 09:37,05/Feb/25 15:19
+KARAF-7805,Improvement,Minor,05/Feb/24 16:41,03/Jul/25 07:50
+KARAF-7142,Dependency upgrade,Major,07/May/21 15:54,08/May/21 04:06
+KARAF-7441,Dependency upgrade,Major,26/May/22 05:03,26/May/22 14:53
+KARAF-7431,Bug,Major,02/May/22 11:13,14/Aug/25 11:30
+KARAF-7366,Bug,Critical,01/Feb/22 07:52,04/Feb/22 09:07
+KARAF-7305,Bug,Major,26/Dec/21 11:37,28/Dec/21 05:08
+KARAF-7067,Dependency upgrade,Major,05/Mar/21 14:58,08/Mar/21 05:24
+KARAF-7909,Dependency upgrade,Major,03/Jan/25 06:42,06/Jan/25 10:18
+KARAF-7393,Bug,Major,10/Feb/22 11:00,06/Jul/22 06:32
+KARAF-7885,Improvement,Major,20/Nov/24 09:32,06/Feb/25 07:21
+KARAF-7079,Dependency upgrade,Major,24/Mar/21 14:19,25/Mar/21 04:48
+KARAF-7630,Dependency upgrade,Major,05/Jan/23 16:46,06/Jan/23 13:45
+KARAF-7313,Dependency upgrade,Major,02/Jan/22 06:55,05/Jun/22 04:46
+KARAF-7501,Dependency upgrade,Major,28/Jun/22 10:34,04/Jul/22 05:21
+KARAF-7716,Dependency upgrade,Major,21/Jul/23 04:53,27/Jul/23 05:49
+KARAF-7927,Bug,Minor,07/Jan/25 05:42,10/Jan/25 07:02
+KARAF-7257,New Feature,Major,23/Sep/21 13:03,01/Oct/21 07:29
+KARAF-7772,Dependency upgrade,Major,18/Oct/23 11:36,15/Dec/23 13:10
+KARAF-7465,Dependency upgrade,Major,24/Jun/22 09:07,03/Jul/22 15:57
+KARAF-7534,Improvement,Major,14/Aug/22 07:00,16/Aug/22 14:10
+KARAF-7401,Bug,Major,07/Mar/22 09:21,12/Apr/22 06:09
+KARAF-7484,Dependency upgrade,Major,24/Jun/22 11:53,29/Jun/22 09:28
+KARAF-7059,Dependency upgrade,Major,03/Mar/21 15:58,04/Mar/21 15:09
+KARAF-7942,IT Help,Major,04/Feb/25 17:16,20/Feb/25 15:30
+KARAF-7146,Improvement,Major,08/May/21 03:56,16/Jun/21 03:45
+KARAF-7792,New Feature,Major,15/Dec/23 12:38,11/Jan/25 07:12
+KARAF-7074,Bug,Major,17/Mar/21 08:47,25/Mar/21 07:51
+KARAF-7675,Bug,Major,06/Mar/23 08:48,06/Mar/23 10:24
+KARAF-7356,Bug,Critical,13/Jan/22 17:11,18/Apr/22 13:27
+KARAF-7759,Dependency upgrade,Major,22/Sep/23 22:11,23/Sep/23 04:54
+KARAF-7478,Dependency upgrade,Major,24/Jun/22 09:20,29/Jun/22 09:37
+KARAF-7958,Dependency upgrade,Major,07/May/25 13:33,03/Jul/25 07:48
+KARAF-7314,Bug,Major,02/Jan/22 15:17,27/Jan/22 18:51
+KARAF-7475,Dependency upgrade,Major,24/Jun/22 09:18,29/Jun/22 11:58
+KARAF-7790,Dependency upgrade,Major,13/Dec/23 16:07,14/Dec/23 09:00
+KARAF-7664,Dependency upgrade,Major,31/Jan/23 15:53,14/Feb/23 06:29

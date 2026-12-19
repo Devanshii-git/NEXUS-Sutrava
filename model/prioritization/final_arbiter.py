@@ -60,6 +60,7 @@ CRITICAL_FEATURES = {
     "subscription", "refund", "charge", "wallet", "pricing",
     # Security
     "authorization", "permission", "role", "access control", "rbac",
+    "accesscontrolexception", "vulnerability", "vulnerable",
     "encryption", "decrypt", "ssl", "tls", "certificate", "firewall",
     "audit log", "compliance",
     # Infrastructure
@@ -77,8 +78,11 @@ FAILURE_PATTERNS = [
     re.compile(r"(system|service|server|app)\s+(down|crash|fail|offline)", re.I),
     re.compile(r"production\s+(issue|incident|outage|failure|bug)", re.I),
     re.compile(r"(data\s+)?(loss|leak|breach|corruption)", re.I),
-    re.compile(r"(no\s+workaround|completely\s+broken|not\s+working)", re.I),
-    re.compile(r"(security|vulnerability|exploit|attack)", re.I),
+    re.compile(r"(no\s+workaround|completely\s+broken|not\s+working|isn'?t\s+working|stopped\s+working)", re.I),
+    re.compile(r"\bpermission\s+denied\b", re.I),
+    re.compile(r"\b(security\s+(?:issue|bug|flaw|breach|exception|vulnerability|problem|error|policy)|accesscontrolexception|cve-\d{4}-\d+|vulnerability|exploit|attack)\b", re.I),
+    re.compile(r"\b(doesn'?t|does\s+not|failed\s+to|unable\s+to)\s+(work|connect|authenticate|login|start|init)\b", re.I),
+    re.compile(r"\bno\s+\w+\s+connection\b", re.I),
     re.compile(r"(customers?|users?)\s+(unable|cannot|affected)", re.I),
     re.compile(r"(failing|fails?|broken)\s+(in|on|for|during)", re.I),
     re.compile(r"(deadline|launch\s+date|release\s+blocker)", re.I),
@@ -329,7 +333,11 @@ class FinalPriorityArbiter:
             + all_features + ner_features + ner_actions
         )
 
-        matched = [cf for cf in CRITICAL_FEATURES if cf in searchable]
+        matched = [cf for cf in CRITICAL_FEATURES if re.search(rf"\b{re.escape(cf)}\b", searchable)]
+        for cve_m in re.finditer(r"\bcve-\d{4}-\d+\b", searchable):
+            cve_tag = cve_m.group(0).upper()
+            if cve_tag not in matched:
+                matched.append(cve_tag)
         if matched:
             return (
                 5.0,

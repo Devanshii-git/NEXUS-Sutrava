@@ -97,7 +97,7 @@
 
 > **Canonical:** sun/ shall init JMXConnectorServer.
 
-**Priority: MEDIUM** | Confidence: 57.4%
+**Priority: MEDIUM** | Classifier Confidence: 0.5736
   - User pain point identified showing negative sentiment: 'error' (+4)
   - Repeatedly requested feature ('init JMXConnectorServer' mentioned 2x) (+1)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -113,7 +113,7 @@
 
 > **Canonical:** The system shall When using, When using.
 
-**Priority: HIGH** | Confidence: 57.1%
+**Priority: HIGH** | Classifier Confidence: 0.5714
   - User pain point identified showing negative sentiment: 'error, problem' (+4)
   - Cosmetic/minor classification: 'color' (-2)
 
@@ -126,7 +126,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: HIGH** | Confidence: 55.5%
+**Priority: HIGH** | Classifier Confidence: 0.5550
   - User pain point identified showing negative sentiment: 'error, problem' (+4)
   - Cosmetic/minor classification: 'color' (-2)
 
@@ -140,7 +140,7 @@
 
 > **Canonical:** The system shall persistence unit.
 
-**Priority: HIGH** | Confidence: 55.2%
+**Priority: HIGH** | Classifier Confidence: 0.5517
   - High business value detected: 'legal' (+3)
   - User pain point identified showing negative sentiment: 'error, problem' (+4)
 
@@ -156,7 +156,7 @@
 
 > **Canonical:** frontend shall resolve authservice-.
 
-**Priority: MEDIUM** | Confidence: 57.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5732
   - User pain point identified showing negative sentiment: 'missing' (+4)
 
 ---
@@ -179,7 +179,7 @@
 
 > **Canonical:** The system shall Karaf server.
 
-**Priority: MEDIUM** | Confidence: 57.8%
+**Priority: MEDIUM** | Classifier Confidence: 0.5780
   - Highly requested feature ('Karaf server' mentioned 3x) (+3)
 
 **REQ-016.2:** However sshconnection to Karaf server-4.3.1 is working fine via above library.
@@ -193,7 +193,7 @@
 
 > **Canonical:** The system shall working Karaf server-4.3.1.
 
-**Priority: LOW** | Confidence: 56.8%
+**Priority: LOW** | Classifier Confidence: 0.5684
   - No priority signals detected
 
 **REQ-016.3:** Karaf client ssh idleTimeout not working.
@@ -206,7 +206,7 @@
 
 > **Canonical:** The system shall Karaf client.
 
-**Priority: MEDIUM** | Confidence: 55.9%
+**Priority: MEDIUM** | Classifier Confidence: 0.5590
   - High risk impact word detected: 'timeout' (+4)
   - Repeatedly requested feature ('Karaf client' mentioned 2x) (+1)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -223,7 +223,7 @@
 
 > **Canonical:** The system shall work Karaf client if longer.
 
-**Priority: MEDIUM** | Confidence: 58.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5821
   - User pain point identified showing negative sentiment: 'timeout' (+4)
   - High risk impact word detected: 'timeout' (+4)
   - Repeatedly requested feature ('Karaf client' mentioned 2x) (+1)
@@ -240,7 +240,7 @@
 
 > **Canonical:** bug was shall vanilla karaf.
 
-**Priority: HIGH** | Confidence: 56.1%
+**Priority: HIGH** | Classifier Confidence: 0.5609
   - User pain point identified showing negative sentiment: 'bug, timeout' (+4)
   - High risk impact word detected: 'timeout' (+4)
   - Repeatedly requested feature ('vanilla karaf' mentioned 2x) (+1)
@@ -266,7 +266,7 @@
 
 > **Canonical:** Apache Karaf shall when running.
 
-**Priority: MEDIUM** | Confidence: 55.8%
+**Priority: MEDIUM** | Classifier Confidence: 0.5575
   - User pain point identified showing negative sentiment: 'error' (+4)
 
 **REQ-017.2:** When I run the karaf shell I get the following error in log.
@@ -281,7 +281,7 @@
 
 > **Canonical:** The system shall run When I in log.
 
-**Priority: MEDIUM** | Confidence: 56.5%
+**Priority: MEDIUM** | Classifier Confidence: 0.5655
   - User pain point identified showing negative sentiment: 'error' (+4)
   - Highly requested feature ('When I' mentioned 4x) (+3)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -296,7 +296,7 @@
 
 > **Canonical:** The system shall Remove karaf.specs.
 
-**Priority: LOW** | Confidence: 52.4%
+**Priority: LOW** | Classifier Confidence: 0.5242
   - No priority signals detected
 
 **REQ-017.4:** I am facing a strange problem while upgrading karaf from 4.2.9 to 4.2.14.
@@ -310,7 +310,7 @@
 
 > **Canonical:** The system shall facing strange problem.
 
-**Priority: MEDIUM** | Confidence: 50.5%
+**Priority: MEDIUM** | Classifier Confidence: 0.5048
   - User pain point identified showing negative sentiment: 'problem' (+4)
 
 **REQ-017.5:** Please suggest how to resolve this issue with karaf 4.3.6 or 4.2.15.
@@ -324,7 +324,7 @@
 
 > **Canonical:** The system shall resolve issue.
 
-**Priority: HIGH** | Confidence: 54.0%
+**Priority: HIGH** | Classifier Confidence: 0.5397
   - User pain point identified showing negative sentiment: 'issue' (+4)
   - Highly requested feature ('karaf 4.3.6' mentioned 3x) (+3)
 
@@ -338,7 +338,7 @@
 
 > **Canonical:** The system shall karaf 4.2.13.
 
-**Priority: MEDIUM** | Confidence: 52.9%
+**Priority: MEDIUM** | Classifier Confidence: 0.5295
   - User pain point identified showing negative sentiment: 'issue' (+4)
 
 ---
@@ -360,7 +360,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: HIGH** | Confidence: 57.4%
+**Priority: HIGH** | Classifier Confidence: 0.5742
   - User pain point identified showing negative sentiment: 'issue' (+4)
 
 **REQ-002.2:** But there seems some issue in fetching the database connection.
@@ -373,7 +373,7 @@
 
 > **Canonical:** database connection shall.
 
-**Priority: HIGH** | Confidence: 51.6%
+**Priority: HIGH** | Classifier Confidence: 0.5156
   - User pain point identified showing negative sentiment: 'issue' (+4)
 
 **REQ-002.3:** {noformat} org.hibernate.orm.core - 5.4.32.Final | HHH000342: Could not obtain connection to query metadata org.hibernate.HibernateException: Unable to determine Dialect to use [name=, majorVersion=0]; user must register resolver or explicitly set 'hibernate.dialect'{noformat} h4.
@@ -387,7 +387,7 @@
 
 > **Canonical:** The system shall obtain resolver or.
 
-**Priority: HIGH** | Confidence: 57.4%
+**Priority: HIGH** | Classifier Confidence: 0.5738
   - High importance due to mandatory requirement ('must') (+1)
 
 **REQ-002.4:** This occurs either via config:delete or webconsole.
@@ -399,7 +399,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 60.0%
+**Priority: LOW** | Classifier Confidence: 0.5999
   - No priority signals detected
 
 **REQ-002.5:** Upgrade to Hibernate Validator 7.0.2.Final.
@@ -412,7 +412,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 56.8%
+**Priority: LOW** | Classifier Confidence: 0.5679
   - No priority signals detected
 
 **REQ-002.6:** Once connection done, we are trying to execute following command list | grep -i <bundleName>.
@@ -426,7 +426,7 @@
 
 > **Canonical:** The system shall execute following command.
 
-**Priority: LOW** | Confidence: 60.3%
+**Priority: LOW** | Classifier Confidence: 0.6034
   - No priority signals detected
 
 **REQ-002.7:** Below are the exceptions from 4.2.15 : This throws exception while executing the above command saying 'connection is reset'.
@@ -440,7 +440,7 @@
 
 > **Canonical:** The system shall above command with reset requirements.
 
-**Priority: LOW** | Confidence: 59.8%
+**Priority: LOW** | Classifier Confidence: 0.5976
   - Specifies essential quality attributes: 'reset' (+1)
 
 ---
@@ -463,7 +463,7 @@
 
 > **Canonical:** api shall.
 
-**Priority: LOW** | Confidence: 57.5%
+**Priority: LOW** | Classifier Confidence: 0.5748
   - No priority signals detected
 
 **REQ-007.2:** Hello i have a very basic camel route (trying to consume and log Kafka topic message): {code:java} @Override public void configure() throws Exception { super.configure(); from(kafka()) .routeId(INPUTBROKERROUTEID) .log("KAFKA BODY ::: ${body}"); } private static String kafka() { return new StringBuilder("kafka:") .append("{{kafka.topic}}") .append("?brokers=") .append("{{kafka.brokers}}") .append("&groupId=") .append("{{kafka.group.id}}") .append("&clientId=") .append("myClientId") .append("&autoOffsetReset=") .append("earliest") .append("&saslMechanism=") .append("PLAIN") .append("&securityProtocol=") .append(SASLPLAINTEXT) .append("&saslJaasConfig=") .append(saslJ.
@@ -476,7 +476,7 @@
 
 > **Canonical:** The system shall very basic.
 
-**Priority: MEDIUM** | Confidence: 58.8%
+**Priority: MEDIUM** | Classifier Confidence: 0.5876
   - Repeatedly requested feature ('camel route' mentioned 2x) (+1)
 
 **REQ-007.3:** camel 4 jms + pax.
@@ -489,7 +489,7 @@
 
 > **Canonical:** The system shall camel 4.
 
-**Priority: LOW** | Confidence: 52.7%
+**Priority: LOW** | Classifier Confidence: 0.5269
   - No priority signals detected
 
 **REQ-007.4:** I can't use pax connection factory because camel are now expected to jakarta.jms.ConnectionFactory not the oldest javax.jms.ConnectionFactory so how to do ?
@@ -503,7 +503,7 @@
 
 > **Canonical:** The system shall use pax connection.
 
-**Priority: LOW** | Confidence: 52.6%
+**Priority: LOW** | Classifier Confidence: 0.5263
   - No priority signals detected
 
 **REQ-007.5:** Steps to reproduce Base installation {code:java} cd /opt/ tar -xvf apache-karaf-4.4.1.tar.gz ln -s /opt/apache-karaf-4.4.1 /opt/apache-karaf cd /opt/apache-karaf/bin ./karaf{code} Feature installation {code:java} feature:repo-add hawtio 2.14.5 feature:repo-add activemq 5.17.1 feature:repo-add camel 3.14.3 feature:install pax-web-jetty feature:install hawtio activemq-broker-noweb camel camel-jms jms camel-http camel-servlet camel-swagger-java camel-ftp camel-jackson camel-jsonpath camel-json-validator camel-zipfile camel-velo.
@@ -516,7 +516,7 @@
 
 > **Canonical:** The system shall Base installation.
 
-**Priority: LOW** | Confidence: 57.4%
+**Priority: LOW** | Classifier Confidence: 0.5737
   - No priority signals detected
 
 **REQ-007.6:** Duplicate metric names when using JMX collector and camel routes.
@@ -529,7 +529,7 @@
 
 > **Canonical:** The system shall when using.
 
-**Priority: LOW** | Confidence: 55.9%
+**Priority: LOW** | Classifier Confidence: 0.5592
   - Repeatedly requested feature ('when using' mentioned 2x) (+1)
 
 **REQ-007.7:** When I'm trying to collect Camel metrics from multiple routes, I'm adding something like this: object.name.routes=org.apache.camel:context=camelContext,type=routes,name= to org.apache.karaf.decanter.collector.jmx-local.cfg.
@@ -543,7 +543,7 @@
 
 > **Canonical:** The system shall collect When I.
 
-**Priority: MEDIUM** | Confidence: 54.4%
+**Priority: MEDIUM** | Classifier Confidence: 0.5444
   - Highly requested feature ('When I' mentioned 4x) (+3)
 
 **REQ-007.8:** As a result I expect to see at least one metric for every route in Prometeus.
@@ -557,7 +557,7 @@
 
 > **Canonical:** The system shall see at least.
 
-**Priority: LOW** | Confidence: 53.1%
+**Priority: LOW** | Classifier Confidence: 0.5310
   - Medium importance due to expected requirement ('expect') (+0.5)
 
 **REQ-007.9:** But only one metric is added, because all MBeans for routes have the same property name, like Counter, so I have exception in PropemeteusServlet on code line: gauge = Gauge.build().name(convertedProperty).help(property + "." + entry.getKey()).register(); Error message tells that gauge with this name is already registered.
@@ -569,7 +569,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: HIGH** | Confidence: 57.6%
+**Priority: HIGH** | Classifier Confidence: 0.5765
   - User pain point identified showing negative sentiment: 'error' (+4)
 
 **REQ-007.10:** Hi, I am upgrading my camel java project from camel-core 2.22.0 to 3.22.3 and also upgraded to java11 from java8.
@@ -583,7 +583,7 @@
 
 > **Canonical:** The system shall upgrading camel java.
 
-**Priority: LOW** | Confidence: 56.5%
+**Priority: LOW** | Classifier Confidence: 0.5653
   - No priority signals detected
 
 ---
@@ -607,7 +607,7 @@
 
 > **Canonical:** API migration shall Support JDK.
 
-**Priority: HIGH** | Confidence: 57.8%
+**Priority: HIGH** | Classifier Confidence: 0.5782
   - No priority signals detected
 
 **REQ-008.2:** The JDK JAAS API is undergoing transition to better support Virtual Threads by removing APIs that utilize ThreadLocal in favor of StoredValue.
@@ -623,7 +623,7 @@
 
 > **Canonical:** API shall support Virtual Threads undergoing transition.
 
-**Priority: LOW** | Confidence: 58.9%
+**Priority: LOW** | Classifier Confidence: 0.5894
   - No priority signals detected
 
 **REQ-008.3:** JDK 11 and 17 do not support the end-state JAAS APIs (specifically Subject.current()) 2.
@@ -638,7 +638,7 @@
 
 > **Canonical:** APIs shall support end-.
 
-**Priority: LOW** | Confidence: 57.7%
+**Priority: LOW** | Classifier Confidence: 0.5766
   - No priority signals detected
 
 **REQ-008.4:** Mixing JAAS APIs will break if users switch JDKs for the same Karaf and any code that uses JAAS security APIs.
@@ -653,7 +653,7 @@
 
 > **Canonical:** APIs shall break if users.
 
-**Priority: MEDIUM** | Confidence: 59.4%
+**Priority: MEDIUM** | Classifier Confidence: 0.5938
   - High importance due to mandatory requirement ('will') (+1)
 
 **REQ-008.5:** API combinations: doAs() + AccessController <-- deprecated for removal callAs() + Subject.current() <-- first available in JDK 18 (or JDK 21 LTS) There is not a current solution to provide: 1.
@@ -667,7 +667,7 @@
 
 > **Canonical:** API shall provide.
 
-**Priority: LOW** | Confidence: 57.3%
+**Priority: LOW** | Classifier Confidence: 0.5733
   - No priority signals detected
 
 **REQ-008.6:** Seamless transition for Karaf users across JDKs, unless the starting supported LTS version is JDK 21 2.
@@ -681,7 +681,7 @@
 
 > **Canonical:** The system shall unless Karaf users.
 
-**Priority: LOW** | Confidence: 59.4%
+**Priority: LOW** | Classifier Confidence: 0.5935
   - No priority signals detected
 
 **REQ-008.7:** Consistent JAAS API usage across Karaf.
@@ -694,7 +694,7 @@
 
 > **Canonical:** API shall.
 
-**Priority: LOW** | Confidence: 57.4%
+**Priority: LOW** | Classifier Confidence: 0.5744
   - No priority signals detected
 
 **REQ-008.8:** Add support for JDK 20.
@@ -707,7 +707,7 @@
 
 > **Canonical:** Add support shall.
 
-**Priority: LOW** | Confidence: 58.1%
+**Priority: LOW** | Classifier Confidence: 0.5809
   - No priority signals detected
 
 **REQ-008.9:** Add bootstrapping support for JDK 20.
@@ -721,7 +721,7 @@
 
 > **Canonical:** Add bootstrapping shall support.
 
-**Priority: LOW** | Confidence: 58.4%
+**Priority: LOW** | Classifier Confidence: 0.5841
   - Repeatedly requested feature ('support for' mentioned 2x) (+1)
 
 **REQ-008.10:** Upgrade to JNA 5.13.0.
@@ -735,7 +735,7 @@
 
 > **Canonical:** Upgrade shall JNA 5.13.0.
 
-**Priority: LOW** | Confidence: 55.4%
+**Priority: LOW** | Classifier Confidence: 0.5538
   - No priority signals detected
 
 **REQ-008.11:** Add JDK20 packages in etc/jre.properties.
@@ -748,7 +748,7 @@
 
 > **Canonical:** The system shall Add JDK20.
 
-**Priority: LOW** | Confidence: 58.5%
+**Priority: LOW** | Classifier Confidence: 0.5851
   - No priority signals detected
 
 **REQ-008.12:** As noted in it seems we can remove our patching of javax.xml(.ws) by including SPI Fly directly in the system.
@@ -762,7 +762,7 @@
 
 > **Canonical:** The system shall remove patching of.
 
-**Priority: LOW** | Confidence: 58.2%
+**Priority: LOW** | Classifier Confidence: 0.5824
   - No priority signals detected
 
 **REQ-008.13:** The importing of java.
@@ -774,7 +774,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 52.1%
+**Priority: LOW** | Classifier Confidence: 0.5215
   - No priority signals detected
 
 **REQ-008.14:** Require Java 11 to build karaf.git.
@@ -788,7 +788,7 @@
 
 > **Canonical:** The system shall build Require Java.
 
-**Priority: LOW** | Confidence: 58.8%
+**Priority: LOW** | Classifier Confidence: 0.5881
   - High importance due to mandatory requirement ('require') (+1)
 
 **REQ-008.15:** karaf.git effectively requires Java 11 to build.
@@ -801,7 +801,7 @@
 
 > **Canonical:** Java 11 shall.
 
-**Priority: LOW** | Confidence: 59.1%
+**Priority: LOW** | Classifier Confidence: 0.5908
   - No priority signals detected
 
 **REQ-008.16:** Add JAAS Subject to Karaf shell session.
@@ -814,7 +814,7 @@
 
 > **Canonical:** The system shall Add JAAS.
 
-**Priority: HIGH** | Confidence: 56.8%
+**Priority: HIGH** | Classifier Confidence: 0.5675
   - No priority signals detected
 
 **REQ-008.17:** We need to stick the JAAS Subject on the Karaf Shell Session to allow commands and other utilities the ability to get the current logged in user.
@@ -829,7 +829,7 @@
 
 > **Canonical:** The system shall stick JAAS Subject in user.
 
-**Priority: HIGH** | Confidence: 59.9%
+**Priority: HIGH** | Classifier Confidence: 0.5987
   - High importance due to mandatory requirement ('need') (+1)
   - Repeatedly requested feature ('JAAS Subject' mentioned 2x) (+1)
   - Highly requested feature ('Karaf Shell' mentioned 4x) (+3)
@@ -844,7 +844,7 @@
 
 > **Canonical:** The system shall karaf/.
 
-**Priority: LOW** | Confidence: 56.2%
+**Priority: LOW** | Classifier Confidence: 0.5621
   - Repeatedly requested feature ('karaf/' mentioned 2x) (+1)
 
 **REQ-008.19:** Equinox 3.17.100 should fix warnings when starting Karaf with Java 17.
@@ -858,7 +858,7 @@
 
 > **Canonical:** The system shall fix warnings when.
 
-**Priority: LOW** | Confidence: 59.6%
+**Priority: LOW** | Classifier Confidence: 0.5963
   - Medium importance due to expected requirement ('should') (+0.5)
 
 **REQ-008.20:** Upgrade to jline 3.21.0.
@@ -872,7 +872,7 @@
 
 > **Canonical:** Upgrade shall jline 3.21.0.
 
-**Priority: LOW** | Confidence: 57.5%
+**Priority: LOW** | Classifier Confidence: 0.5752
   - No priority signals detected
 
 **REQ-008.21:** Java 17 is not supported is minimum javase version.
@@ -886,7 +886,7 @@
 
 > **Canonical:** Java 17 shall minimum javase.
 
-**Priority: LOW** | Confidence: 56.6%
+**Priority: LOW** | Classifier Confidence: 0.5660
   - No priority signals detected
 
 ---
@@ -908,7 +908,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.2%
+**Priority: LOW** | Classifier Confidence: 0.5721
   - No priority signals detected
 
 **REQ-010.2:** Before karaf-4.4, it was possible to implement a REST bundle mapped to "/example/api" root context path beside a WAB bundle mapped to inner "/example" context path : REST services are available at "/example/api" from any "/example" frontend resource hosted in the WAB.
@@ -925,7 +925,7 @@
 
 > **Canonical:** frontend resource shall implement REST bundle with available requirements Before karaf-4.4.
 
-**Priority: MEDIUM** | Confidence: 60.4%
+**Priority: MEDIUM** | Classifier Confidence: 0.6036
   - Specifies essential quality attributes: 'available' (+1)
   - Highly requested feature ('REST bundle' mentioned 3x) (+3)
 
@@ -939,7 +939,7 @@
 
 > **Canonical:** The system shall "target/.
 
-**Priority: LOW** | Confidence: 55.7%
+**Priority: LOW** | Classifier Confidence: 0.5570
   - No priority signals detected
 
 **REQ-010.4:** Deleting a factory configuration doesn't delete the associated json file.
@@ -953,7 +953,7 @@
 
 > **Canonical:** The system shall delete factory configuration.
 
-**Priority: HIGH** | Confidence: 60.4%
+**Priority: HIGH** | Classifier Confidence: 0.6035
   - Repeatedly requested feature ('factory configuration' mentioned 2x) (+1)
 
 **REQ-010.5:** Clean argument should not remove log folder by default.
@@ -967,7 +967,7 @@
 
 > **Canonical:** The system shall remove log folder.
 
-**Priority: LOW** | Confidence: 60.5%
+**Priority: LOW** | Classifier Confidence: 0.6052
   - Medium importance due to expected requirement ('should') (+0.5)
 
 **REQ-010.6:** {{clean}} removes the {{data}} folder including {{log}} folder.
@@ -980,7 +980,7 @@
 
 > **Canonical:** The system shall {{.
 
-**Priority: MEDIUM** | Confidence: 59.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5902
   - Highly requested feature ('{{' mentioned 7x) (+3)
 
 **REQ-010.7:** Modify contextPath.
@@ -993,7 +993,7 @@
 
 > **Canonical:** The system shall Modify contextPath.
 
-**Priority: LOW** | Confidence: 58.3%
+**Priority: LOW** | Classifier Confidence: 0.5833
   - No priority signals detected
 
 **REQ-010.8:** Is there any way to change the context path for the webconsole feature from the default /system/console to eg: /foo/console?
@@ -1007,7 +1007,7 @@
 
 > **Canonical:** The system shall change context path.
 
-**Priority: MEDIUM** | Confidence: 58.6%
+**Priority: MEDIUM** | Classifier Confidence: 0.5861
   - Highly requested feature ('context path' mentioned 4x) (+3)
 
 **REQ-010.9:** Alternatively, how can the global root context path be changed from / to /foo in Karaf?
@@ -1021,7 +1021,7 @@
 
 > **Canonical:** The system shall global root context path.
 
-**Priority: LOW** | Confidence: 55.0%
+**Priority: LOW** | Classifier Confidence: 0.5499
   - No priority signals detected
 
 **REQ-010.10:** Add recursive folder / regex scanning in file collector.
@@ -1034,7 +1034,7 @@
 
 > **Canonical:** Add recursive shall.
 
-**Priority: LOW** | Confidence: 58.8%
+**Priority: LOW** | Classifier Confidence: 0.5878
   - No priority signals detected
 
 **REQ-010.11:** Instead of having a single line via path property, the file collector should support base folder + regex to find all related files.
@@ -1048,7 +1048,7 @@
 
 > **Canonical:** The system shall support single line.
 
-**Priority: LOW** | Confidence: 61.2%
+**Priority: LOW** | Classifier Confidence: 0.6120
   - Medium importance due to expected requirement ('should') (+0.5)
   - Repeatedly requested feature ('file collector' mentioned 2x) (+1)
 
@@ -1073,7 +1073,7 @@
 
 > **Canonical:** Key authentication shall ecdsa keys.
 
-**Priority: HIGH** | Confidence: 57.4%
+**Priority: HIGH** | Classifier Confidence: 0.5743
   - No priority signals detected
 
 **REQ-015.2:** We are trying to connect to karaf server 4.3.6 via ssh in C# using ssh.net library ([ .
@@ -1087,7 +1087,7 @@
 
 > **Canonical:** The system shall connect karaf server.
 
-**Priority: MEDIUM** | Confidence: 57.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5725
   - Highly requested feature ('karaf server' mentioned 3x) (+3)
 
 **REQ-015.3:** Exception with 4.3.6 - Renci.SshNet.Common.SshAuthenticationException: Permission denied (password).
@@ -1099,7 +1099,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: HIGH** | Confidence: 56.5%
+**Priority: HIGH** | Classifier Confidence: 0.5648
   - No priority signals detected
 
 **REQ-015.4:** This is from test client: {code:java} karaf@root()> date Jun Mon 17 14:41:50 2024 karaf@root()> date Jun Mon 17 14:50:08 2024 karaf@root(config)> config:list | grep ssh ssh = org.apache.karaf.shell.ssh featuresBoot = instance/4.4.6, package/4.4.6, log/4.4.6, ssh/4.4.6, framework/4.4.6, system/.
@@ -1113,7 +1113,7 @@
 
 > **Canonical:** java} shall grep ssh.
 
-**Priority: LOW** | Confidence: 57.0%
+**Priority: LOW** | Classifier Confidence: 0.5704
   - No priority signals detected
 
 ---
@@ -1136,7 +1136,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 55.3%
+**Priority: LOW** | Classifier Confidence: 0.5526
   - No priority signals detected
 
 **REQ-005.2:** Upgrade to jansi 2.4.2.
@@ -1149,7 +1149,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 56.9%
+**Priority: LOW** | Classifier Confidence: 0.5694
   - No priority signals detected
 
 **REQ-005.3:** Upgrade to Aries Proxy 1.1.14.
@@ -1163,7 +1163,7 @@
 
 > **Canonical:** Upgrade shall Aries Proxy.
 
-**Priority: LOW** | Confidence: 57.9%
+**Priority: LOW** | Classifier Confidence: 0.5791
   - No priority signals detected
 
 **REQ-005.4:** Upgrade to Aries SpiFly 1.3.5.
@@ -1177,7 +1177,7 @@
 
 > **Canonical:** Upgrade shall Aries SpiFly.
 
-**Priority: LOW** | Confidence: 53.2%
+**Priority: LOW** | Classifier Confidence: 0.5320
   - No priority signals detected
 
 **REQ-005.5:** Upgrade to Aries Transaction Blueprint 2.3.0.
@@ -1190,7 +1190,7 @@
 
 > **Canonical:** The system shall Aries Transaction.
 
-**Priority: HIGH** | Confidence: 58.7%
+**Priority: HIGH** | Classifier Confidence: 0.5869
   - No priority signals detected
 
 **REQ-005.6:** Upgrade to equinox 3.17.100.
@@ -1203,7 +1203,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 55.2%
+**Priority: LOW** | Classifier Confidence: 0.5522
   - No priority signals detected
 
 ---
@@ -1227,7 +1227,7 @@
 
 > **Canonical:** The system shall after enable framework, -security.
 
-**Priority: HIGH** | Confidence: 58.7%
+**Priority: HIGH** | Classifier Confidence: 0.5867
   - No priority signals detected
 
 ---
@@ -1250,7 +1250,7 @@
 
 > **Canonical:** Key based shall.
 
-**Priority: HIGH** | Confidence: 54.9%
+**Priority: HIGH** | Classifier Confidence: 0.5495
   - No priority signals detected
 
 ---
@@ -1273,7 +1273,7 @@
 
 > **Canonical:** The system shall manual [.
 
-**Priority: HIGH** | Confidence: 57.2%
+**Priority: HIGH** | Classifier Confidence: 0.5716
   - No priority signals detected
 
 ---
@@ -1297,7 +1297,7 @@
 
 > **Canonical:** Upgrade shall Web 7.2.27.
 
-**Priority: LOW** | Confidence: 55.9%
+**Priority: LOW** | Classifier Confidence: 0.5594
   - No priority signals detected
 
 **REQ-003.2:** Upgrade to Felix Http Jetty 5.1.34.
@@ -1310,7 +1310,7 @@
 
 > **Canonical:** The system shall Http Jetty.
 
-**Priority: LOW** | Confidence: 56.2%
+**Priority: LOW** | Classifier Confidence: 0.5625
   - No priority signals detected
 
 **REQ-003.3:** Upgrade to Jetty 9.4.50.v20221201.
@@ -1324,7 +1324,7 @@
 
 > **Canonical:** Upgrade shall Jetty 9.4.50.v20221201.
 
-**Priority: LOW** | Confidence: 53.6%
+**Priority: LOW** | Classifier Confidence: 0.5358
   - No priority signals detected
 
 **REQ-003.4:** Upgrade to Pax Web 8.0.30.
@@ -1338,7 +1338,7 @@
 
 > **Canonical:** Upgrade shall Web 8.0.30.
 
-**Priority: LOW** | Confidence: 57.8%
+**Priority: LOW** | Classifier Confidence: 0.5779
   - No priority signals detected
 
 **REQ-003.5:** Upgrade to lucene 8.11.1.
@@ -1351,7 +1351,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 57.2%
+**Priority: LOW** | Classifier Confidence: 0.5724
   - No priority signals detected
 
 **REQ-003.6:** Upgrade to Pax Web 7.3.13.
@@ -1365,7 +1365,7 @@
 
 > **Canonical:** Upgrade shall Web 7.3.13.
 
-**Priority: LOW** | Confidence: 58.3%
+**Priority: LOW** | Classifier Confidence: 0.5827
   - No priority signals detected
 
 **REQ-003.7:** Upgrade to Felix WebConsole 4.8.2.
@@ -1377,7 +1377,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.5%
+**Priority: LOW** | Classifier Confidence: 0.5747
   - No priority signals detected
 
 **REQ-003.8:** Upgrade to Pax Logging 1.11.15.
@@ -1391,7 +1391,7 @@
 
 > **Canonical:** Upgrade shall Logging 1.11.15.
 
-**Priority: LOW** | Confidence: 58.6%
+**Priority: LOW** | Classifier Confidence: 0.5864
   - No priority signals detected
 
 **REQ-003.9:** Karaf: Upgrade org.apache.felix.cm.json due to vulnerability Version org.apache.felix.cm.json-1.0.6.jar is marked with a vulnerability The vulnerability looks like a red-herring, but still users complain, and it will be easier if we could use a slightly newer version.
@@ -1408,7 +1408,7 @@
 
 > **Canonical:** vulnerability looks shall use Upgrade org.apache.felix.cm.json marked, easier if.
 
-**Priority: HIGH** | Confidence: 56.6%
+**Priority: HIGH** | Classifier Confidence: 0.5656
   - High risk impact word detected: 'vulnerability' (+4)
   - High importance due to mandatory requirement ('will') (+1)
   - Repeatedly requested feature ('Upgrade org.apache.felix.cm.json' mentioned 2x) (+1)
@@ -1422,7 +1422,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 53.7%
+**Priority: LOW** | Classifier Confidence: 0.5367
   - No priority signals detected
 
 **REQ-003.11:** Upgrade to Apache POM 28.
@@ -1434,7 +1434,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 56.3%
+**Priority: LOW** | Classifier Confidence: 0.5629
   - No priority signals detected
 
 **REQ-003.12:** Upgrade to Felix WebConsole 4.7.0.
@@ -1446,7 +1446,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.4%
+**Priority: LOW** | Classifier Confidence: 0.5742
   - No priority signals detected
 
 **REQ-003.13:** Upgrade to Felix ConfigAdmin plugin interpolation 1.2.2.
@@ -1458,7 +1458,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 58.2%
+**Priority: LOW** | Classifier Confidence: 0.5823
   - No priority signals detected
 
 **REQ-003.14:** Upgrade to Pax URL 2.6.16.
@@ -1471,7 +1471,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 58.4%
+**Priority: LOW** | Classifier Confidence: 0.5841
   - No priority signals detected
 
 **REQ-003.15:** Upgrade to Pax Web 8.0.15.
@@ -1485,7 +1485,7 @@
 
 > **Canonical:** Upgrade shall Web 8.0.15.
 
-**Priority: LOW** | Confidence: 57.8%
+**Priority: LOW** | Classifier Confidence: 0.5782
   - No priority signals detected
 
 ---
@@ -1508,7 +1508,7 @@
 
 > **Canonical:** The system shall plugin 3.3.2.
 
-**Priority: LOW** | Confidence: 58.5%
+**Priority: LOW** | Classifier Confidence: 0.5849
   - No priority signals detected
 
 **REQ-001.2:** Fix --patch-module on Instance startup.
@@ -1521,7 +1521,7 @@
 
 > **Canonical:** Fix --patch shall.
 
-**Priority: LOW** | Confidence: 59.7%
+**Priority: LOW** | Classifier Confidence: 0.5973
   - No priority signals detected
 
 **REQ-001.3:** When starting child instance (in the InstanceService), the path used in --patch-module is not fully correct (relative to root instance instead of absolute path).
@@ -1535,7 +1535,7 @@
 
 > **Canonical:** The system shall When starting child, in --patch-.
 
-**Priority: LOW** | Confidence: 59.7%
+**Priority: LOW** | Classifier Confidence: 0.5974
   - No priority signals detected
 
 **REQ-001.4:** Upgrade to maven-bundle-plugin 5.1.2.
@@ -1547,7 +1547,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 58.2%
+**Priority: LOW** | Classifier Confidence: 0.5822
   - No priority signals detected
 
 **REQ-001.5:** Upgrade maven-remote-resources-plugin to 3.1.0.
@@ -1560,7 +1560,7 @@
 
 > **Canonical:** Upgrade maven shall.
 
-**Priority: LOW** | Confidence: 58.0%
+**Priority: LOW** | Classifier Confidence: 0.5803
   - No priority signals detected
 
 **REQ-001.6:** Upgrade to exec-maven-plugin 3.5.0.
@@ -1572,7 +1572,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.6%
+**Priority: LOW** | Classifier Confidence: 0.5760
   - No priority signals detected
 
 **REQ-001.7:** Use maven-invoker-plugin version from Apache POM.
@@ -1585,7 +1585,7 @@
 
 > **Canonical:** The system shall Use maven.
 
-**Priority: LOW** | Confidence: 57.5%
+**Priority: LOW** | Classifier Confidence: 0.5749
   - No priority signals detected
 
 **REQ-001.8:** maven-bundle-plugin-5.1.5 has adopted bnd-6.2.0, which means the following is in effect by default ( [ ): {noformat} Bnd will now import java.
@@ -1599,7 +1599,7 @@
 
 > **Canonical:** The system shall import java.
 
-**Priority: MEDIUM** | Confidence: 60.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.6003
   - High importance due to mandatory requirement ('will') (+1)
   - Highly requested feature ('java.' mentioned 10x) (+3)
 
@@ -1612,7 +1612,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 59.6%
+**Priority: LOW** | Classifier Confidence: 0.5961
   - No priority signals detected
 
 **REQ-001.10:** Upgrade to maven wagon 3.5.2.
@@ -1626,7 +1626,7 @@
 
 > **Canonical:** Upgrade shall wagon 3.5.2.
 
-**Priority: LOW** | Confidence: 54.4%
+**Priority: LOW** | Classifier Confidence: 0.5443
   - No priority signals detected
 
 **REQ-001.11:** Upgrade to exec-maven-plugin 3.0.0.
@@ -1638,7 +1638,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.6%
+**Priority: LOW** | Classifier Confidence: 0.5765
   - No priority signals detected
 
 **REQ-001.12:** Upgrade maven artifacts to mitigate CVE-2021-26291.
@@ -1651,7 +1651,7 @@
 
 > **Canonical:** The system shall Upgrade maven.
 
-**Priority: LOW** | Confidence: 55.7%
+**Priority: LOW** | Classifier Confidence: 0.5567
   - Repeatedly requested feature ('Upgrade maven' mentioned 2x) (+1)
 
 **REQ-001.13:** The fix for the specified CVE is Maven 3.8.1+.
@@ -1664,7 +1664,7 @@
 
 > **Canonical:** The system shall Maven 3.8.1.
 
-**Priority: LOW** | Confidence: 57.6%
+**Priority: LOW** | Classifier Confidence: 0.5762
   - No priority signals detected
 
 **REQ-001.14:** Upgrade to maven-dependency-plugin 3.3.0.
@@ -1676,7 +1676,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 58.2%
+**Priority: LOW** | Classifier Confidence: 0.5816
   - No priority signals detected
 
 ---
@@ -1699,7 +1699,7 @@
 
 > **Canonical:** The system shall init JMXConnectorServer.
 
-**Priority: LOW** | Confidence: 54.1%
+**Priority: LOW** | Classifier Confidence: 0.5407
   - Repeatedly requested feature ('init JMXConnectorServer' mentioned 2x) (+1)
 
 **REQ-011.2:** Can you help me what I am missing here AuthConfigFactory error: java.lang.ClassNotFoundException: org.apache.geronimo.components.jaspi.AuthConfigFactoryImpl not found by org.apache.geronimo.specs.geronimo-jaspic1.0spec [319] java.lang.SecurityException: AuthConfigFactory error: java.lang.ClassNotFoundException: org.apache.geronimo.components.jaspi.AuthConfigFactoryImpl not found by org.apache.geronimo.specs.geronimo-jaspic1.0spec [319] at javax.security.auth.message.config.AuthConfigFactory.getFactory(AuthConfigFactory.java:77) [?:?] at org.eclipse.jetty.security.jaspi.JaspiAuthenticatorFactory.getAuthenticator(JaspiAuthenticatorFactory.java:90) [?:?] at org.eclipse.jetty.security.SecurityHandler.doStart(SecurityHandler.java:388) [?:?] at org.eclipse.jetty.s.
@@ -1711,7 +1711,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: MEDIUM** | Confidence: 54.8%
+**Priority: MEDIUM** | Classifier Confidence: 0.5479
   - User pain point identified showing negative sentiment: 'missing' (+4)
 
 **REQ-011.3:** AuthConfigFactory error: java.lang.ClassNotFoundException: org.apache.geronimo.components.jaspi.AuthConfigFactoryImpl not found by org.apache.geronimo.specs.geronimo-jaspic1.0spec [167].
@@ -1723,7 +1723,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 54.8%
+**Priority: LOW** | Classifier Confidence: 0.5482
   - No priority signals detected
 
 **REQ-011.4:** AuthConfigFactory error: java.lang.ClassNotFoundException: org.apache.geronimo.components.jaspi.AuthConfigFactoryImpl not found by org.apache.geronimo.specs.geronimo-jaspic1.0spec [167] java.lang.SecurityException: AuthConfigFactory error: java.lang.ClassNotFoundException: org.apache.geronimo.components.jaspi.AuthConfigFactoryImpl not found by org.apache.geronimo.specs.geronimo-jaspic1.0spec [167] at javax.security.auth.message.config.AuthConfigFactory.getFactory(AuthConfigFactory.java:77) [?:?] at org.eclipse.jetty.security.jaspi.JaspiAuthenticatorFactory.getAuthenticator(JaspiAuthenticatorFactory.java:90) [?:?] at org.eclipse.jetty.security.SecurityHandler.
@@ -1735,7 +1735,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: MEDIUM** | Confidence: 53.8%
+**Priority: MEDIUM** | Classifier Confidence: 0.5381
   - No priority signals detected
 
 ---
@@ -1759,7 +1759,7 @@
 
 > **Canonical:** The system shall Java 11 if the.
 
-**Priority: MEDIUM** | Confidence: 59.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5921
   - Highly requested feature ('Java 11' mentioned 3x) (+3)
 
 **REQ-013.2:** Upgrade to org.osgi.service.event 1.4.1.
@@ -1771,7 +1771,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.3%
+**Priority: LOW** | Classifier Confidence: 0.5731
   - No priority signals detected
 
 **REQ-013.3:** Upgrade to org.osgi.util.promise 1.3.0.
@@ -1783,7 +1783,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.2%
+**Priority: LOW** | Classifier Confidence: 0.5722
   - No priority signals detected
 
 **REQ-013.4:** Karaf BoM causes import of org.osgi.service.log to have lower bound 1.5.0 but only version 1.4.0 is available.
@@ -1797,7 +1797,7 @@
 
 > **Canonical:** The system shall import of with available requirements.
 
-**Priority: MEDIUM** | Confidence: 56.6%
+**Priority: MEDIUM** | Classifier Confidence: 0.5662
   - Specifies essential quality attributes: 'available' (+1)
   - Repeatedly requested feature ('lower bound' mentioned 2x) (+1)
 
@@ -1812,7 +1812,7 @@
 
 > **Canonical:** The system shall create karaf BoM.
 
-**Priority: MEDIUM** | Confidence: 59.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5918
   - High importance due to mandatory requirement ('will') (+1)
   - Repeatedly requested feature ('karaf BoM' mentioned 2x) (+1)
 
@@ -1835,7 +1835,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 57.1%
+**Priority: LOW** | Classifier Confidence: 0.5706
   - No priority signals detected
 
 **REQ-014.2:** With 4.2.9 I used to keep the kar file in deploy folder and when karaf used to start, it used to pick the kar file for installing the feature from my code where {{FeaturesService > listFeatures()}} had the entries for kar file feature.
@@ -1850,7 +1850,7 @@
 
 > **Canonical:** The system shall keep kar file in deploy folder.
 
-**Priority: MEDIUM** | Confidence: 56.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5595
   - Highly requested feature ('kar file' mentioned 7x) (+3)
 
 **REQ-014.3:** But in {}4.2.14{}, on starting karaf {{FeaturesService > listFeatures()}} doesn't have entries for kar file feature.
@@ -1863,7 +1863,7 @@
 
 > **Canonical:** The system shall entries.
 
-**Priority: LOW** | Confidence: 56.1%
+**Priority: LOW** | Classifier Confidence: 0.5606
   - Repeatedly requested feature ('entries for' mentioned 2x) (+1)
 
 **REQ-014.4:** This is preventing kar file to load and required feature/s are not installed.
@@ -1877,7 +1877,7 @@
 
 > **Canonical:** The system shall preventing kar file.
 
-**Priority: MEDIUM** | Confidence: 59.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5895
   - Highly requested feature ('kar file' mentioned 7x) (+3)
 
 **REQ-014.5:** I need to put the kar file in deploy well in advance.
@@ -1891,7 +1891,7 @@
 
 > **Canonical:** The system shall put kar file.
 
-**Priority: MEDIUM** | Confidence: 50.6%
+**Priority: MEDIUM** | Classifier Confidence: 0.5062
   - High importance due to mandatory requirement ('need') (+1)
   - Highly requested feature ('kar file' mentioned 7x) (+3)
 
@@ -1907,7 +1907,7 @@
 
 > **Canonical:** repository shall add inside deploy folder.
 
-**Priority: LOW** | Confidence: 56.2%
+**Priority: LOW** | Classifier Confidence: 0.5625
   - High importance due to mandatory requirement ('will') (+1)
 
 **REQ-014.7:** When performing a hot deployment inside the created container the file monitoring doesn't seem to work as expected.
@@ -1920,7 +1920,7 @@
 
 > **Canonical:** The system shall When performing.
 
-**Priority: MEDIUM** | Confidence: 58.6%
+**Priority: MEDIUM** | Classifier Confidence: 0.5863
   - Highly requested feature ('file monitoring' mentioned 3x) (+3)
 
 ---
@@ -1944,7 +1944,7 @@
 
 > **Canonical:** Apache Karaf shall [dependency.
 
-**Priority: LOW** | Confidence: 55.8%
+**Priority: LOW** | Classifier Confidence: 0.5576
   - No priority signals detected
 
 **REQ-018.2:** Apache Karaf 4.2.14 is bundled with hibernate-core 5.4.32.Final version.
@@ -1957,7 +1957,7 @@
 
 > **Canonical:** Apache Karaf shall.
 
-**Priority: LOW** | Confidence: 56.8%
+**Priority: LOW** | Classifier Confidence: 0.5684
   - No priority signals detected
 
 **REQ-018.3:** Hi, I have installed Apache karaf 4.4.6 .
@@ -1970,7 +1970,7 @@
 
 > **Canonical:** The system shall installed Apache karaf.
 
-**Priority: LOW** | Confidence: 55.2%
+**Priority: LOW** | Classifier Confidence: 0.5517
   - No priority signals detected
 
 **REQ-018.4:** I have installed apache karaf 4.4.3 and I am getting the following error: Please let me know how to fix it.
@@ -1984,7 +1984,7 @@
 
 > **Canonical:** The system shall installed apache karaf.
 
-**Priority: MEDIUM** | Confidence: 57.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5717
   - Highly requested feature ('apache karaf' mentioned 11x) (+3)
 
 **REQ-018.5:** Security scans on our software that uses Apache Karaf 4.3.6 showed CVE-2016-0956 related to Apache Sling commons johnzon This latest version of Karaf uses 1.2.6 version of sling while the latest available is 1.2.14.
@@ -1998,7 +1998,7 @@
 
 > **Canonical:** Security scans shall Apache Karaf.
 
-**Priority: MEDIUM** | Confidence: 54.9%
+**Priority: MEDIUM** | Classifier Confidence: 0.5492
   - Highly requested feature ('Apache Karaf' mentioned 11x) (+3)
 
 **REQ-018.6:** We use latest Apache Karaf runtime 4.4.3.
@@ -2011,7 +2011,7 @@
 
 > **Canonical:** The system shall latest Apache.
 
-**Priority: LOW** | Confidence: 55.7%
+**Priority: LOW** | Classifier Confidence: 0.5567
   - No priority signals detected
 
 **REQ-018.7:** Our security scanners flag CVE-2023-24988 on this because the karaf.webconsole [ uses vulnerable commons-fileupload 1.4 There is new version of this fileupload which is clear from the CVE.
@@ -2024,7 +2024,7 @@
 
 > **Canonical:** The system shall security scanners.
 
-**Priority: MEDIUM** | Confidence: 56.7%
+**Priority: MEDIUM** | Classifier Confidence: 0.5670
   - User pain point identified showing negative sentiment: 'vulnerable' (+4)
 
 **REQ-018.8:** We are using Apache Karaf 4.3.2 in our project and our security scans report CVE-2021-26291 ([ on our package because Karaf by default packs maven 3.6.x.
@@ -2038,7 +2038,7 @@
 
 > **Canonical:** The system shall using Apache Karaf.
 
-**Priority: MEDIUM** | Confidence: 55.6%
+**Priority: MEDIUM** | Classifier Confidence: 0.5563
   - Highly requested feature ('Apache Karaf' mentioned 11x) (+3)
 
 **REQ-018.9:** Apache Karaf should update to use later versions of Maven resolver etc so that this vulnerability is mitigated.
@@ -2053,7 +2053,7 @@
 
 > **Canonical:** Apache Karaf shall update later versions.
 
-**Priority: MEDIUM** | Confidence: 60.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.6002
   - High risk impact word detected: 'vulnerability' (+4)
   - Medium importance due to expected requirement ('should') (+0.5)
 
@@ -2068,7 +2068,7 @@
 
 > **Canonical:** The system shall deployed project.
 
-**Priority: LOW** | Confidence: 55.7%
+**Priority: LOW** | Classifier Confidence: 0.5568
   - No priority signals detected
 
 ---
@@ -2092,7 +2092,7 @@
 
 > **Canonical:** java version shall karaf version.
 
-**Priority: MEDIUM** | Confidence: 56.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5626
   - Highly requested feature ('karaf version' mentioned 3x) (+3)
 
 ---
@@ -2117,7 +2117,7 @@
 
 > **Canonical:** api shall reproduce karaf-.
 
-**Priority: MEDIUM** | Confidence: 57.5%
+**Priority: MEDIUM** | Classifier Confidence: 0.5752
   - User pain point identified showing negative sentiment: 'issue' (+4)
   - Highly requested feature ('karaf-' mentioned 6x) (+3)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -2142,7 +2142,7 @@
 
 > **Canonical:** The system shall JSON configuration.
 
-**Priority: MEDIUM** | Confidence: 56.7%
+**Priority: MEDIUM** | Classifier Confidence: 0.5673
   - User pain point identified showing negative sentiment: 'missing' (+4)
   - High importance due to mandatory requirement ('need') (+1)
   - Repeatedly requested feature ('JSON configuration' mentioned 2x) (+1)
@@ -2167,7 +2167,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: MEDIUM** | Confidence: 59.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5895
   - User pain point identified showing negative sentiment: 'fail' (+4)
 
 ---
@@ -2190,7 +2190,7 @@
 
 > **Canonical:** The system shall install.
 
-**Priority: MEDIUM** | Confidence: 58.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5825
   - User pain point identified showing negative sentiment: 'fail, missing' (+4)
 
 ---
@@ -2213,7 +2213,7 @@
 
 > **Canonical:** The system shall Upgrade org.apache.felix.cm.json.
 
-**Priority: MEDIUM** | Confidence: 54.9%
+**Priority: MEDIUM** | Classifier Confidence: 0.5488
   - High risk impact word detected: 'vulnerability' (+4)
   - Repeatedly requested feature ('Upgrade org.apache.felix.cm.json' mentioned 2x) (+1)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -2239,7 +2239,7 @@
 
 > **Canonical:** The system shall leave factory configuration.
 
-**Priority: MEDIUM** | Confidence: 60.1%
+**Priority: MEDIUM** | Classifier Confidence: 0.6006
   - High importance due to mandatory requirement ('will') (+1)
   - Repeatedly requested feature ('factory configuration' mentioned 2x) (+1)
 
@@ -2265,7 +2265,7 @@
 
 > **Canonical:** The system shall karaf after starting, in deploy folder.
 
-**Priority: MEDIUM** | Confidence: 57.5%
+**Priority: MEDIUM** | Classifier Confidence: 0.5753
   - Repeatedly requested feature ('karaf,' mentioned 2x) (+1)
   - Repeatedly requested feature ('if I' mentioned 2x) (+1)
   - Highly requested feature ('kar file' mentioned 7x) (+3)
@@ -2291,7 +2291,7 @@
 
 > **Canonical:** The system shall upgrade karaf version.
 
-**Priority: MEDIUM** | Confidence: 58.1%
+**Priority: MEDIUM** | Classifier Confidence: 0.5809
   - High importance due to mandatory requirement ('need') (+1)
   - Highly requested feature ('karaf version' mentioned 3x) (+3)
 
@@ -2316,7 +2316,7 @@
 
 > **Canonical:** The system shall perform similar tests.
 
-**Priority: MEDIUM** | Confidence: 55.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5526
   - Highly requested feature ('file monitoring' mentioned 3x) (+3)
 
 ---
@@ -2338,7 +2338,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: MEDIUM** | Confidence: 56.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5597
   - User pain point identified showing negative sentiment: 'missing' (+4)
 
 ---
@@ -2361,7 +2361,7 @@
 
 > **Canonical:** The system shall image '.
 
-**Priority: MEDIUM** | Confidence: 57.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5733
   - User pain point identified showing negative sentiment: 'error' (+4)
   - Highly requested feature ('apache/' mentioned 3x) (+3)
   - Demoted to MEDIUM by distribution guard (target ~30% HIGH)
@@ -2387,7 +2387,7 @@
 
 > **Canonical:** The system shall consume Karaf 4.3.1.
 
-**Priority: MEDIUM** | Confidence: 54.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5432
   - Repeatedly requested feature ('Karaf 4.3.1' mentioned 2x) (+1)
 
 ---
@@ -2411,7 +2411,7 @@
 
 > **Canonical:** The system shall supported assembly.
 
-**Priority: MEDIUM** | Confidence: 56.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5595
   - No priority signals detected
 
 ---
@@ -2434,7 +2434,7 @@
 
 > **Canonical:** The system shall Update woodstox.
 
-**Priority: LOW** | Confidence: 57.0%
+**Priority: LOW** | Classifier Confidence: 0.5701
   - No priority signals detected
 
 **REQ-006.2:** Current specs feature repo references woodstox-6.2.4.
@@ -2446,7 +2446,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 54.9%
+**Priority: LOW** | Classifier Confidence: 0.5490
   - No priority signals detected
 
 **REQ-006.3:** There are newer versions released: There is a 6.3.0 version, which seems to require spifly and may not be appropriate for 4.3.x because of that increased runtime impact.
@@ -2460,7 +2460,7 @@
 
 > **Canonical:** The system shall spifly and appropriate.
 
-**Priority: LOW** | Confidence: 56.9%
+**Priority: LOW** | Classifier Confidence: 0.5690
   - High importance due to mandatory requirement ('require') (+1)
 
 **REQ-006.4:** Upgrade to bndlib 6.3.1.
@@ -2472,7 +2472,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 58.3%
+**Priority: LOW** | Classifier Confidence: 0.5827
   - No priority signals detected
 
 **REQ-006.5:** Upgrade to CXF 3.6.5.
@@ -2486,7 +2486,7 @@
 
 > **Canonical:** Upgrade shall CXF 3.6.5.
 
-**Priority: LOW** | Confidence: 56.6%
+**Priority: LOW** | Classifier Confidence: 0.5657
   - No priority signals detected
 
 **REQ-006.6:** So please plan to update the 3pp so as to not miss the recent software and security updates.
@@ -2500,7 +2500,7 @@
 
 > **Canonical:** The system shall update recent software.
 
-**Priority: MEDIUM** | Confidence: 57.1%
+**Priority: MEDIUM** | Classifier Confidence: 0.5710
   - No priority signals detected
 
 **REQ-006.7:** Not tested any other 4.3 versions.
@@ -2512,7 +2512,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 54.3%
+**Priority: LOW** | Classifier Confidence: 0.5430
   - No priority signals detected
 
 **REQ-006.8:** Upgrade to CXF 3.5.5.
@@ -2526,7 +2526,7 @@
 
 > **Canonical:** Upgrade shall CXF 3.5.5.
 
-**Priority: LOW** | Confidence: 56.5%
+**Priority: LOW** | Classifier Confidence: 0.5649
   - No priority signals detected
 
 **REQ-006.9:** In CXF are two new security vulnerabilities reportet ([ [ So CXF should be updated to Version 3.5.5.
@@ -2541,7 +2541,7 @@
 
 > **Canonical:** The system shall Version security vulnerabilities updated.
 
-**Priority: MEDIUM** | Confidence: 56.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5596
   - Medium importance due to expected requirement ('should') (+0.5)
 
 ---
@@ -2565,7 +2565,7 @@
 
 > **Canonical:** Upgrade shall Spring 5.2.13.RELEASE.
 
-**Priority: LOW** | Confidence: 56.2%
+**Priority: LOW** | Classifier Confidence: 0.5623
   - No priority signals detected
 
 **REQ-009.2:** Upgrade to Spring 5.3.6.
@@ -2578,7 +2578,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 55.2%
+**Priority: LOW** | Classifier Confidence: 0.5520
   - No priority signals detected
 
 **REQ-009.3:** Upgrade to Spring 5.1.20.RELEASE.
@@ -2592,7 +2592,7 @@
 
 > **Canonical:** Upgrade shall Spring 5.1.20.RELEASE.
 
-**Priority: LOW** | Confidence: 56.6%
+**Priority: LOW** | Classifier Confidence: 0.5658
   - No priority signals detected
 
 **REQ-009.4:** Upgrade to Spring Security 5.6.1.
@@ -2606,7 +2606,7 @@
 
 > **Canonical:** The system shall Spring Security 5.6.1.
 
-**Priority: MEDIUM** | Confidence: 58.6%
+**Priority: MEDIUM** | Classifier Confidence: 0.5855
   - No priority signals detected
 
 **REQ-009.5:** Provide Spring Security 5.4.21 feature.
@@ -2619,7 +2619,7 @@
 
 > **Canonical:** The system shall Provide Spring Security.
 
-**Priority: MEDIUM** | Confidence: 58.2%
+**Priority: MEDIUM** | Classifier Confidence: 0.5817
   - No priority signals detected
 
 ---
@@ -2644,7 +2644,7 @@
 
 > **Canonical:** The system shall enabled Karaf 4.3.1 When Framework Security.
 
-**Priority: MEDIUM** | Confidence: 59.0%
+**Priority: MEDIUM** | Classifier Confidence: 0.5895
   - Repeatedly requested feature ('Karaf 4.3.1' mentioned 2x) (+1)
 
 ---
@@ -2667,7 +2667,7 @@
 
 > **Canonical:** The system shall When enabling.
 
-**Priority: MEDIUM** | Confidence: 59.5%
+**Priority: MEDIUM** | Classifier Confidence: 0.5953
   - No priority signals detected
 
 ---
@@ -2692,7 +2692,7 @@
 
 > **Canonical:** The system shall work Karaf file inside a.
 
-**Priority: MEDIUM** | Confidence: 55.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5533
   - No priority signals detected
 
 ---
@@ -2717,7 +2717,7 @@
 
 > **Canonical:** The system shall fix potential DOS attack vector.
 
-**Priority: MEDIUM** | Confidence: 59.3%
+**Priority: MEDIUM** | Classifier Confidence: 0.5931
   - No priority signals detected
 
 ---
@@ -2739,7 +2739,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: MEDIUM** | Confidence: 57.9%
+**Priority: MEDIUM** | Classifier Confidence: 0.5790
   - No priority signals detected
 
 ---
@@ -2762,7 +2762,7 @@
 
 > **Canonical:** The system shall Karaf 4.3.6.
 
-**Priority: LOW** | Confidence: 57.2%
+**Priority: LOW** | Classifier Confidence: 0.5718
   - High importance due to mandatory requirement ('will') (+1)
   - Highly requested feature ('Karaf 4.3.6' mentioned 3x) (+3)
 
@@ -2786,7 +2786,7 @@
 
 > **Canonical:** The system shall io 2.10.0.
 
-**Priority: LOW** | Confidence: 58.4%
+**Priority: LOW** | Classifier Confidence: 0.5837
   - No priority signals detected
 
 **REQ-004.2:** Upgrade to Apache Commons FileUpload 1.5.
@@ -2799,7 +2799,7 @@
 
 > **Canonical:** The system shall FileUpload 1.5.
 
-**Priority: LOW** | Confidence: 57.7%
+**Priority: LOW** | Classifier Confidence: 0.5770
   - Repeatedly requested feature ('FileUpload 1.5' mentioned 2x) (+1)
 
 **REQ-004.3:** Please upgrade to [Apache Commons FileUpload 1.5| because of [CVE-2023-24998|CVE-2023-24998].
@@ -2813,7 +2813,7 @@
 
 > **Canonical:** Apache Commons shall FileUpload 1.5|.
 
-**Priority: LOW** | Confidence: 57.4%
+**Priority: LOW** | Classifier Confidence: 0.5736
   - No priority signals detected
 
 **REQ-004.4:** Upgrade to commons-lang3 3.14.0.
@@ -2825,7 +2825,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 58.3%
+**Priority: LOW** | Classifier Confidence: 0.5833
   - No priority signals detected
 
 **REQ-004.5:** Upgrade to commons-compress 1.26.1.
@@ -2838,7 +2838,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 58.4%
+**Priority: LOW** | Classifier Confidence: 0.5843
   - No priority signals detected
 
 **REQ-004.6:** Upgrade to commons-io 2.19.0.
@@ -2852,7 +2852,7 @@
 
 > **Canonical:** Upgrade shall io 2.19.0.
 
-**Priority: LOW** | Confidence: 58.3%
+**Priority: LOW** | Classifier Confidence: 0.5827
   - No priority signals detected
 
 **REQ-004.7:** Upgrade to commons-logging 1.3.4.
@@ -2864,7 +2864,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 59.2%
+**Priority: LOW** | Classifier Confidence: 0.5921
   - No priority signals detected
 
 **REQ-004.8:** Upgrade to Common-IO 2.18.0.
@@ -2877,7 +2877,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 57.0%
+**Priority: LOW** | Classifier Confidence: 0.5704
   - No priority signals detected
 
 **REQ-004.9:** Upgrade sling-commons-johnzon to 1.2.14.
@@ -2890,7 +2890,7 @@
 
 > **Canonical:** Upgrade sling shall.
 
-**Priority: LOW** | Confidence: 52.5%
+**Priority: LOW** | Classifier Confidence: 0.5250
   - No priority signals detected
 
 **REQ-004.10:** Stepup to use latest commons-fileupload.
@@ -2904,7 +2904,7 @@
 
 > **Canonical:** The system shall use latest commons.
 
-**Priority: LOW** | Confidence: 57.2%
+**Priority: LOW** | Classifier Confidence: 0.5723
   - No priority signals detected
 
 **REQ-004.11:** Upgrade to commons-lang3 3.17.0.
@@ -2917,7 +2917,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 58.2%
+**Priority: LOW** | Classifier Confidence: 0.5820
   - No priority signals detected
 
 **REQ-004.12:** Upgrade to commons-lang 3.13.0.
@@ -2930,7 +2930,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 58.1%
+**Priority: LOW** | Classifier Confidence: 0.5811
   - No priority signals detected
 
 **REQ-004.13:** I am using dependency common-lang3 in my pom and also i have it installed as a bundle.
@@ -2943,7 +2943,7 @@
 
 > **Canonical:** The system shall using dependency common-.
 
-**Priority: LOW** | Confidence: 55.9%
+**Priority: LOW** | Classifier Confidence: 0.5591
   - No priority signals detected
 
 ---
@@ -2967,7 +2967,7 @@
 
 > **Canonical:** The system shall services provided available (.
 
-**Priority: LOW** | Confidence: 57.8%
+**Priority: LOW** | Classifier Confidence: 0.5779
   - No priority signals detected
 
 ---
@@ -2990,7 +2990,7 @@
 
 > **Canonical:** Test and shall.
 
-**Priority: LOW** | Confidence: 55.2%
+**Priority: LOW** | Classifier Confidence: 0.5524
   - No priority signals detected
 
 ---
@@ -3012,7 +3012,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 50.4%
+**Priority: LOW** | Classifier Confidence: 0.5042
   - No priority signals detected
 
 ---
@@ -3034,7 +3034,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 56.0%
+**Priority: LOW** | Classifier Confidence: 0.5599
   - No priority signals detected
 
 ---
@@ -3057,7 +3057,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 57.9%
+**Priority: LOW** | Classifier Confidence: 0.5790
   - No priority signals detected
 
 ---
@@ -3080,7 +3080,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 57.0%
+**Priority: LOW** | Classifier Confidence: 0.5696
   - No priority signals detected
 
 ---
@@ -3103,7 +3103,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 56.5%
+**Priority: LOW** | Classifier Confidence: 0.5652
   - No priority signals detected
 
 ---
@@ -3126,7 +3126,7 @@
 
 > **Canonical:** The system shall if it.
 
-**Priority: LOW** | Confidence: 57.4%
+**Priority: LOW** | Classifier Confidence: 0.5737
   - No priority signals detected
 
 ---
@@ -3150,7 +3150,7 @@
 
 > **Canonical:** The system shall get Add a.
 
-**Priority: LOW** | Confidence: 55.5%
+**Priority: LOW** | Classifier Confidence: 0.5554
   - Repeatedly requested feature ('Add a' mentioned 2x) (+1)
 
 ---
@@ -3175,7 +3175,7 @@
 
 > **Canonical:** The system shall read karaf.log file if the.
 
-**Priority: LOW** | Confidence: 58.9%
+**Priority: LOW** | Classifier Confidence: 0.5888
   - No priority signals detected
 
 ---
@@ -3199,7 +3199,7 @@
 
 > **Canonical:** The system shall restarted If Karaf.
 
-**Priority: LOW** | Confidence: 58.1%
+**Priority: LOW** | Classifier Confidence: 0.5808
   - High importance due to mandatory requirement ('will') (+1)
 
 ---
@@ -3222,7 +3222,7 @@
 
 > **Canonical:** The system shall Set compiler.
 
-**Priority: LOW** | Confidence: 57.3%
+**Priority: LOW** | Classifier Confidence: 0.5732
   - No priority signals detected
 
 ---
@@ -3244,7 +3244,7 @@
 
 > **Canonical:** The system shall.
 
-**Priority: LOW** | Confidence: 59.0%
+**Priority: LOW** | Classifier Confidence: 0.5897
   - No priority signals detected
 
 ---
@@ -3269,7 +3269,7 @@
 
 > **Canonical:** The system shall wrap vanilla Karaf After the.
 
-**Priority: LOW** | Confidence: 56.5%
+**Priority: LOW** | Classifier Confidence: 0.5646
   - Repeatedly requested feature ('vanilla Karaf' mentioned 2x) (+1)
   - Repeatedly requested feature ('docker image' mentioned 2x) (+1)
 
@@ -3293,7 +3293,7 @@
 
 > **Canonical:** The system shall Karaf release.
 
-**Priority: LOW** | Confidence: 52.4%
+**Priority: LOW** | Classifier Confidence: 0.5245
   - No priority signals detected
 
 ---
@@ -3318,7 +3318,7 @@
 
 > **Canonical:** The system shall use instruction -noimportjava disabled.
 
-**Priority: LOW** | Confidence: 58.8%
+**Priority: LOW** | Classifier Confidence: 0.5882
   - No priority signals detected
 
 ---
@@ -3341,7 +3341,7 @@
 
 > **Canonical:** client 3.2.15 shall.
 
-**Priority: LOW** | Confidence: 58.7%
+**Priority: LOW** | Classifier Confidence: 0.5866
   - No priority signals detected
 
 ---
@@ -3365,7 +3365,7 @@
 
 > **Canonical:** Upgrade shall JMS 1.1.1.
 
-**Priority: LOW** | Confidence: 56.5%
+**Priority: LOW** | Classifier Confidence: 0.5653
   - No priority signals detected
 
 ---
@@ -3388,7 +3388,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 57.2%
+**Priority: LOW** | Classifier Confidence: 0.5723
   - No priority signals detected
 
 ---
@@ -3411,7 +3411,7 @@
 
 > **Canonical:** Upgrade shall.
 
-**Priority: LOW** | Confidence: 57.9%
+**Priority: LOW** | Classifier Confidence: 0.5788
   - No priority signals detected
 
 ---
@@ -3434,7 +3434,7 @@
 
 > **Canonical:** api 2.0.1 shall.
 
-**Priority: LOW** | Confidence: 57.9%
+**Priority: LOW** | Classifier Confidence: 0.5785
   - No priority signals detected
 
 ---
@@ -3459,7 +3459,7 @@
 
 > **Canonical:** Apache karaf shall StringUtils.containsIgnoreCase when it.
 
-**Priority: LOW** | Confidence: 55.6%
+**Priority: LOW** | Classifier Confidence: 0.5565
   - No priority signals detected
 
 ---
@@ -3484,7 +3484,7 @@
 
 > **Canonical:** The system shall when message exception debugged the.
 
-**Priority: LOW** | Confidence: 59.6%
+**Priority: LOW** | Classifier Confidence: 0.5961
   - Repeatedly requested feature ('message exception' mentioned 2x) (+1)
 
 ---
@@ -3508,7 +3508,7 @@
 
 > **Canonical:** The system shall run failing.
 
-**Priority: LOW** | Confidence: 51.4%
+**Priority: LOW** | Classifier Confidence: 0.5139
   - No priority signals detected
 
 ---
@@ -3532,7 +3532,7 @@
 
 > **Canonical:** The system shall run docker image.
 
-**Priority: LOW** | Confidence: 57.6%
+**Priority: LOW** | Classifier Confidence: 0.5756
   - Repeatedly requested feature ('docker image' mentioned 2x) (+1)
 
 ---
@@ -3556,18 +3556,18 @@
 
 > **Canonical:** The system shall {docker apache/.
 
-**Priority: LOW** | Confidence: 57.5%
+**Priority: LOW** | Classifier Confidence: 0.5751
   - Repeatedly requested feature ('{docker' mentioned 2x) (+1)
 
 ---
 
-## Limitations & Future Improvements
+## Limitations & Operational Scope
 
-While the current pipeline demonstrates a functional end-to-end AI Requirements Engineering system, there are several avenues for future enhancement:
+While SUTRAVA outputs structured, clustered, and prioritised drafts, the following operational boundaries apply:
 
-- **Clustering Algorithms:** The current Agglomerative approach works well for small datasets. For larger corpora, transitioning to **BERTopic** would provide dynamic, topic-aware groupings.
-- **NER Accuracy:** The Named Entity Recognition model is currently trained on a highly restricted dataset. Expanding this dataset with diverse domain-specific requirements will dramatically improve boundary detection and recall.
-- **Real-time Integration:** The system currently processes static text chunks. Future iterations should integrate with **Jira, Slack, or Trello APIs** to pull requirements dynamically and log structured outputs directly into project management tools.
-- **Advanced Prioritization:** Currently, prioritization is driven by a rule-based multi-signal engine. Transitioning to a **learning-based model** (e.g., fine-tuning a transformer on historical project priority data) would yield more nuanced and context-aware scoring.
+- **Clustering Behaviour:** Uses Sentence-BERT embeddings with UMAP dimensionality reduction and HDBSCAN density clustering (noise points `-1` are promoted to singleton groups). Dense groups may exhibit mixed topical purity when shared technical terms co-occur.
+- **NER Domain Shift:** Model performance is strong on in-distribution templates but degrades on out-of-distribution issue-tracker jargon, package paths, and stack traces; empty canonical stubs (`The system shall.`) require analyst review.
+- **Ingestion Scope:** Architectural OAuth2 REST connectors exist for Jira, Slack, and JSON payloads via MongoDB persistence, while empirical validation covers annotated conversational corpora and public Apache Karaf Jira issues.
+- **Prioritisation Governance:** Deterministic 3-layer cascade (10-signal heuristic scoring, unified semantic arbitration, and post-arbitration 30% HIGH batch guard with optional uninvoked LLM audit hook). Priority labels are triage drafts and not substitutes for practitioner judgement.
 
 ---

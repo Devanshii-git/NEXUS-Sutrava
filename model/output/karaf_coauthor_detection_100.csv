@@ -1,0 +1,101 @@
+﻿issue_key,jira_type,jira_priority,sentence,gold_is_requirement,audit_rationale
+KARAF-7431,Bug,Major,[KARAF-7431] Fix jre.properties.,1,Bug fix task statement
+KARAF-7105,Question,Minor,But hopefully i can reply if needed via email.,0,Forum communication logistics
+KARAF-7394,Dependency upgrade,Major,Upgrade to equinox 3.17.100.,1,Dependency upgrade requirement
+KARAF-7401,Bug,Major,Signed-off-by: Robert Varga.,0,Commit sign-off metadata
+KARAF-7753,Bug,Major,Key based authentication isn't working anymore.,1,Authentication bug report
+KARAF-7690,Bug,Major,Thanks for this.,0,Greeting or thanks
+KARAF-7228,Dependency upgrade,Major,Upgrade to Aries Transaction Blueprint 2.3.0.,1,Dependency upgrade requirement
+KARAF-7365,Task,Major,Upgrade sling-commons-johnzon to 1.2.14.,1,Dependency upgrade task
+KARAF-7401,Bug,Major,Java 17 is not supported is minimum javase version.,1,Java 17 compatibility bug
+KARAF-7105,Question,Minor,Thanks!,0,Greeting or thanks
+KARAF-7393,Bug,Major,Below are the exceptions from 4.2.15 : This throws exception while executing the above command saying 'connection is reset'.,1,Runtime exception bug report
+KARAF-7401,Bug,Major,Add constants for up to Java 18.,1,Task to add Java constants
+KARAF-7544,Story,Major,The work-in-progress branch is for you [jbonofre] to check.,0,WIP branch status note
+KARAF-7105,Question,Minor,"Hello, I haven't posted questions about Karaf before, so sorry if this is the wrong place for them..",0,Greeting and forum apology
+KARAF-7354,Bug,Major,Many Thanks for the update.,0,Greeting or thanks
+KARAF-7671,Task,Major,Cache is cleared on every login via the initialize method 2.,1,Cache clearing bug behavior
+KARAF-7394,Dependency upgrade,Major,:slightlysmilingface: -- URL above to go to the specific comment.,0,Emoji and link boilerplate
+KARAF-7394,Dependency upgrade,Major,It's nice to get rid of the warning on Java 17.,0,General positive chatter
+KARAF-7105,Question,Minor,"I placed it in a module within the existing examples project only for local testing purpose, so please don't mind the official groupId/package..",0,Local test setup note
+KARAF-7384,Dependency upgrade,Major,Upgrade to org.osgi.service.event 1.4.1.,1,Dependency upgrade requirement
+KARAF-7528,Dependency upgrade,Major,Upgrade to sshd 2.9.0.,1,Dependency upgrade requirement
+KARAF-7066,Dependency upgrade,Major,[KARAF-7066] Upgrade to Spring 5.1.20.RELEASE.,1,Dependency upgrade requirement
+KARAF-7704,Bug,Major,Duplicate metric names when using JMX collector and camel routes.,1,JMX duplicate metrics bug
+KARAF-7394,Dependency upgrade,Major,See: When launching Karaf 4.3.6 with Java 17 the following warning currently shows:.,0,Lead-in to stripped warning log
+KARAF-7736,Improvement,Minor,Service PID for a JSON configuration.,0,Vague topic phrase without action
+KARAF-7588,Improvement,Minor,We were checking if it is possible to get rid of NGINX in our project and use Karaf ProxyService or http:proxy- commands instead.,1,ProxyService improvement use case
+KARAF-7257,New Feature,Major,Make the inclusion of camel history configurable.,1,Configurability feature request
+KARAF-7366,Bug,Critical,Is it a custom distribution or Karaf vanilla ?,0,Clarifying question
+KARAF-7079,Dependency upgrade,Major,[KARAF-7079] Upgrade to JNA 5.8.0.,1,Dependency upgrade requirement
+KARAF-7314,Bug,Major,I also have the same Issue.,0,Me-too status note
+KARAF-7941,IT Help,Major,38 more.,0,Truncated stack trace line
+KARAF-7272,Dependency upgrade,Major,Upgrade to commons-pool2 2.9.0.,1,Dependency upgrade requirement
+KARAF-7671,Task,Major,"But cache can be cleared for all users, not only for changed one, so it's suboptimal.",1,Cache invalidation defect note
+KARAF-7354,Bug,Major,I suggest to upgrade to Karaf 4.2.15 (that will be available tomorrow).,0,User workaround advice note
+KARAF-7753,Bug,Major,FYI [jbonofre].,0,Forum ping chatter
+KARAF-7113,Bug,Major,"When the configurationPis is a String, the Scheduler correctly determines if the component should.be ignored.",1,Scheduler behavior specification
+KARAF-7792,New Feature,Major,"[jbonofre] what do you mean by ""include ActiveMQ""?",0,Clarifying question
+KARAF-7253,Dependency upgrade,Major,[KARAF-7253] Upgrade to Felix WebConsole 4.7.0.,1,Dependency upgrade requirement
+KARAF-7885,Improvement,Major,"pax-url-aether is also affected by the commons-io vulnerabilities, as it contains an embedded old version of commons-io.",1,Security vulnerability defect report
+KARAF-7314,Bug,Major,I'm trying on Karaf 4.3.5/4.3.6-SNAPSHOT.,0,Version environment metadata
+KARAF-7167,Dependency upgrade,Major,"[jbonofre], No issues observed with this upgrade due to IO-734 and IO-735?",0,Review question
+KARAF-7356,Bug,Critical,JDK 1.8.,0,Environment version metadata
+KARAF-7696,Task,Major,[#7696] Add JDK 19/20/21 support.,1,JDK support task
+KARAF-7054,Dependency upgrade,Major,[KARAF-7054] Upgrade to Pax Web 7.3.13.,1,Dependency upgrade requirement
+KARAF-7074,Bug,Major,"The resolverParallelism is computed like this: Actually, if the features are not really sequential (features dependencies), the resolution will fail with 1 (if we have a single vCPU).",1,Single-vCPU resolution bug report
+KARAF-7710,Bug,Major,Karaf 4.4.3 uses BouncyCastle 1.70 which is vulnerable to CVE-2023-33201.,1,Security CVE vulnerability bug
+KARAF-7314,Bug,Major,"Is there a way to downgrade the version of the ""org.apache.karaf.log.core"" bundle like the questioner's opinion?",0,User question
+KARAF-7105,Question,Minor,Please see attached the Job itself and its pom.xml.,0,Attachment logistics note
+KARAF-7679,Improvement,Major,Apache Karaf 4.4.3 is currently reported by the dependency-check-maven for this CVE.,1,Security CVE finding report
+KARAF-7105,Question,Minor,Hope you got my question..,0,Forum chatter
+KARAF-7155,Bug,Major,@jassuncao what about using felix.fileinstall.filename to delete the file ?,0,Clarifying suggestion question
+KARAF-7167,Dependency upgrade,Major,[KARAF-7167] Upgrade to commons-io 2.10.0-SNAPSHOT.,1,Dependency upgrade requirement
+KARAF-7704,Bug,Major,As a result I expect to see at least one metric for every route in Prometeus.,1,Expected metric behavior requirement
+KARAF-7691,Bug,Minor,Calling a status check logs the following as well This seems to be caused by a socket being opened to check if it can connect to the shutdown port and then immediately being closed without a proper shutdown signal.,1,Socket bug root-cause description
+KARAF-7977,Improvement,Major,"Seamless transition for Karaf users across JDKs, unless the starting supported LTS version is JDK 21 2.",1,JDK migration compatibility goal
+KARAF-7772,Dependency upgrade,Major,Test failure is unrelated to sshd update.,0,CI test status note
+KARAF-7671,Task,Major,[KARAF-7671] Fix LDAP cache handling so it does not reset on every login attempt (#2071) - Add metrics to the LDAPCache object - Fix unit test to not disable cache - Update unit test to verify metrics counts and caching are working Co-authored-by: Matt Pavlovich.,1,LDAP cache bugfix and tasks
+KARAF-7839,Bug,Minor,I stop Karaf and change etc/org.apache.karaf.shell.cfg with: I launch Karaf and the client (via bin/client ).,0,Partial repro setup steps
+KARAF-7934,Dependency upgrade,Major,I can do a new Pax Web release if needed.,0,Maintainer coordination note
+KARAF-7679,Improvement,Major,Upgrade to Apache Commons FileUpload 1.5.,1,Dependency upgrade requirement
+KARAF-7768,Improvement,Major,"Woodstox provides SPI-Fly metadata since version 6.3.0, so as long as SPI-Fly is pulled in (as it should be by users of woodstox), everything will Just Work(tm).",0,Informational dependency note
+KARAF-7544,Story,Major,"However, for backward compatibility we add a meta feature.",1,Backward compatibility requirement
+KARAF-7448,Bug,Critical,Packaging the archive Creating and running the docker container The following does have no effect Dockerfile looks like docker-composeLinux.yml looks like The docker directory looks like OS and docker release information.,0,Stripped repro section headings
+KARAF-7805,Improvement,Minor,[KARAF-7805] Add JAAS Subject to SSH shell session.,1,Feature improvement requirement
+KARAF-7805,Improvement,Minor,The JDK is deprecating for removal the AccessController and AccessControlContext classes and newer JDK builds are starting to have those classes unavailable.,1,JDK deprecation constraint
+KARAF-7155,Bug,Major,Thoughts ?,0,Forum question
+KARAF-7354,Bug,Major,I am facing a strange problem while upgrading karaf from 4.2.9 to 4.2.14.,0,Vague introductory problem note
+KARAF-7355,Bug,Major,What is the substitute now or best practice for using Hawtio with Karaf 4.2.14?,0,User question
+KARAF-7313,Dependency upgrade,Major,Upgrade to Aries Proxy Impl 1.1.12.,1,Dependency upgrade requirement
+KARAF-7768,Improvement,Major,As noted in it seems we can remove our patching of javax.xml(.ws) by including SPI Fly directly in the system.,1,Proposed architectural task
+KARAF-7399,Dependency upgrade,Major,Upgrade to Pax Logging 1.11.15.,1,Dependency upgrade requirement
+KARAF-7305,Bug,Major,"Running: docker run --rm -it apache/karaf:4.3.4 Yields: In contrast, version 4.3.1 works: docker run --rm -it apache/karaf:4.3.1.",0,Stripped repro command snippet
+KARAF-7638,Improvement,Major,[KARAF-7638] workaround SM-5021.,1,Improvement workaround task
+KARAF-7448,Bug,Critical,After the creation of a vanilla Karaf installation w/ some additional components I did wrap the installation into a docker image/container.,0,Environment setup narrative
+KARAF-7768,Improvement,Major,URL: specs.locator and related logic just dances around the need to integrate with ServiceLoader.,0,Informal design commentary
+KARAF-7958,Dependency upgrade,Major,KARAF-7958: Upgrade to commons-io 2.19.0.,1,Dependency upgrade requirement
+KARAF-7105,Question,Minor,"Or actually you can send question to directly, without subscribe the mailinglist.",0,Mailing list logistics
+KARAF-7675,Bug,Major,The karaf.log does not provide any explanation about it.,0,Log observation status note
+KARAF-7356,Bug,Critical,But there seems some issue in fetching the database connection.,1,Database connection bug report
+KARAF-7671,Task,Major,I'm not tried this approach yet.,0,Status note
+KARAF-7431,Bug,Major,Attempting to use JDK11-specific features with the updated plugin and Karaf-4.3.7 ends up with: This indicates that Karaf's jre.properties are incomplete at least for Java 11+.,1,Incomplete jre.properties bug report
+KARAF-7155,Bug,Major,"@jassuncao thanks, let me try something and I will let you know.",0,Thanks and status chatter
+KARAF-7346,Dependency upgrade,Major,[KARAF-7346] Upgrade to lucene 8.11.1.,1,Dependency upgrade requirement
+KARAF-7155,Bug,Major,I think it also occurred when creating config via config: edit.,0,Tentative comment without defect
+KARAF-7155,Bug,Major,"If Karaf is restarted, the configuration will be recreated.",1,Config recreation bug behavior
+KARAF-7373,Dependency upgrade,Major,Upgrade to Felix ConfigAdmin plugin interpolation 1.2.2.,1,Dependency upgrade requirement
+KARAF-7909,Dependency upgrade,Major,Upgrade to maven-gpg-plugin 3.2.7.,1,Dependency upgrade requirement
+KARAF-7691,Bug,Minor,Please let me know if that is okay?,0,Forum confirmation question
+KARAF-7356,Bug,Critical,Don't you have a connection issue (network or permission) to connect to your SQL server ?,0,Troubleshooting question
+KARAF-7393,Bug,Major,"yes, it is working with 4.2.9 and also with 4.3.1.",0,Version compatibility status note
+KARAF-7366,Bug,Critical,karaf version - 4.3.5 and 4.3.6 java version - openjdk 11.0.13 - (2021-10-19).,0,Version environment metadata
+KARAF-7768,Improvement,Major,URL: Signed-off-by: Robert Varga.,0,Commit sign-off metadata
+KARAF-7805,Improvement,Minor,karaf/shell/console ShellUtil:.,0,Code path pointer stub
+KARAF-7790,Dependency upgrade,Major,Upgrade to jansi 2.4.1.,1,Dependency upgrade requirement
+KARAF-7660,Dependency upgrade,Major,[KARAF-7660] Upgrade to orientdb-client 3.2.15.,1,Dependency upgrade requirement
+KARAF-7839,Bug,Minor,"We only noticed that because our containers started running out of memory and it was caused by many ""client"" instances open within container.",1,Container OOM leak bug report
+KARAF-7475,Dependency upgrade,Major,Upgrade to maven-filtering 3.3.0.,1,Dependency upgrade requirement
+KARAF-7681,Task,Major,Add JDK20 packages in etc/jre.properties.,1,Task to add JDK20 packages
+KARAF-7830,Question,Major,Modify contextPath.,1,Imperative config change request
+KARAF-7679,Improvement,Major,"Please upgrade to Apache Commons FileUpload 1.5, because of CVE-2023-24998.",1,Security dependency upgrade request

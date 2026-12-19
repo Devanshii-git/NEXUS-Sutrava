@@ -1,0 +1,126 @@
+group_id,group_name,cluster_size,issue_key,sentence
+REQ-037,Before Invoking,10,KARAF-7686,"For more information, the culprit is this line in the code handling ManagedServiceFactory configurations, which is performed before invoking the ""{}factory.updated{}"" method: where ""pid"" is the SERVICEPID of the ManagedServiceFactory, which is ""org.ops4j.datasource"" for PAX JDBC."
+REQ-037,Before Invoking,10,KARAF-7686,"As far as I can tell, for ManagedServiceFactory the SERVICEPID correspondence should be checked against the configuration's factory PID, not the configuration PID itself."
+REQ-037,Before Invoking,10,KARAF-7686,"Additionally, the line should be changed too, in order to pass to the ManagedServiceFactory update method, the actual configuration PID, not the ""base"" factory PID."
+REQ-037,Before Invoking,10,KARAF-7736,Service PID for a JSON configuration.
+REQ-037,Before Invoking,10,KARAF-7736,"For example I created a test.cfg.json: I can see that Karaf read this config viac config:list But what is little surprise for me is that a service pid is ""test.cfg""."
+REQ-037,Before Invoking,10,KARAF-7736,I assume that cfg.json is an extension for json files in the Karaf and the service pid is constructed as <pid>.cfg.json.
+REQ-037,Before Invoking,10,KARAF-7736,"We have lot of blueprints where config (with cfg extension) is referenced with ""<pid>.cfg"" scheme."
+REQ-037,Before Invoking,10,KARAF-7736,"Service PID for JSON is created by this method As for me it would be better if parseFilename created pid also from a file extension, what do you mean?"
+REQ-037,Before Invoking,10,KARAF-7736,Pid will be the same i.e .cfg .config .cfg.json all will have the same pid.{color:#888888} {color}.
+REQ-037,Before Invoking,10,KARAF-7736,The ConfigurationPID provides already a method which takes a file extension into account and has tests for different extensions (and result is always the same PID).
+REQ-030,Limit Dependency,8,KARAF-7639,Also CI is testing that via itests.
+REQ-030,Limit Dependency,8,KARAF-7768,Is it an problem to have a spifly spec feature loaded at feature boot time (first stage) ?
+REQ-030,Limit Dependency,8,KARAF-7690,e.g.
+REQ-030,Limit Dependency,8,KARAF-7776,The purpose is to limit the dependency with third parties.
+REQ-030,Limit Dependency,8,KARAF-7544,"However, for backward compatibility we add a meta feature."
+REQ-030,Limit Dependency,8,KARAF-7795,It allowed to describe additional aspects which are enabled at runtime.
+REQ-030,Limit Dependency,8,KARAF-7805,One is scoped with this.
+REQ-030,Limit Dependency,8,KARAF-7805,and the other is method scoped.
+REQ-034,Fix Warnings,11,KARAF-7394,Equinox 3.17.100 should fix warnings when starting Karaf with Java 17.
+REQ-034,Fix Warnings,11,KARAF-7394,See: When launching Karaf 4.3.6 with Java 17 the following warning currently shows:.
+REQ-034,Fix Warnings,11,KARAF-7977,"Seamless transition for Karaf users across JDKs, unless the starting supported LTS version is JDK 21 2."
+REQ-034,Fix Warnings,11,KARAF-7690,"Java 8 provides jdk.net, which provides access to, potentially platform-specific, Karaf should expose this package if it is available."
+REQ-034,Fix Warnings,11,KARAF-7764,Require Java 11 to build karaf.git.
+REQ-034,Fix Warnings,11,KARAF-7764,karaf.git effectively requires Java 11 to build.
+REQ-034,Fix Warnings,11,KARAF-7110,"Configuration: Java Version: JDK 11 Karaf Version: 4.3.1 etc/system properties is configured as follows: java.security.policy==${karaf.etc}/all.policy org.osgi.framework.security=osgi When using Equinox as framework I get this error: ERROR [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=108, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1] java.security.AccessControlException: access denied (""java.lang.RuntimePermission"" ""getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG"") When using Felix as framework I get this one: [CM Configuration Updater (Update: pid=org.ops4j.pax.logging)] Unexpected problem calling configuration plugin [org.osgi.service.cm.ConfigurationPlugin, id=31, bundle=26/mvn:org.apache.karaf.config/org.apache.karaf.config.core/4.3.1]java.security.AccessControlException: access denied (""java.lang.RuntimePermission"" ""getenv.ORGOPS4JPAXLOGGINGCOLORDEBUG"") at java.security.AccessControlContext.checkPermission(AccessControlContext.java:472) [?:?] Please note, that such configuration is well working with Karaf 4.1.0 and I get this error when upgrading to Karaf 4.3.1."
+REQ-034,Fix Warnings,11,KARAF-7929,KARAF-7929: populate the JVM version in bin/client.
+REQ-034,Fix Warnings,11,KARAF-7431,Attempting to use JDK11-specific features with the updated plugin and Karaf-4.3.7 ends up with: This indicates that Karaf's jre.properties are incomplete at least for Java 11+.
+REQ-034,Fix Warnings,11,KARAF-7366,karaf version - 4.3.5 and 4.3.6 java version - openjdk 11.0.13 - (2021-10-19).
+REQ-034,Fix Warnings,11,KARAF-7314,"Tested with Karaf 4.3.5/JDK11, no problem, no exception in the log."
+REQ-014,Thread Pile Up,10,KARAF-7671,LDAP login module cache fixes.
+REQ-014,Thread Pile Up,10,KARAF-7671,LDAPLoginModule needs thread synchronization fixes to not rely on method-sync and class-level static cache field.
+REQ-014,Thread Pile Up,10,KARAF-7671,URL: - Move initial cache clear to the Activator - Add metrics to the LDAPCache object - Fix unit test to not disable cache - Update unit test to verify metrics counts and caching are working NOTE: Caches may pile up when deployed via blueprint.
+REQ-014,Thread Pile Up,10,KARAF-7671,URL: - Move initial cache clear to the Activator - Add metrics to the LDAPCache object - Fix unit test to not disable cache - Update unit test to verify metrics counts and caching are working NOTE: Caches may pile up when repeatedly deployed via blueprint (since no Activator).
+REQ-014,Thread Pile Up,10,KARAF-7671,@mattrpav I also modified LDAPCache behaviour on my own.
+REQ-014,Thread Pile Up,10,KARAF-7671,OpenLDAP does not provide support for this.
+REQ-014,Thread Pile Up,10,KARAF-7671,"Anyway, LDAPCache ""static"" field with caches is a pain in ass."
+REQ-014,Thread Pile Up,10,KARAF-7671,"If the LDAP server changes (connect-disconnect), it is not safe to presume the data will be the same."
+REQ-014,Thread Pile Up,10,KARAF-7671,[KARAF-7671] Fix LDAP cache handling so it does not reset on every login attempt (#1945) - Add metrics to the LDAPCache object - Fix unit test to not disable cache - Update unit test to verify metrics counts and caching are working.
+REQ-014,Thread Pile Up,10,KARAF-7671,[KARAF-7671] Fix LDAP cache handling so it does not reset on every login attempt (#2071) - Add metrics to the LDAPCache object - Fix unit test to not disable cache - Update unit test to verify metrics counts and caching are working Co-authored-by: Matt Pavlovich.
+REQ-041,Reproduced By,7,KARAF-7839,Karaf client ssh idleTimeout not working.
+REQ-041,Reproduced By,7,KARAF-7839,Karaf client idle timeout doesn't work if longer than 60s (default for heart beat).
+REQ-041,Reproduced By,7,KARAF-7839,"This can be reproduced by: # Downloading vanilla karaf # Changing idle timeout in ""org.apache.karaf.shell.cfg"" to ""sshIdleTimeout = 90000"" # Start karaf with ./bin/karaf # Start client in separate terminal with ./bin/client Suspicion is that the bug was introduced here: Last tested and working version for me was 4.3.1."
+REQ-041,Reproduced By,7,KARAF-7839,"I changed the configuration in etc/org.apache.karaf.shell.cfg with: Launching bin/client, after 10 seconds, the client is disconnected as exptected."
+REQ-041,Reproduced By,7,KARAF-7393,Karaf server SSH connection not happing via ssh.net dll.
+REQ-041,Reproduced By,7,KARAF-7393,However sshconnection to Karaf server-4.3.1 is working fine via above library.
+REQ-041,Reproduced By,7,KARAF-7356,"All required parameters are passed through configuration (like username, password, schema etc..) IMPORTANT: As I am upgrading from Apache Karaf 4.2.9 to 4.2.14 (and to 4.2.15 tomorrow), I have observed that in 4.2.9 JdbcEnvironmentInitiator > initiateService() was getting called twice, where connection was getting established in 2nd iteration."
+REQ-036,Execute Use Of It,8,KARAF-7690,MS SQL driver is making use of it if package is available:.
+REQ-036,Execute Use Of It,8,KARAF-7691,Status check has SocketException.
+REQ-036,Execute Use Of It,8,KARAF-7393,"Once connection done, we are trying to execute following command list | grep -i <bundleName>."
+REQ-036,Execute Use Of It,8,KARAF-7393,Below are the exceptions from 4.2.15 : This throws exception while executing the above command saying 'connection is reset'.
+REQ-036,Execute Use Of It,8,KARAF-7356,Hibernate Core 5.4.32.Final issue resulting in no database connection.
+REQ-036,Execute Use Of It,8,KARAF-7356,But there seems some issue in fetching the database connection.
+REQ-036,Execute Use Of It,8,KARAF-7356,"In 4.2.14, there is just one invocation and database connection is not established."
+REQ-036,Execute Use Of It,8,KARAF-7356,Don't you have a connection issue (network or permission) to connect to your SQL server ?
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7934,Shouldn't this go along with setting jetty.version to 9.4.57.v20241219?
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7934,"@holgerfriedrich Pax Web 8.0.30 already upgrade to Jetty 9.4.57, I'm aligning Karaf in this PR."
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7588,"However, I think it's pretty easy to add websocket proxy (via jetty-websocket)."
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7054,URL: [KARAF-7053] Upgrade to Jetty 9.4.38.v20210224 URL above to go to the specific comment.
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7054,[KARAF-7054] Upgrade to Pax Web 7.3.13 [KARAF-7053] Upgrade to Jetty 9.4.38.v20210224.
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7162,Upgrade to Pax Web 7.2.27 / Jetty 9.4.41.v20210516.
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7671,I finished with custom webhook to clear cache (propagated by JMS to all nodes).
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,Upgrade to Jetty 10 and Pax Web 9.
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,I've prepared Pax Web branch to release Pax Web 9 with Jetty 10 upgrade (JDK11+).
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,In ONAP via ODL/Karaf there is the request for Pax Web 9 with Jetty 10 because of problem with oauth registration.
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,"URL: Centralize Jetty version in a property and clean up references to servlet-api, making future upgrades easier."
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,FYI: it's what we had before but we changed that as Jetty and servlet api is provided by Pax Web.
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,"In Karaf 4.5.x, we can completely remove jetty feature from Karaf and use pax-web-jettty from pax web instead."
+REQ-010,Prepared Add Websocket Proxy,14,KARAF-7544,[KARAF-7544] Use properties to centralize jetty version and servlet api maven coordinates Signed-off-by: Robert Varga.
+REQ-002,Upgrade Upgrade,35,KARAF-7620,Upgrade to Apache POM 28.
+REQ-002,Upgrade Upgrade,35,KARAF-7510,Upgrade to maven wagon 3.5.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7510,[KARAF-7510] Upgrade to maven wagon 3.5.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7495,Upgrade to exec-maven-plugin 3.0.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7495,[KARAF-7495] Upgrade to exec-maven-plugin 3.0.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7497,Upgrade to modello-maven-plugin 2.0.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7497,[KARAF-7497] Upgrade to modello-maven-plugin 2.0.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7984,Use maven-invoker-plugin version from Apache POM.
+REQ-002,Upgrade Upgrade,35,KARAF-7984,KARAF-7984: Use maven-invoker-plugin version from Apache POM (#1971).
+REQ-002,Upgrade Upgrade,35,KARAF-7638,Decanter 2.9.0 is near fully reproducible: it's just hit my SM-5021 and we'll probably ignore generated manual artifact in the future.
+REQ-002,Upgrade Upgrade,35,KARAF-7529,Upgrade to maven-javadoc-plugin 3.3.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7529,[KARAF-7529] Upgrade to maven-javadoc-plugin 3.3.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7490,Upgrade to maven-project-info-reports-plugin 3.2.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7490,[KARAF-7490] Upgrade to maven-project-info-reports-plugin 3.2.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7764,Codify that requirement in maven-enforcer-plugin.
+REQ-002,Upgrade Upgrade,35,KARAF-7078,Upgrade to maven-bundle-plugin 5.1.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7078,maven-bundle-plugin 5.1.2 is currently on vote.
+REQ-002,Upgrade Upgrade,35,KARAF-7078,[KARAF-7078] Upgrade to maven-bundle-plugin 5.1.2.
+REQ-002,Upgrade Upgrade,35,KARAF-7756,Upgrade maven-assembly-plugin to 3.6.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7223,Upgrade maven artifacts to mitigate CVE-2021-26291.
+REQ-002,Upgrade Upgrade,35,KARAF-7223,The fix for the specified CVE is Maven 3.8.1+.
+REQ-002,Upgrade Upgrade,35,KARAF-7919,Upgrade to exec-maven-plugin 3.5.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7919,KARAF-7919: Upgrade to exec-maven-plugin 3.5.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7431,"maven-bundle-plugin-5.1.5 has adopted bnd-6.2.0, which means the following is in effect by default ( ): This also cross-references OSGi R7."
+REQ-002,Upgrade Upgrade,35,KARAF-7366,Can you share the pom.xml you are using to create the distribution ?
+REQ-002,Upgrade Upgrade,35,KARAF-7909,Upgrade to maven-gpg-plugin 3.2.7.
+REQ-002,Upgrade Upgrade,35,KARAF-7909,KARAF-7909: Upgrade to maven-gpg-plugin 3.2.7.
+REQ-002,Upgrade Upgrade,35,KARAF-7401,Setting maven.compiler.release=17 results in:.
+REQ-002,Upgrade Upgrade,35,KARAF-7484,Upgrade to maven-dependency-plugin 3.3.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7484,[KARAF-7484] Upgrade to maven-dependency-plugin 3.3.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7759,Upgrade maven-remote-resources-plugin to 3.1.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7759,[KARAF-7759] Upgrade maven-remote-resources-plugin to 3.1.0 Signed-off-by: Robert Varga.
+REQ-002,Upgrade Upgrade,35,KARAF-7759,[KARAF-7759] Upgrade maven-remote-resources-plugin to 3.1.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7475,Upgrade to maven-filtering 3.3.0.
+REQ-002,Upgrade Upgrade,35,KARAF-7475,[KARAF-7475] Upgrade to maven-filtering 3.3.0.
+REQ-016,Upgrade,10,KARAF-7934,Upgrade to Pax Web 8.0.30.
+REQ-016,Upgrade,10,KARAF-7934,I can do a new Pax Web release if needed.
+REQ-016,Upgrade,10,KARAF-7934,KARAF-7934: Upgrade to Pax Web 8.0.30.
+REQ-016,Upgrade,10,KARAF-7936,KARAF-7936: Upgrade to Pax URL 2.6.16.
+REQ-016,Upgrade,10,KARAF-7054,Upgrade to Pax Web 7.3.13.
+REQ-016,Upgrade,10,KARAF-7054,[KARAF-7054] Upgrade to Pax Web 7.3.13.
+REQ-016,Upgrade,10,KARAF-7116,Upgrade to Pax Web 7.3.14.
+REQ-016,Upgrade,10,KARAF-7116,[KARAF-7116] Upgrade to Pax Web 7.3.14.
+REQ-016,Upgrade,10,KARAF-7630,Upgrade to Pax Web 8.0.15.
+REQ-016,Upgrade,10,KARAF-7630,[KARAF-7630] Upgrade to Pax Web 8.0.15.
+REQ-006,Provide Upgrade,12,KARAF-7639,CXF and http.
+REQ-006,Provide Upgrade,12,KARAF-7940,Upgrade to CXF 3.6.5.
+REQ-006,Provide Upgrade,12,KARAF-7940,URL: CXF Upgrade to fix security issue ->.
+REQ-006,Provide Upgrade,12,KARAF-7940,"To be clear: Karaf doesn't provide CXF directly in the distribution, so no security impact."
+REQ-006,Provide Upgrade,12,KARAF-7940,"CXF version is used in Karaf examples, the users can easily update."
+REQ-006,Provide Upgrade,12,KARAF-7940,KARAF-7940 Upgrade to CXF 3.6.5.
+REQ-006,Provide Upgrade,12,KARAF-7625,Upgrade to CXF 3.5.5.
+REQ-006,Provide Upgrade,12,KARAF-7625,In CXF are two new security vulnerabilities reportet ( So CXF should be updated to Version 3.5.5.
+REQ-006,Provide Upgrade,12,KARAF-7625,NB: Karaf doesn't directly provide or use CXF in the core (only for examples).
+REQ-006,Provide Upgrade,12,KARAF-7625,"So, users can always decide the CXF version they want to use."
+REQ-006,Provide Upgrade,12,KARAF-7625,[KARAF-7625] Upgrade to CXF 3.5.5.
+REQ-006,Provide Upgrade,12,KARAF-7776,"See my WIP branch: About CXF, I'm evaluating using CXF as private package."

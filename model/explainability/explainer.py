@@ -59,7 +59,7 @@ class ExplainabilityEngine:
             "decision": "Requirement",
             "confidence": confidence,
             "reasoning": (
-                f"Classified as a requirement with {confidence:.1%} confidence "
+                f"Classified as a requirement with {confidence:.4f} uncalibrated raw probability score "
                 f"by the DistilBERT classifier. The model identified patterns "
                 f"consistent with software requirement language (modal verbs, "
                 f"action statements, system references)."

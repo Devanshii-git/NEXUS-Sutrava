@@ -1,0 +1,1801 @@
+[
+  [
+    "System shall send a message to the main developer team if the serial key is invalid.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          17,
+          "ACTION"
+        ],
+        [
+          20,
+          27,
+          "FEATURE"
+        ],
+        [
+          55,
+          83,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "User shall be able to load the game within 1 minute on subsequent visits, benefiting from cache optimization.",
+    {
+      "entities": [
+        [
+          0,
+          4,
+          "ACTOR"
+        ],
+        [
+          22,
+          26,
+          "ACTION"
+        ],
+        [
+          31,
+          35,
+          "FEATURE"
+        ],
+        [
+          36,
+          54,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall send reminder emails to recruiters before job ad expiry.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          21,
+          "ACTION"
+        ],
+        [
+          22,
+          37,
+          "FEATURE"
+        ],
+        [
+          52,
+          72,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall validate user information before processing transactions.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          25,
+          "ACTION"
+        ],
+        [
+          26,
+          42,
+          "FEATURE"
+        ],
+        [
+          43,
+          73,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall be able to update the device status in the central system after action completion.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          24,
+          30,
+          "ACTION"
+        ],
+        [
+          35,
+          48,
+          "FEATURE"
+        ],
+        [
+          71,
+          94,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall display confirmation messages to users within 4 seconds after the user submits information to the system.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          24,
+          "ACTION"
+        ],
+        [
+          25,
+          46,
+          "FEATURE"
+        ],
+        [
+          56,
+          78,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "User shall be able to edit assets belonging to their department if authorized, at administrative, faculty, or university levels.",
+    {
+      "entities": [
+        [
+          0,
+          4,
+          "ACTOR"
+        ],
+        [
+          22,
+          26,
+          "ACTION"
+        ],
+        [
+          27,
+          43,
+          "FEATURE"
+        ],
+        [
+          64,
+          127,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall provide a help link that downloads a user manual and projects it onto the screen when users encounter difficulty using the program.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          24,
+          "ACTION"
+        ],
+        [
+          27,
+          36,
+          "FEATURE"
+        ],
+        [
+          98,
+          147,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall display the admin home page when an admin logs in.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          24,
+          "ACTION"
+        ],
+        [
+          29,
+          44,
+          "FEATURE"
+        ],
+        [
+          45,
+          63,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The client will be able to parse the JSON and determine if there was an error.",
+    {
+      "entities": [
+        [
+          4,
+          10,
+          "ACTOR"
+        ],
+        [
+          27,
+          32,
+          "ACTION"
+        ],
+        [
+          37,
+          55,
+          "FEATURE"
+        ],
+        [
+          56,
+          77,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "User shall be able to view a list of 360° videos after selecting the \"Videos\" option.",
+    {
+      "entities": [
+        [
+          0,
+          4,
+          "ACTOR"
+        ],
+        [
+          22,
+          26,
+          "ACTION"
+        ],
+        [
+          29,
+          48,
+          "FEATURE"
+        ],
+        [
+          49,
+          84,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall send an invalid serial key message to the device if the password is invalid.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          17,
+          "ACTION"
+        ],
+        [
+          21,
+          47,
+          "FEATURE"
+        ],
+        [
+          62,
+          88,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall provide automatic logout of users when there has been no activity for a pre-defined period maintaining transaction integrity.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          24,
+          "ACTION"
+        ],
+        [
+          25,
+          50,
+          "FEATURE"
+        ],
+        [
+          51,
+          141,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "User shall be able to render the scene at a minimum of 30 frames per second.",
+    {
+      "entities": [
+        [
+          0,
+          4,
+          "ACTOR"
+        ],
+        [
+          22,
+          28,
+          "ACTION"
+        ],
+        [
+          33,
+          38,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall encrypt transactions to protect them from unauthorized interception.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          20,
+          "ACTION"
+        ],
+        [
+          21,
+          33,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall provide an archetype to help dataset developers package dataset types properly.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          20,
+          "ACTION"
+        ],
+        [
+          24,
+          33,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall provide a field which will identify patients as being exempt from reporting functions.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          24,
+          "ACTION"
+        ],
+        [
+          27,
+          32,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The EHR System needs to provide the functionality to carry forward previous visit history into the current visit template.",
+    {
+      "entities": [
+        [
+          8,
+          14,
+          "ACTOR"
+        ],
+        [
+          24,
+          31,
+          "ACTION"
+        ],
+        [
+          36,
+          49,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats).",
+    {
+      "entities": [
+        [
+          28,
+          34,
+          "ACTOR"
+        ],
+        [
+          51,
+          57,
+          "ACTION"
+        ],
+        [
+          58,
+          63,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall support concurrent users.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          20,
+          "ACTION"
+        ],
+        [
+          21,
+          37,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall be able to support a multilingual interface.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          28,
+          35,
+          "ACTION"
+        ],
+        [
+          38,
+          60,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall allow browsing content by author or subject area.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          18,
+          "ACTION"
+        ],
+        [
+          19,
+          35,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "System shall provide detailed information on summits for user understanding.",
+    {
+      "entities": [
+        [
+          0,
+          6,
+          "ACTOR"
+        ],
+        [
+          13,
+          20,
+          "ACTION"
+        ],
+        [
+          21,
+          41,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall store all databases on redundant computers with automatic switchover.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          17,
+          22,
+          "ACTION"
+        ],
+        [
+          23,
+          36,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications",
+    {
+      "entities": [
+        [
+          4,
+          11,
+          "ACTOR"
+        ],
+        [
+          18,
+          25,
+          "ACTION"
+        ],
+        [
+          26,
+          48,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall provide the ability to export structured data which removes those identifiers listed in the HIPAA definition of a limited dataset.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          40,
+          46,
+          "ACTION"
+        ],
+        [
+          47,
+          62,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide alerts or reminders when departing from inmate-specific formulary.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          47,
+          "FEATURE"
+        ],
+        [
+          48,
+          93,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide dose range checking by age (for all routes) during the order entry process.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          47,
+          "FEATURE"
+        ],
+        [
+          72,
+          102,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "o The application shall use âleast privileged accountsâ to execute code and to access SQL databases;",
+    {
+      "entities": [
+        [
+          6,
+          17,
+          "ACTOR"
+        ],
+        [
+          24,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          59,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide dose range checking by weight (for all routes) during the order entry process.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          47,
+          "FEATURE"
+        ],
+        [
+          75,
+          105,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall provide the ability to display medical eligibility obtained from patient's insurance carrier populated either through data entry in the system itself or through an external application interoperating with the system.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          40,
+          47,
+          "ACTION"
+        ],
+        [
+          48,
+          76,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "If there is no standard information model available then the solution should provide a formal explicit information model in order to support the ability to operate seamlessly with other solutions.",
+    {
+      "entities": [
+        [
+          42,
+          51,
+          "QUALITY"
+        ],
+        [
+          77,
+          84,
+          "ACTION"
+        ],
+        [
+          87,
+          120,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Choosing a pharmacy from the drop down list and clicking 'Auto Send' will use whichever default method was selected when you set up that pharmacy.",
+    {
+      "entities": [
+        [
+          74,
+          77,
+          "ACTION"
+        ],
+        [
+          78,
+          115,
+          "FEATURE"
+        ],
+        [
+          116,
+          145,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The date time patient identification and user identification must be recorded when electronic health information is created modified accessed or deleted; and an indication of which action(s) occurred and by whom must also be recorded.",
+    {
+      "entities": [
+        [
+          41,
+          45,
+          "ACTOR"
+        ],
+        [
+          69,
+          77,
+          "ACTION"
+        ],
+        [
+          78,
+          152,
+          "CONSTRAINT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should allow alerts to be customized according to CCHCS criteria.",
+    {
+      "entities": [
+        [
+          20,
+          25,
+          "ACTION"
+        ],
+        [
+          26,
+          32,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Send reminders to patients per patient preference for preventive or follow-up care.",
+    {
+      "entities": [
+        [
+          0,
+          4,
+          "ACTION"
+        ],
+        [
+          5,
+          14,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "(ii) The date and time must be recorded in accordance with the standard specified at Â§ 170.210(g).",
+    {
+      "entities": [
+        [
+          31,
+          42,
+          "ACTION"
+        ],
+        [
+          43,
+          53,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The interfaced solutions should send notifications to the Pharmacy system regarding medication dispensed.",
+    {
+      "entities": [
+        [
+          32,
+          36,
+          "ACTION"
+        ],
+        [
+          37,
+          50,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Brio will provide buttons in the user interface that produce or export reports in xls or.123 file formats.",
+    {
+      "entities": [
+        [
+          10,
+          17,
+          "ACTION"
+        ],
+        [
+          18,
+          25,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "(i) A covered entity must provide training that meets the requirements of paragraph (b)(1) of this section as follows:",
+    {
+      "entities": [
+        [
+          26,
+          33,
+          "ACTION"
+        ],
+        [
+          34,
+          42,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the capability to produce a business version of each encounter note or progress note which indicates:",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          42,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Covered entities will notify the Secretary by visiting the HHS web site and filling out and electronically submitting a breach report form.",
+    {
+      "entities": [
+        [
+          22,
+          28,
+          "ACTION"
+        ],
+        [
+          33,
+          42,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide flexibility in how items are deducted from inventory and supports concurrent multiple methodologies within the same facility.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          39,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "(B) If the covered entity denies the request in whole or in part it must provide the individual with a written denial in accordance with paragraph (d) of this section.",
+    {
+      "entities": [
+        [
+          73,
+          80,
+          "ACTION"
+        ],
+        [
+          85,
+          95,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Use means with respect to individually identifiable health information the sharing employment application utilization examination or analysis of such information within an entity that maintains such information.",
+    {
+      "entities": [
+        [
+          0,
+          3,
+          "ACTION"
+        ],
+        [
+          4,
+          9,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to track updates to a patientâs plan of care and treatment including authors creation date version history references local sources and non-local sources in accordance with scope of practice organizational policy and jurisdictional law.",
+    {
+      "entities": [
+        [
+          43,
+          48,
+          "ACTION"
+        ],
+        [
+          49,
+          56,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the capability to document or record that identity-proofing was completed and the method used to verify (i.e. check photo id prior relationship or verification of information an individual knows or can produce) consistent with the recommendations of the Confidentiality or Privacy or Security Workgroup of the American Health Information Community.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          42,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Support Clinical Communication",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          8,
+          30,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "Capture Patient-Originated Data",
+    {
+      "entities": [
+        [
+          0,
+          7,
+          "ACTION"
+        ],
+        [
+          8,
+          31,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide chemotherapy orders.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          47,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The programmer manual must provide the information necessary to develop or modify software for a given computer system.",
+    {
+      "entities": [
+        [
+          27,
+          34,
+          "ACTION"
+        ],
+        [
+          39,
+          60,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should generate timely notifications to patients including services tests or actions that are due or overdue.",
+    {
+      "entities": [
+        [
+          20,
+          28,
+          "ACTION"
+        ],
+        [
+          29,
+          49,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide an open interface to enable Office of Inspector General (OIG) staff to extract data for auditing purposes.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          31,
+          45,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should allow a manual correction to a count of an item in inventory by increasing or decreasing the itemâs on hand quantity.",
+    {
+      "entities": [
+        [
+          20,
+          25,
+          "ACTION"
+        ],
+        [
+          28,
+          45,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to use standard terminologies to communicate with other solutions (internal or external to the EMR).",
+    {
+      "entities": [
+        [
+          43,
+          46,
+          "ACTION"
+        ],
+        [
+          47,
+          69,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide time stamps that are synchronized with the authoritative enterprise time server for use in audit record generation.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          39,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should allow an authorized user to set up and maintain rules for that automate the printing and distribution of MARs based on CCHCS criteria.",
+    {
+      "entities": [
+        [
+          20,
+          25,
+          "ACTION"
+        ],
+        [
+          29,
+          44,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support the ability to indicate prescription status as pill line nurse observed medication cart keep on person or other CCHCSspecified status.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          52,
+          71,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to create order set templates.",
+    {
+      "entities": [
+        [
+          43,
+          49,
+          "ACTION"
+        ],
+        [
+          50,
+          69,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to use secure realtime messaging.",
+    {
+      "entities": [
+        [
+          43,
+          46,
+          "ACTION"
+        ],
+        [
+          47,
+          72,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support the Enrollment and Disenrollment in a Health Plan (X12N 834).",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          60,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide SOA integration capabilities that conforms to Web Services Interoperability (WS-I).",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          56,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to use registries or directories to uniquely identify patients for the provision of care.",
+    {
+      "entities": [
+        [
+          43,
+          46,
+          "ACTION"
+        ],
+        [
+          47,
+          72,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to capture medications not reported on existing medication lists or medication histories.",
+    {
+      "entities": [
+        [
+          43,
+          50,
+          "ACTION"
+        ],
+        [
+          51,
+          75,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability for providers to pass on the responsibility to perform follow up actions to other providers.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          53,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "If a patient has several Outpatient visits and is admitted as an Inpatient care teams must be able to access the patientâs clinical history.",
+    {
+      "entities": [
+        [
+          102,
+          108,
+          "ACTION"
+        ],
+        [
+          113,
+          141,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should capture order sets based on patient data that should be provided by the provider or that should be in accordance with preferred standards.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          44,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support Medication Error Reporting to create and track incident reports whenever an error occurs related to the fulfillment of a prescription.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          54,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should monitor COTS-provided components & services.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          63,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to capture onset date of problem.",
+    {
+      "entities": [
+        [
+          43,
+          50,
+          "ACTION"
+        ],
+        [
+          51,
+          72,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to use a formal standard terminology model.",
+    {
+      "entities": [
+        [
+          43,
+          46,
+          "ACTION"
+        ],
+        [
+          49,
+          82,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should allow order entry of orders from a centralized location for a single location (institution).",
+    {
+      "entities": [
+        [
+          20,
+          25,
+          "ACTION"
+        ],
+        [
+          26,
+          47,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to access evidence based healthcare recommendations with documentation of sources",
+    {
+      "entities": [
+        [
+          43,
+          49,
+          "ACTION"
+        ],
+        [
+          50,
+          91,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide the ability to capture other clinical data pertinent to the immunization administration (e.g. vital signs).",
+    {
+      "entities": [
+        [
+          43,
+          50,
+          "ACTION"
+        ],
+        [
+          51,
+          80,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should generate reports of workload statistics on preparation of oral solids oral liquids IVs chemotherapy and number of orders listed by pharmacist.",
+    {
+      "entities": [
+        [
+          20,
+          28,
+          "ACTION"
+        ],
+        [
+          29,
+          59,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support IETF Domain Name System (DNS).",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          57,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide drug order status of cancelled.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          58,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide drug order status of reinstated.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          28,
+          59,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "A Lab Technician can update the status of a lab procedure to received.",
+    {
+      "entities": [
+        [
+          21,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          57,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should calculate pharmacokinetic parameters for designated drugs.",
+    {
+      "entities": [
+        [
+          20,
+          29,
+          "ACTION"
+        ],
+        [
+          30,
+          77,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "He or she can report the height weight possibly and possibly pedometer reading for the patient.",
+    {
+      "entities": [
+        [
+          14,
+          20,
+          "ACTION"
+        ],
+        [
+          25,
+          60,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support the Health Care Claims or equivalent encounter information (X12N 837).",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          64,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should notify relevant providers (ordering copy to) that new results have been received.",
+    {
+      "entities": [
+        [
+          20,
+          26,
+          "ACTION"
+        ],
+        [
+          27,
+          64,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support the pharmacist verification of all medications prior to their being dispensed.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          74,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should provide a link between medication administration and dispensing to manage inventories on the location level.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          30,
+          72,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "If a breach affects 500 or more individuals covered entities should notify the Secretary without unreasonable delay and in no case later than 60 days following a breach.",
+    {
+      "entities": [
+        [
+          68,
+          74,
+          "ACTION"
+        ],
+        [
+          79,
+          119,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support a reason for an alert override based on CCHCS criteria possibly and possibly alert level e.g. allows alerts to be customized according to the level of severity.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          30,
+          58,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "An ONC-ACB is required to submit a renewal request containing any updates to the information requested in Â§ 170.520 to the National Coordinator 60 days prior to the expiration of its status.",
+    {
+      "entities": [
+        [
+          26,
+          32,
+          "ACTION"
+        ],
+        [
+          35,
+          73,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The solution should support the prescribing and ordering order communication dispensing administration monitoring formulary and inventory requirements of different types of inmate care facilities including outpatient dental clinics.",
+    {
+      "entities": [
+        [
+          20,
+          27,
+          "ACTION"
+        ],
+        [
+          32,
+          76,
+          "FEATURE"
+        ]
+      ]
+    }
+  ],
+  [
+    "The user ID and date or time stamp shall be recorded.",
+    {
+      "entities": [
+        [
+          4,
+          8,
+          "ACTOR"
+        ],
+        [
+          44,
+          52,
+          "ACTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The product shall be able to handle up to 1500 simultaneous users.",
+    {
+      "entities": [
+        [
+          4,
+          11,
+          "ACTOR"
+        ],
+        [
+          29,
+          38,
+          "ACTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The system shall provide the ability to display that the patient takes no medications.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "ACTOR"
+        ],
+        [
+          40,
+          47,
+          "ACTION"
+        ]
+      ]
+    }
+  ]
+]

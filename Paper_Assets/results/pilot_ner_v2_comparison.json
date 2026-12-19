@@ -1,0 +1,230 @@
+{
+  "note": "Isolated experiments_v2 continual-adaptation pilot (5 epochs, LR=1e-5, replay=400 + 5x disjoint draft Karaf). Original model-best & paper UNTOUCHED. Draft spans require manual verification before citing as hand-annotated.",
+  "n_draft_karaf_unique": 51,
+  "skipped_overlaps": [
+    "karaf version - 4.3.5 and 4.3.6 java version - openjdk 11.0.13 - (2021-10-19)."
+  ],
+  "n_replay_orig_train": 400,
+  "baseline_model_best": {
+    "Test592": {
+      "n_docs": 592,
+      "ents_p": 0.9907,
+      "ents_r": 0.9913,
+      "ents_f": 0.991,
+      "per_type": {
+        "ACTOR": {
+          "p": 0.9906,
+          "r": 0.9944,
+          "f": 0.9925
+        },
+        "ACTION": {
+          "p": 0.9966,
+          "r": 0.9932,
+          "f": 0.9949
+        },
+        "FEATURE": {
+          "p": 0.9779,
+          "r": 0.9762,
+          "f": 0.977
+        },
+        "CONSTRAINT": {
+          "p": 0.9808,
+          "r": 0.9884,
+          "f": 0.9846
+        },
+        "QUALITY": {
+          "p": 1.0,
+          "r": 0.998,
+          "f": 0.999
+        },
+        "PRIORITY": {
+          "p": 1.0,
+          "r": 1.0,
+          "f": 1.0
+        }
+      }
+    },
+    "Real92": {
+      "n_docs": 92,
+      "ents_p": 0.8712,
+      "ents_r": 0.8788,
+      "ents_f": 0.875,
+      "per_type": {
+        "ACTOR": {
+          "p": 0.8529,
+          "r": 0.9062,
+          "f": 0.8788
+        },
+        "ACTION": {
+          "p": 0.9778,
+          "r": 0.9565,
+          "f": 0.967
+        },
+        "FEATURE": {
+          "p": 0.8506,
+          "r": 0.8409,
+          "f": 0.8457
+        },
+        "CONSTRAINT": {
+          "p": 0.5455,
+          "r": 0.6667,
+          "f": 0.6
+        },
+        "QUALITY": {
+          "p": 0.0,
+          "r": 0.0,
+          "f": 0.0
+        }
+      }
+    },
+    "Karaf120": {
+      "n_docs": 120,
+      "ents_p": 0.3861,
+      "ents_r": 0.1554,
+      "ents_f": 0.2216,
+      "per_type": {
+        "CONSTRAINT": {
+          "p": 0.125,
+          "r": 0.0263,
+          "f": 0.0435
+        },
+        "ACTION": {
+          "p": 0.7059,
+          "r": 0.2667,
+          "f": 0.3871
+        },
+        "ACTOR": {
+          "p": 0.0,
+          "r": 0.0,
+          "f": 0.0
+        },
+        "FEATURE": {
+          "p": 0.2826,
+          "r": 0.134,
+          "f": 0.1818
+        },
+        "QUALITY": {
+          "p": 0.3333,
+          "r": 0.3333,
+          "f": 0.3333
+        },
+        "PRIORITY": {
+          "p": 0.0,
+          "r": 0.0,
+          "f": 0.0
+        }
+      }
+    }
+  },
+  "ner_v2_pilot": {
+    "Test592": {
+      "n_docs": 592,
+      "ents_p": 0.988,
+      "ents_r": 0.992,
+      "ents_f": 0.99,
+      "per_type": {
+        "ACTOR": {
+          "p": 0.9832,
+          "r": 0.9925,
+          "f": 0.9878
+        },
+        "ACTION": {
+          "p": 0.9966,
+          "r": 0.9932,
+          "f": 0.9949
+        },
+        "FEATURE": {
+          "p": 0.9712,
+          "r": 0.9762,
+          "f": 0.9737
+        },
+        "CONSTRAINT": {
+          "p": 0.979,
+          "r": 0.9923,
+          "f": 0.9856
+        },
+        "QUALITY": {
+          "p": 1.0,
+          "r": 1.0,
+          "f": 1.0
+        },
+        "PRIORITY": {
+          "p": 1.0,
+          "r": 1.0,
+          "f": 1.0
+        }
+      }
+    },
+    "Real92": {
+      "n_docs": 92,
+      "ents_p": 0.8402,
+      "ents_r": 0.8874,
+      "ents_f": 0.8632,
+      "per_type": {
+        "ACTOR": {
+          "p": 0.7568,
+          "r": 0.875,
+          "f": 0.8116
+        },
+        "ACTION": {
+          "p": 0.9778,
+          "r": 0.9565,
+          "f": 0.967
+        },
+        "FEATURE": {
+          "p": 0.8132,
+          "r": 0.8409,
+          "f": 0.8268
+        },
+        "CONSTRAINT": {
+          "p": 0.56,
+          "r": 0.7778,
+          "f": 0.6512
+        },
+        "QUALITY": {
+          "p": 1.0,
+          "r": 1.0,
+          "f": 1.0
+        }
+      }
+    },
+    "Karaf120": {
+      "n_docs": 120,
+      "ents_p": 0.5619,
+      "ents_r": 0.506,
+      "ents_f": 0.5325,
+      "per_type": {
+        "CONSTRAINT": {
+          "p": 0.2609,
+          "r": 0.1579,
+          "f": 0.1967
+        },
+        "ACTION": {
+          "p": 0.8333,
+          "r": 0.7222,
+          "f": 0.7738
+        },
+        "FEATURE": {
+          "p": 0.5149,
+          "r": 0.5361,
+          "f": 0.5253
+        },
+        "ACTOR": {
+          "p": 0.2143,
+          "r": 0.1304,
+          "f": 0.1622
+        },
+        "QUALITY": {
+          "p": 0.1667,
+          "r": 0.3333,
+          "f": 0.2222
+        },
+        "PRIORITY": {
+          "p": 0.0,
+          "r": 0.0,
+          "f": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,26 +1,13 @@
 """
-cluster.py — Improved Requirement Clustering
-==============================================
+cluster.py — Semantic Requirement Clustering
+=============================================
 Groups similar requirement sentences using:
-  1. Sentence-BERT embeddings (semantic vectors)
-  2. Agglomerative Clustering with cosine distance
-
-Improvements over original
---------------------------
-• Switched from DBSCAN (too many single-item clusters) to
-  **Agglomerative Clustering** with a tuned distance threshold.
-• Uses ``distance_threshold`` instead of fixed cluster count,
-  so it auto-determines the number of clusters.
-• Added silhouette score evaluation for cluster quality.
-• Improved cluster naming from FEATURE + ACTION entities.
-
-Usage:
-    from clustering.cluster import RequirementClusterer
-
-    clusterer = RequirementClusterer()
-    clusters = clusterer.cluster(requirements_list)
+  1. Sentence-BERT embeddings (all-MiniLM-L6-v2, 384-dim)
+  2. UMAP dimensionality reduction (5D cosine space)
+  3. HDBSCAN density-based clustering (noise -1 promoted to singletons)
 """
 
+import re
 import numpy as np
 import umap
 import hdbscan
@@ -178,23 +165,36 @@ class RequirementClusterer:
                 if "offline" in constraint.lower():
                     quality_counts["offline support"] += 1
 
+        def _clean_label_part(raw: str) -> str:
+            cleaned = re.sub(r"[^A-Za-z0-9\s./-]+", " ", raw)
+            cleaned = re.sub(r"\s+", " ", cleaned).strip(" ./-")
+            return cleaned
+
         parts = []
-        
+
         # 1. Start with the core feature
         if feature_counts:
-            top_feature = feature_counts.most_common(1)[0][0]
-            parts.append(top_feature.title())
-            
+            for feat, _ in feature_counts.most_common():
+                cleaned_feat = _clean_label_part(feat)
+                if len(cleaned_feat) >= 2 and any(ch.isalpha() for ch in cleaned_feat):
+                    parts.append(cleaned_feat.title())
+                    break
+
         # 2. Add modifying quality/context
         if quality_counts:
-            top_quality = quality_counts.most_common(1)[0][0]
-            parts.append(top_quality.title())
+            for qual, _ in quality_counts.most_common():
+                cleaned_qual = _clean_label_part(qual)
+                if len(cleaned_qual) >= 2 and any(ch.isalpha() for ch in cleaned_qual):
+                    parts.append(cleaned_qual.title())
+                    break
 
         # 3. Prepend specific action (avoiding generic verbs)
-        if action_counts and feature_counts and not quality_counts:
-            top_action = action_counts.most_common(1)[0][0]
-            if top_action.lower() not in {"work", "use", "do", "make", "be"}:
-                parts.insert(0, top_action.title())
+        if action_counts and parts and not quality_counts:
+            for act, _ in action_counts.most_common():
+                cleaned_act = _clean_label_part(act)
+                if len(cleaned_act) >= 2 and cleaned_act.lower() not in {"work", "use", "do", "make", "be"}:
+                    parts.insert(0, cleaned_act.title())
+                    break
 
         if parts:
             return " ".join(parts).replace("  ", " ").strip()

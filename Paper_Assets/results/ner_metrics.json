@@ -1,0 +1,103 @@
+{
+  "model": "spaCy BERT NER",
+  "n_docs": 592,
+  "ents_p": 0.9602587800369686,
+  "ents_r": 0.9647168059424327,
+  "ents_f": 0.9624826308476147,
+  "ents_per_type": {
+    "ACTOR": {
+      "p": 0.9941860465116279,
+      "r": 0.9642857142857143,
+      "f": 0.9790076335877862
+    },
+    "ACTION": {
+      "p": 0.9864176570458404,
+      "r": 0.981418918918919,
+      "f": 0.9839119390347163
+    },
+    "FEATURE": {
+      "p": 0.8540983606557377,
+      "r": 0.8860544217687075,
+      "f": 0.8697829716193656
+    },
+    "CONSTRAINT": {
+      "p": 0.9453860640301318,
+      "r": 0.9691119691119691,
+      "f": 0.9571020019065776
+    },
+    "QUALITY": {
+      "p": 1.0,
+      "r": 0.998003992015968,
+      "f": 0.9990009990009989
+    },
+    "PRIORITY": {
+      "p": 1.0,
+      "r": 1.0,
+      "f": 1.0
+    }
+  },
+  "artifacts": {
+    "span_confusion_matrix": "confusion_matrix_ner.png",
+    "token_confusion_matrix": "confusion_matrix_ner_token.png",
+    "roc_curve": "ner_token_balanced_accuracy.png",
+    "f1_by_entity": "ner_f1_by_entity.png",
+    "balanced_accuracy_chart": "ner_token_balanced_accuracy.png"
+  },
+  "provenance": {
+    "archived_run_date": "2026-09-09",
+    "archived_span_note": "Top-level ents_p/ents_r/ents_f (0.9625) reflect archived 2026-09-09 Linux checkpoint; token metrics below reflect 2026-12-13 exported pipeline checkpoint.",
+    "converged_cm_run_date": "2026-12-13",
+    "converged_cm_source": "7,500-step Unrepaired Merged 5,472 checkpoint (seed=42, exported pipeline model-best) on test.spacy (n_docs=592)"
+  },
+  "token_balanced_accuracy": {
+    "note": "Single hard-prediction operating point (TPR + TNR)/2 from 7,500-step seed=42 Unrepaired Merged 5,472 confusion_matrix_ner_token.csv; transition-based spaCy NER does not emit continuous probability ROC curves.",
+    "token_accuracy": 0.9946432919405892,
+    "correct_tokens": 16340,
+    "total_tokens": 16428,
+    "macro_balanced_accuracy": 0.9959687007717714,
+    "per_class": {
+      "ACTION": {
+        "balanced_accuracy": 0.9957596681734613,
+        "tpr": 0.9915824915824916,
+        "tnr": 0.999936844764431,
+        "support_tokens": 594
+      },
+      "ACTOR": {
+        "balanced_accuracy": 0.9981423336585911,
+        "tpr": 0.996606334841629,
+        "tnr": 0.9996783324755533,
+        "support_tokens": 884
+      },
+      "CONSTRAINT": {
+        "balanced_accuracy": 0.9951343966521553,
+        "tpr": 0.9927953890489913,
+        "tnr": 0.9974734042553192,
+        "support_tokens": 1388
+      },
+      "FEATURE": {
+        "balanced_accuracy": 0.9892328695831952,
+        "tpr": 0.9790528233151184,
+        "tnr": 0.999412915851272,
+        "support_tokens": 1098
+      },
+      "O": {
+        "balanced_accuracy": 0.9945096413270119,
+        "tpr": 0.9959595959595959,
+        "tnr": 0.9930596866944279,
+        "support_tokens": 11385
+      },
+      "PRIORITY": {
+        "balanced_accuracy": 1.0,
+        "tpr": 1.0,
+        "tnr": 1.0,
+        "support_tokens": 578
+      },
+      "QUALITY": {
+        "balanced_accuracy": 0.999001996007984,
+        "tpr": 0.998003992015968,
+        "tnr": 1.0,
+        "support_tokens": 501
+      }
+    }
+  }
+}

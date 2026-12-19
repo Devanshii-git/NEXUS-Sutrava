@@ -38,4 +38,12 @@ Phase-2/BackEnd/src/main/resources/application-secrets.properties
 node_modules/
 dist/
 .DS_Store
-.DS_Store
+
+### Python / Local Tooling ###
+__pycache__/
+*.py[cod]
+.licenses/
+
+### Large Binary Model Weights (>100 MB GitHub limit; checksums in model/output/model_manifest.json) ###
+model/ner_model/output/
+model/requirement_classifier/saved_model/

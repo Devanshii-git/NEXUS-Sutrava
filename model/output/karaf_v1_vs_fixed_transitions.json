@@ -1,0 +1,703 @@
+{
+  "total_items": 206,
+  "total_changed": 22,
+  "transition_matrix_v1_to_fixed": {
+    "HIGH": {
+      "HIGH": 9,
+      "MEDIUM": 11,
+      "LOW": 0
+    },
+    "MEDIUM": {
+      "HIGH": 8,
+      "MEDIUM": 44,
+      "LOW": 2
+    },
+    "LOW": {
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 131
+    }
+  },
+  "changed_items": [
+    {
+      "sentence": "o.a.k.management.internal.Activator.doStart 195 - Can't init JMXConnectorServer: sun/rmi/registry/RegistryImpl The above error log comes at the start of the karaf container.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 5,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Repeatedly requested feature ('init JMXConnectorServer' mentioned 2x) (+1)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Repeatedly requested feature ('init JMXConnectorServer' mentioned 2x) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Karaf client ssh idleTimeout not working.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 5,
+      "v1_reasons": [
+        "High risk impact word detected: 'timeout' (+4)",
+        "Repeatedly requested feature ('Karaf client' mentioned 2x) (+1)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "High risk impact word detected: 'timeout' (+4)",
+        "Repeatedly requested feature ('Karaf client' mentioned 2x) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Failure/blocking scenario: 'not working'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Karaf client idle timeout doesn't work if longer than 60s (default for heart beat).",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 9,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'timeout' (+4)",
+        "High risk impact word detected: 'timeout' (+4)",
+        "Repeatedly requested feature ('Karaf client' mentioned 2x) (+1)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'timeout' (+4)",
+        "High risk impact word detected: 'timeout' (+4)",
+        "Repeatedly requested feature ('Karaf client' mentioned 2x) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "When I run the karaf shell I get the following error in log.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 7,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Highly requested feature ('When I' mentioned 4x) (+3)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Highly requested feature ('When I' mentioned 4x) (+3)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Hibernate Core 5.4.32.Final issue resulting in no database connection.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 4,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Business-critical feature: database"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "But there seems some issue in fetching the database connection.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 4,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Business-critical feature: database"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "But only one metric is added, because all MBeans for routes have the same property name, like Counter, so I have exception in PropemeteusServlet on code line: gauge = Gauge.build().name(convertedProperty).help(property + \".\" + entry.getKey()).register(); Error message tells that gauge with this name is already registered.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 4,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Business-critical feature: register"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Support JDK JAAS API migration .",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: migration",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: migration",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Add JAAS Subject to Karaf shell session.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: session",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: session",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Deleting a factory configuration doesn't delete the associated json file.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 1,
+      "v1_reasons": [
+        "Repeatedly requested feature ('factory configuration' mentioned 2x) (+1)"
+      ],
+      "fixed_reasons": [
+        "Repeatedly requested feature ('factory configuration' mentioned 2x) (+1)",
+        "Arbitration override to MEDIUM: Business-critical feature: sso; Sanity check: business-critical feature was marked LOW \u2014 correcting upward"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: sso",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Key authentication doesn't work with ecdsa keys.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: authentication",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: authentication",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Exception with 4.3.6 - Renci.SshNet.Common.SshAuthenticationException: Permission denied (password).",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: authentication, password, permission",
+        "Cluster consistency: 2/3 siblings have higher priority \u2014 consider alignment",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.85,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: authentication, password, permission",
+          "Cluster consistency: 2/3 siblings have higher priority \u2014 consider alignment",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Upgrade to Aries Transaction Blueprint 2.3.0.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: transaction",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: transaction",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Key based authentication isn't working anymore.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: authentication",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: authentication",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "To reproduce follow the manual [ but replace \"rsa\" with \"ecdsa\" for the key creation: {code:java} ssh-keygen -t ecdsa -f karaf.idrsa{code} sshd Log Karaf 4.4.4 {code:java} 2023-09-20T08:47:30,532 | DEBUG | sshd-SshServer[39ab90a6](port=8101)-nio2-thread-2 | UserAuthPublicKey | 165 - org.apache.sshd.osgi - 2.10.0 | doAuth(karaf2@ServerSessionImpl[null@/[0:0:0:0:0:0:0:1]:53738]) verify key type=ecdsa-sha2-nistp256, fingerprint=SHA256:ytAdBMtQ99Rk0YRk+nIERN+jg0tejbymaKnM5rvlfAQ 2023-09-20T08:47:30,532 | DEBUG | sshd-SshServer[39ab90a6](port=8101)-nio2-thread-2 | UserAuthPublicKey | 165 - org.apa.",
+      "v1_priority": "HIGH",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "Business-critical feature: oauth, session",
+        "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+        "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.83,
+        "override": true,
+        "agreement_with_previous_layers": false,
+        "reason": [
+          "Business-critical feature: oauth, session",
+          "Sanity check: business-critical feature was marked LOW \u2014 correcting upward",
+          "Semantic layer said 'LOW' but final arbitration overrides to 'MEDIUM'"
+        ],
+        "signals_detected": {
+          "business_critical": true,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "This issue is easy to reproduce with the karaf-rest-example and karaf-war-example features provided by the karaf stock distribution and a customized etc/org.apache.cxf.osgi.cfg configuration file : {noformat} org.apache.cxf.servlet.context = /example/api org.apache.cxf.servlet.hide-service-list-page = false {noformat} Test with karaf-4.3.9 : {noformat} karaf@root()> feature:install http http-whiteboard karaf@root()> feature:repo-add mvn:org.apache.karaf.examples/karaf-rest-example-features/4.3.9/xml karaf@root()> feature:repo-add mvn:org.apache.karaf.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 7,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)",
+        "Highly requested feature ('karaf-' mentioned 6x) (+3)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'issue' (+4)",
+        "Highly requested feature ('karaf-' mentioned 6x) (+3)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "The examples and itests are missing and need a JSON configuration use case.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 6,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'missing' (+4)",
+        "High importance due to mandatory requirement ('need') (+1)",
+        "Repeatedly requested feature ('JSON configuration' mentioned 2x) (+1)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'missing' (+4)",
+        "High importance due to mandatory requirement ('need') (+1)",
+        "Repeatedly requested feature ('JSON configuration' mentioned 2x) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.67,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Moderate mandatory language: 'need'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": true,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Karaf: Upgrade org.apache.felix.cm.json due to vulnerability.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 5,
+      "v1_reasons": [
+        "High risk impact word detected: 'vulnerability' (+4)",
+        "Repeatedly requested feature ('Upgrade org.apache.felix.cm.json' mentioned 2x) (+1)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "High risk impact word detected: 'vulnerability' (+4)",
+        "Repeatedly requested feature ('Upgrade org.apache.felix.cm.json' mentioned 2x) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.87,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Failure/blocking scenario: 'vulnerability'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Running: {{docker run --rm -it apache/karaf:4.3.4}} Yields: {code:java} Unable to find image 'apache/karaf:4.3.4' locally 4.3.4: Pulling from apache/karaf f3ef4ff62e0d: Pull complete 706b9b9c1c44: Pull complete 76205aac4d5a: Pull complete 838169397e23: Pull complete 3ff769626c32: Pull complete Digest: sha256:82ab7e1a4add4843f03ed50910d63c36a1247ebf2b1ee81f9b1effb7c19e12dd Status: Downloaded newer image for apache/karaf:4.3.4 docker: Error response from daemon: OCI runtime create failed: containerlinux.go:380: starting container process caused: exec: \"karaf\": executable file not found in $PATH: unknown.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "HIGH",
+      "layer1_score": 7,
+      "v1_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Highly requested feature ('apache/' mentioned 3x) (+3)",
+        "Demoted to MEDIUM by distribution guard (target ~30% HIGH)"
+      ],
+      "fixed_reasons": [
+        "User pain point identified showing negative sentiment: 'error' (+4)",
+        "Highly requested feature ('apache/' mentioned 3x) (+3)"
+      ],
+      "domain_overrides": {
+        "final_priority": "HIGH",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Unable to consume from Kafka topic using Karaf 4.3.1 with Camel 3.7.4.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "LOW",
+      "layer1_score": 1,
+      "v1_reasons": [
+        "Repeatedly requested feature ('Karaf 4.3.1' mentioned 2x) (+1)"
+      ],
+      "fixed_reasons": [
+        "Repeatedly requested feature ('Karaf 4.3.1' mentioned 2x) (+1)"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "Setting maven.compiler.release=17 results in: {noformat} [ERROR] Failed to execute goal org.apache.karaf.tooling:karaf-maven-plugin:4.3.6:assembly (process-resources) on project karaf4-parent: Unable to build assembly: Java version \"17\" is not supported -> [Help 1] org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.karaf.tooling:karaf-maven-plugin:4.3.6:assembly (process-resources) on project karaf4-parent: Unable to build assembly at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:215) at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156) at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148) at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117) at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (Lifecycl.",
+      "v1_priority": "MEDIUM",
+      "fixed_priority": "LOW",
+      "layer1_score": 0,
+      "v1_reasons": [
+        "No priority signals detected"
+      ],
+      "fixed_reasons": [
+        "No strong signals; deferring to upstream priority"
+      ],
+      "domain_overrides": {
+        "final_priority": "LOW",
+        "confidence": 0.56,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "No strong signals; deferring to upstream priority"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": false,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    },
+    {
+      "sentence": "See: [ When launching Karaf 4.3.6 with Java 17 the following warning currently shows: {code:java} WARNING: A terminally deprecated method in java.lang.System has been called WARNING: System::setSecurityManager has been called by org.eclipse.osgi.internal.framework.SystemBundleActivator (file:/home/wouter/openhab/runtime/system/org/eclipse/platform/org.eclipse.osgi/3.16.300/org.eclipse.osgi-3.16.300.jar) WARNING: Please consider reporting this to the maintainers of org.eclipse.osgi.internal.framework.SystemBundleActivator WARNING: System::setSecurityManager will be removed in a future release {code}.",
+      "v1_priority": "LOW",
+      "fixed_priority": "MEDIUM",
+      "layer1_score": 4,
+      "v1_reasons": [
+        "High importance due to mandatory requirement ('will') (+1)",
+        "Highly requested feature ('Karaf 4.3.6' mentioned 3x) (+3)"
+      ],
+      "fixed_reasons": [
+        "High importance due to mandatory requirement ('will') (+1)",
+        "Highly requested feature ('Karaf 4.3.6' mentioned 3x) (+3)"
+      ],
+      "domain_overrides": {
+        "final_priority": "MEDIUM",
+        "confidence": 0.84,
+        "override": false,
+        "agreement_with_previous_layers": true,
+        "reason": [
+          "Failure/blocking scenario: 'Security'",
+          "Weak/optional language: 'consider'"
+        ],
+        "signals_detected": {
+          "business_critical": false,
+          "urgency": true,
+          "mandatory_language": false,
+          "high_user_impact": false,
+          "cosmetic": false
+        }
+      }
+    }
+  ]
+}

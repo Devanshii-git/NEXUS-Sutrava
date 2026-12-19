@@ -1,0 +1,70 @@
+sentence,label,category,source
+Not tested any other 4.3 versions.,0,status_note,karaf_disjoint_author_reviewed
+Until 11.0.12 it was working fine.,0,status_note,karaf_disjoint_author_reviewed
+I pushed fixed images.,0,commit_status,karaf_disjoint_author_reviewed
+I use Oracle JDK 11.0.13.,0,env_metadata,karaf_disjoint_author_reviewed
+I just tried with Karaf 4.5.0-SNAPSHOT (built on main ).,0,test_status,karaf_disjoint_author_reviewed
+"I just tried on Karaf 4.4.0-SNAPSHOT, and not exception in the log.",0,test_status,karaf_disjoint_author_reviewed
+"Tested with Karaf 4.3.5/JDK11, no problem, no exception in the log.",0,test_status,karaf_disjoint_author_reviewed
+I did only pure HTTP proxy.,0,user_reply,karaf_disjoint_author_reviewed
+"4.2.10, 4.2.11 and 4.3.0 AFAIR.",0,version_list,karaf_disjoint_author_reviewed
+Issue(s): 1.,0,metadata_fragment,karaf_disjoint_author_reviewed
+I will include in a 4.4.9.,0,release_status,karaf_disjoint_author_reviewed
+"Hi, I have installed Apache karaf 4.4.6 .",0,greeting_env,karaf_disjoint_author_reviewed
+I'm closing this Jira as it works for me on Karaf 4.4.5-SNAPSHOT.,0,closure_status,karaf_disjoint_author_reviewed
+Hi I just checked with the JpaExample from Karaf 4.2.x and it works without problem.,0,test_status,karaf_disjoint_author_reviewed
+"Hi [vassilz], Yes, this question should be sent to mailinglist.",0,forum_logistics,karaf_disjoint_author_reviewed
+"Hi [vassilz], To be able to post directly on nabble forum, you need to register first.",0,forum_logistics,karaf_disjoint_author_reviewed
+And your reply will be availble from nabble forum as well.,0,forum_logistics,karaf_disjoint_author_reviewed
+FYI: it's what we had before but we changed that as Jetty and servlet api is provided by Pax Web.,0,fyi_context,karaf_disjoint_author_reviewed
+I tried to log:set TRACE but it still gives no further information.,0,troubleshooting_note,karaf_disjoint_author_reviewed
+Can you share the pom.xml you are using to create the distribution ?,0,question,karaf_disjoint_author_reviewed
+Does it mean that it worked with Karaf 4.2.9 ?,0,question,karaf_disjoint_author_reviewed
+We also cannot find any related issues or releases?,0,question,karaf_disjoint_author_reviewed
+"This issue is set to Done but there is no ""fix version""?",0,question,karaf_disjoint_author_reviewed
+See: Question: When the upgrade is available in Karaf?,0,question,karaf_disjoint_author_reviewed
+"On which version ,the log thread has been fixed?",0,question,karaf_disjoint_author_reviewed
+Should REST and WAB contexts be adjusted in order to work together ?,0,question,karaf_disjoint_author_reviewed
+I can confirm that the login with ecdsa keys is possible with Karaf 4.4.5 Thanks.,0,confirmation_thanks,karaf_disjoint_author_reviewed
+"[jbonofre] I pushed it to docker hub, you might pull it like (named it karaf instead of test).",0,docker_chatter,karaf_disjoint_author_reviewed
+"[jbonofre] This issue is not resolved, pull request was closed without merging.",0,pr_status,karaf_disjoint_author_reviewed
+"assemblies/features/framework/src/main/feature/feature.xml: <bundle start-level=""12"">mvn:org.apache.felix/org.apache.felix.fileinstall/${felix.fileinstall.version}</bundle> <!",0,xml_code_snippet,karaf_disjoint_author_reviewed
+"shell/ssh/src/main/java/org/apache/karaf/shell/ssh/ShellFactoryImpl.java: for (Map.Entry<String, String> e : environment.getEnv().entrySet()) { shell.put(e.getKey(), e.getValue()); } + shell.put(Subject.class.getName(), subject); Review Comment: Is it not potentially a security ""issue"" ?",0,java_code_snippet,karaf_disjoint_author_reviewed
+o.a.k.management.internal.Activator.doStart 195 - Can't init JMXConnectorServer: sun/rmi/registry/RegistryImpl The above error log comes at the start of the karaf container.,0,raw_log_line,karaf_disjoint_author_reviewed
+@jbonofre would you please go ahead and merge to main and 4.4.x branch once the tests pass?,0,merge_ping,karaf_disjoint_author_reviewed
+I recommend 4.2.11 as we also did couple of fixes in log: shell commands.,0,advice_chatter,karaf_disjoint_author_reviewed
+Upgrade to CXF 3.6.5.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to CXF 3.5.5.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to OSGi R8.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Felix SCR 2.2.12.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Felix WebConsole 4.7.0.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Felix Framework 7.0.4.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Add support for JDK 20.,1,feature_req,karaf_disjoint_author_reviewed
+We should update target to v4.4.9.,1,task_req,karaf_disjoint_author_reviewed
+The default should be at least 2.,1,config_req,karaf_disjoint_author_reviewed
+Remove karaf.specs.,1,task_req,karaf_disjoint_author_reviewed
+Upgrade to Apache POM 28.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to maven wagon 3.5.2.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Pax Logging 1.11.12.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Pax URL 2.6.16.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to commons-lang3 3.14.0.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to commons-logging 1.3.4.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to commons-io 2.10.0.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Spring 5.3.6.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Spring Security 5.6.1.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Aries SpiFly 1.3.5.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to prometheus 0.11.0.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to ActiveMQ 5.17.3.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Jetty 10 and Pax Web 9.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to Pax Web 8.0.30.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to jline 3.21.0.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to jansi 2.4.2.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Support for WebSocket proxy.,1,feature_req,karaf_disjoint_author_reviewed
+remove non-reproducible timestamp.,1,task_req,karaf_disjoint_author_reviewed
+Enable/disable log:tail command.,1,feature_req,karaf_disjoint_author_reviewed
+"Hello, We need to make log:tail parametrized .Using some config ,we can enable or disable it .",1,feature_req,karaf_disjoint_author_reviewed
+Karaf client idle timeout doesn't work if longer than 60s (default for heart beat).,1,bug_req,karaf_disjoint_author_reviewed
+Hibernate Core 5.4.32.Final issue resulting in no database connection.,1,bug_req,karaf_disjoint_author_reviewed
+jdk.net package is not exposed.,1,bug_req,karaf_disjoint_author_reviewed
+Upgrade to lucene 9.5.0.,1,dep_upgrade,karaf_disjoint_author_reviewed
+Upgrade to easymock 5.4.0.,1,dep_upgrade,karaf_disjoint_author_reviewed

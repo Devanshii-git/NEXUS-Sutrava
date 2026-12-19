@@ -7,7 +7,7 @@ import time
 
 def run_llm_baseline(
     test_csv="data/requirement_classification/test.csv",
-    output_file="gpt_baseline_results.json"
+    output_file="gemini_baseline_results.json"
 ):
     print("Starting LLM Baseline Evaluation...")
     if not os.path.exists(test_csv):
@@ -97,10 +97,20 @@ Sentence: "{sentence}"
     print(f"F1 Score:  {f1:.4f}")
 
     # Save results and exact prompt for the paper
+    prompt_template = (
+        "You are an expert software engineer.\n"
+        "Determine if the following sentence describes a software requirement (functional or non-functional).\n"
+        'Answer ONLY with "YES" if it is a requirement, or "NO" if it is not. Do not include any other text.\n'
+        'Sentence: "<SENTENCE>"\n'
+    )
     results = {
         "model": model_name,
         "dataset_size": len(true_labels),
-        "prompt_used": prompt,
+        "prompt_template": prompt_template,
+        "predictions": [
+            {"sentence": s, "true_label": int(t), "pred_label": int(p)}
+            for s, t, p in zip(df["sentence"], true_labels, pred_labels)
+        ],
         "metrics": {
             "accuracy": acc,
             "precision": prec,

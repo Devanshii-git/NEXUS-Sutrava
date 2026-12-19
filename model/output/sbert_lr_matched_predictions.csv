@@ -1,0 +1,101 @@
+sentence,true_label,distilbert_pred,train60_sbert_lr_pred,train60_sbert_lr_prob,train48_sbert_lr_pred,train48_sbert_lr_prob
+The system shall send a confirmation email after registration.,1,1,1,0.70808774,1,0.6880474
+Hope you are doing well.,0,0,0,0.27939942,0,0.32471946
+Users must be able to change their profile picture.,1,1,1,0.70003176,1,0.68713766
+See the attached meeting minutes.,0,0,0,0.4071405,0,0.42623186
+The platform should support dark mode.,1,1,1,0.65597457,1,0.643496
+Can we reschedule the call?,0,0,0,0.35005054,0,0.38083184
+API responses must include pagination metadata.,1,1,1,0.6179761,1,0.60667133
+Happy birthday!,0,0,0,0.29314214,0,0.3230825
+The application must validate email format on signup.,1,1,1,0.7394569,1,0.7249535
+I will be late today.,0,0,0,0.22800994,0,0.25450256
+Users should be able to bookmark favorite items.,1,1,1,0.6536905,1,0.63667065
+Please share the drive link.,0,0,0,0.40146154,0,0.4558601
+The system must generate monthly usage reports.,1,1,1,0.80716753,1,0.7622602
+Let's discuss this offline.,0,0,0,0.34088027,0,0.3781663
+Password complexity rules must be enforced.,1,1,1,0.7532446,1,0.729509
+The printer is out of paper.,0,1,0,0.35771897,0,0.34641457
+The system should support bulk data import via CSV.,1,1,1,0.68258333,1,0.66584706
+Anyone up for coffee?,0,0,0,0.22296198,0,0.25756082
+Real-time collaboration features must be available in the editor.,1,1,1,0.6438967,1,0.6203746
+Reminder to submit your hours.,0,0,0,0.3311248,0,0.35588187
+Let's catch up over the phone.,0,0,0,0.27179202,0,0.32377192
+The weather has been really nice lately.,0,0,0,0.2656953,0,0.28657657
+I forgot my umbrella at the office.,0,0,0,0.2362419,0,0.25989303
+I think I left my charger at your place.,0,0,0,0.3034471,0,0.33129248
+The traffic this morning was awful.,0,0,0,0.31141368,0,0.3321528
+Can we push our meeting to next week?,0,0,0,0.27901617,0,0.2980503
+Tooling does not honor no snapshot updates flags,1,1,1,0.55220884,1,0.54249036
+global autoRefresh logic does not work as expected,1,1,1,0.563895,1,0.56203866
+Use modular OSGi dependencies,1,1,1,0.6050267,1,0.59038174
+Run with embedded JVM if present,1,1,1,0.537502,1,0.5263517
+StringIndexOutOfBoundsException in ShellTable,1,1,0,0.4609939,0,0.4867937
+Documentation to add headers to the wrap deployer missing escape character,1,1,0,0.43398738,0,0.43378907
+Let's grab a coffee before the meeting.,0,0,0,0.24007812,0,0.256611
+Add feature:list-bundle command,1,1,0,0.42272705,0,0.42837182
+Just checking in to see how you're doing.,0,0,0,0.30493954,0,0.33330494
+Update Active MQ in version 4.2.3,1,1,1,0.5414454,1,0.55858076
+shell:alias command not found in Apache Karaf 4.4.1,1,1,0,0.4115033,0,0.419663
+"When rmiServerHost is 127.0.0.1, RMIServerImpl_Stub still uses hostname's IP",1,1,1,0.50382954,1,0.51127815
+I'm thinking about repainting the living room.,0,0,0,0.37742224,0,0.3984255
+Karaf client often hangs when executing multiple operations from the command line,1,1,1,0.61428237,1,0.60472566
+"Sorry, I missed your call earlier.",0,0,0,0.23447731,0,0.28630766
+My flight got delayed by two hours.,0,0,0,0.38233358,0,0.4124974
+Congrats on the new job!,0,0,0,0.31351772,0,0.34156892
+Upgrade maven-enforcer-plugin to 3.4.1,1,1,1,0.54758567,1,0.5236938
+Create feature for Spring Security 5.7.3,1,1,1,0.69268316,1,0.6495989
+How to get any configuration within the job context of a org.apache.karaf.scheduler.Job,1,1,0,0.47792003,0,0.44459736
+Let's grab lunch sometime this week.,0,0,0,0.1994486,0,0.21985869
+Thanks again for the ride yesterday.,0,0,0,0.2702459,0,0.3290364
+Add () notation to include feature in stage phase of boot features,1,1,0,0.43612164,0,0.43865976
+Assembly Mojo parameter translatedUrls is unusable,1,1,0,0.48416522,0,0.49397603
+Upgrade to Felix FileInstall 3.7.2,1,1,0,0.48987147,1,0.50433266
+Upgrade to Pax Web 7.3.25,1,1,0,0.4884702,0,0.4974231
+Karaf file monitoring doesn't seem to work inside a docker container,1,1,1,0.59410626,1,0.56090754
+Upgrade to Hibernate 5.6.7.Final,1,0,0,0.4913988,1,0.5092946
+bin/client fails with SSHD IllegalArgumentException,1,1,0,0.4896817,0,0.48927352
+The garden is finally starting to bloom.,0,0,0,0.33462498,0,0.36029908
+Karaf does not stop when stop command issued,1,1,1,0.57787037,1,0.5623733
+Have a safe drive home.,0,0,0,0.3966283,0,0.4128408
+The new cafe downtown has amazing pastries.,0,0,0,0.39294967,0,0.3927217
+The kids had a great time at the park.,0,0,0,0.3653943,0,0.3643307
+Hope you feel better soon.,0,0,0,0.34520712,0,0.38334337
+InstanceTest should use random generated instance name,1,1,0,0.44032422,0,0.4497804
+Console should use karaf.history instead of karaf41.history file name,1,1,1,0.51079714,0,0.4929992
+Are we still on for dinner tonight?,0,0,0,0.18617657,0,0.22304688
+Docker image apache/karaf:4.3.8 improperly built,1,1,0,0.46257555,0,0.46683434
+Upgrade to Felix WebConsole 4.6.2,1,1,0,0.49073106,1,0.5195711
+JDK11+: we should use full lib path when patch-module,1,1,0,0.46826297,0,0.4695412
+I can't believe how fast this year is going.,0,0,0,0.37106684,0,0.38919574
+Great seeing you at the reunion.,0,0,0,0.2170918,0,0.24626122
+Karaf 4.3.1 Security Manager Log errors,1,1,1,0.6736192,1,0.6410167
+I'll send you the photos later tonight.,0,0,0,0.23590557,0,0.27865577
+It was so good catching up with you.,0,0,0,0.2996231,0,0.3333628
+The neighbors are having a barbecue this weekend.,0,0,0,0.3116595,0,0.30515
+Completer should get a reference to the command with setted values,1,1,0,0.39056113,0,0.39330843
+I'll be out of office on Friday.,0,0,0,0.16664337,0,0.19020629
+Thanks for the birthday wishes everyone.,0,0,0,0.30439675,0,0.3466956
+I'll swing by after my appointment.,0,0,0,0.25094327,0,0.29194152
+Let me know if you need anything.,0,0,0,0.3256486,0,0.36825562
+Upgrade to easymock 5.0.1,1,1,0,0.48331457,0,0.49593714
+ref in marshal element not allowed,1,1,0,0.45742953,0,0.45530567
+Looking forward to the weekend.,0,0,0,0.16595814,0,0.1876335
+Upgrade to Pax Web 7.3.29 / Jetty 9.4.52,1,1,0,0.4909321,0,0.49664205
+Upgrade to maven-dependency-tree 3.2.1,1,1,0,0.42788887,0,0.43879983
+Upgrade to dropwizard 4.2.7,1,1,0,0.4925859,1,0.5010854
+KARAF-6887 Dropped support for JAVA_MAX_MEM,1,1,1,0.5579576,1,0.55314016
+The concert tickets sold out fast.,0,0,0,0.39567024,0,0.4136937
+JsonConfigInstaller is continuously updating configurations,1,1,1,0.57537425,1,0.5829106
+The bakery down the street smells amazing.,0,0,0,0.3882954,0,0.41105855
+Remove unsupported jre.properties,1,1,0,0.49306676,0,0.48877463
+Can you forward me that email?,0,0,0,0.34466928,0,0.4027309
+Upgrade to Pax JDBC 1.5.4,1,1,0,0.47311398,0,0.48173103
+The movie was better than I expected.,0,0,0,0.31238788,0,0.33764288
+Add jdk19 section in jre.properties,1,1,0,0.47198132,0,0.4594413
+Did you catch the game last night?,0,0,0,0.2591732,0,0.27718452
+I need to pick up some groceries after work.,0,0,0,0.37692785,0,0.37324736
+Add configuration option to expire LDAP cache entries,1,1,1,0.6743397,1,0.65737104
+Thanks so much for your help earlier.,0,0,0,0.35942075,0,0.40371156
+Do you want coffee or tea?,0,0,0,0.29867336,0,0.31652966
+Let's plan a trip for the holidays.,0,0,0,0.22322814,0,0.237274
+Hope your trip goes smoothly.,0,0,0,0.25610417,0,0.29397386

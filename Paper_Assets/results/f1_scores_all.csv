@@ -1,0 +1,15 @@
+task,model_or_setting,protocol,n_samples,metric,score,sd,ci95_or_note
+Requirement Classification,DistilBERT (48/12 internal split; single test),Held-out test eval (seed=42),100,Binary F1,0.98,,Acc=0.9800 (95% Wilson CI: 0.9300-0.9945); AUC=0.9928
+Requirement Classification,TF-IDF + Multinomial NB,5-fold CV on test set (seed=42),100,Binary F1 (mean±SD),0.8151,0.1468,McNemar vs DistilBERT p=0.0023
+Requirement Classification,Gemini 3.1 Flash Lite (zero-shot),Zero-shot inference,100,Binary F1,0.7952,,"Prec=1.0000, Rec=0.6600, Acc=0.8300"
+Requirement Classification,TF-IDF + Logistic Regression,5-fold CV on test set (seed=42),100,Binary F1 (mean±SD),0.8068,0.1581,Identical OOF predictions to LinearSVC
+Requirement Classification,TF-IDF + LinearSVC,5-fold CV on test set (seed=42),100,Binary F1 (mean±SD),0.8068,0.1581,Identical OOF predictions to LogReg
+"NER (7,500-Step, n=5 Seeds)","Unrepaired Merged 5,472 — Full test.spacy","5 seeds {42,123,7,100,2024}; 84.5% synthetic",592,Micro Span F1,0.9903,0.0033,Macro class avg=0.9906
+"NER (7,500-Step, n=5 Seeds)","Repaired Merged 5,472 — Full test.spacy","5 seeds {42,123,7,100,2024}; 84.5% synthetic",592,Micro Span F1,0.9898,0.0028,"Macro class avg=0.9902 (all 5/5 converged, patience=0)"
+"NER (7,500-Step, n=5 Seeds)","Clean 4,722 — Full test.spacy","5 seeds {42,123,7,100,2024}; 84.5% synthetic",592,Micro Span F1,0.9895,0.0034,Macro class avg=0.9899
+NER (Non-Synthetic Subset),"Unrepaired Merged 5,472 — Real/Formal Subset",5 seeds; 0% synthetic (formal+PURE),92,Micro Span F1,0.8639,0.0459,Pure non-synthetic subset of test.spacy
+NER (Non-Synthetic Subset),"Repaired Merged 5,472 — Real/Formal Subset",5 seeds; 0% synthetic (formal+PURE),92,Micro Span F1,0.8564,0.0389,Pure non-synthetic subset of test.spacy (all 5/5 converged)
+NER (Non-Synthetic Subset),"Clean 4,722 — Real/Formal Subset",5 seeds; 0% synthetic (formal+PURE),92,Micro Span F1,0.8528,0.0484,Pure non-synthetic subset of test.spacy
+NER (Apache Karaf OOD),"Unrepaired Merged 5,472 — Karaf Jira OOD",5 seeds; author-annotated Jira,120,Micro Span F1,0.3279,0.1162,Highest Karaf OOD transfer (+250 noisy without repaired templates)
+NER (Apache Karaf OOD),"Repaired Merged 5,472 — Karaf Jira OOD",5 seeds; author-annotated Jira,120,Micro Span F1,0.2897,0.0992,Zero-shot transfer onto historical-206 Jira OOD sample (all 5/5 converged)
+NER (Apache Karaf OOD),"Clean 4,722 — Karaf Jira OOD",5 seeds; author-annotated Jira,120,Micro Span F1,0.2365,0.0501,Zero-shot transfer onto raw Jira comments

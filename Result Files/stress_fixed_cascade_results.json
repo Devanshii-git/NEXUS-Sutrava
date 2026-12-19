@@ -1,0 +1,1071 @@
+{
+  "metadata": {
+    "title": "Software Requirements Specification",
+    "generated_at": "2026-12-10T19:22:04.730264",
+    "total_requirements": 18,
+    "total_clusters": 18
+  },
+  "requirement_groups": [
+    {
+      "group_id": "REQ-005",
+      "group_name": "Stress-4",
+      "priority": "HIGH",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-4' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: HIGH.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #5 in production before release.",
+          "confidence": 0,
+          "priority": "HIGH",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #5 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-006",
+      "group_name": "Stress-5",
+      "priority": "HIGH",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-5' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: HIGH.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #6 in production before release.",
+          "confidence": 0,
+          "priority": "HIGH",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #6 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-007",
+      "group_name": "Stress-6",
+      "priority": "HIGH",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-6' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: HIGH.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #7 in production before release.",
+          "confidence": 0,
+          "priority": "HIGH",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #7 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-008",
+      "group_name": "Stress-7",
+      "priority": "HIGH",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-7' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: HIGH.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #8 in production before release.",
+          "confidence": 0,
+          "priority": "HIGH",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #8 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-009",
+      "group_name": "Stress-8",
+      "priority": "HIGH",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-8' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: HIGH.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #9 in production before release.",
+          "confidence": 0,
+          "priority": "HIGH",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #9 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-001",
+      "group_name": "Stress-0",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-0' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #1 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #1 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-002",
+      "group_name": "Stress-1",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-1' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #2 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #2 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-003",
+      "group_name": "Stress-2",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-2' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #3 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #3 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-004",
+      "group_name": "Stress-3",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-3' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #4 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #4 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-010",
+      "group_name": "Stress-9",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-9' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #10 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #10 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-011",
+      "group_name": "Stress-10",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-10' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #11 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #11 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-012",
+      "group_name": "Stress-11",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-11' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "As an admin, I urgently need critical authentication service fix #12 in production before release.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "Elevated priority due to urgency keyword: 'urgent' (+3)",
+            "High importance due to mandatory requirement ('need') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: authentication; Urgency signal: 'critical'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.98,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: authentication",
+              "Urgency signal: 'critical'",
+              "Moderate mandatory language: 'need'",
+              "Sanity check: urgent + business-critical combination should be HIGH priority",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": true,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "As an admin, I urgently need critical authentication service fix #12 in production before release."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-013",
+      "group_name": "Stress-12",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-12' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "System must export billing report #1 within 2 seconds.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "High business value detected: 'billing' (+3)",
+            "High importance due to mandatory requirement ('must') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: billing; Strong mandatory language: 'must'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.97,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: billing",
+              "Strong mandatory language: 'must'",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": false,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "System must export billing report #1 within 2 seconds."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-014",
+      "group_name": "Stress-13",
+      "priority": "MEDIUM",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-13' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: MEDIUM.",
+      "requirements": [
+        {
+          "sentence": "System must export billing report #2 within 2 seconds.",
+          "confidence": 0,
+          "priority": "MEDIUM",
+          "priority_score": 4,
+          "priority_reasons": [
+            "High business value detected: 'billing' (+3)",
+            "High importance due to mandatory requirement ('must') (+1)",
+            "Arbitration override to HIGH: Business-critical feature: billing; Strong mandatory language: 'must'",
+            "Demoted to MEDIUM by post-arbitration batch distribution guard (cap 30% HIGH)"
+          ],
+          "domain_overrides": {
+            "final_priority": "HIGH",
+            "confidence": 0.97,
+            "override": true,
+            "agreement_with_previous_layers": false,
+            "reason": [
+              "Business-critical feature: billing",
+              "Strong mandatory language: 'must'",
+              "Semantic layer said 'MEDIUM' but final arbitration overrides to 'HIGH'"
+            ],
+            "signals_detected": {
+              "business_critical": true,
+              "urgency": false,
+              "mandatory_language": true,
+              "high_user_impact": false,
+              "cosmetic": false
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "System must export billing report #2 within 2 seconds."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-015",
+      "group_name": "Stress-14",
+      "priority": "LOW",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-14' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: LOW.",
+      "requirements": [
+        {
+          "sentence": "Add minor dark mode theme option #1.",
+          "confidence": 0,
+          "priority": "LOW",
+          "priority_score": -2,
+          "priority_reasons": [
+            "Cosmetic/minor classification: 'minor' (-2)"
+          ],
+          "domain_overrides": {
+            "final_priority": "LOW",
+            "confidence": 0.82,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Cosmetic/trivial change: 'dark mode'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": false,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": true
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "Add minor dark mode theme option #1."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-016",
+      "group_name": "Stress-15",
+      "priority": "LOW",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-15' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: LOW.",
+      "requirements": [
+        {
+          "sentence": "Add minor dark mode theme option #2.",
+          "confidence": 0,
+          "priority": "LOW",
+          "priority_score": -2,
+          "priority_reasons": [
+            "Cosmetic/minor classification: 'minor' (-2)"
+          ],
+          "domain_overrides": {
+            "final_priority": "LOW",
+            "confidence": 0.82,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Cosmetic/trivial change: 'dark mode'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": false,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": true
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "Add minor dark mode theme option #2."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-017",
+      "group_name": "Stress-16",
+      "priority": "LOW",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-16' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: LOW.",
+      "requirements": [
+        {
+          "sentence": "Add minor dark mode theme option #3.",
+          "confidence": 0,
+          "priority": "LOW",
+          "priority_score": -2,
+          "priority_reasons": [
+            "Cosmetic/minor classification: 'minor' (-2)"
+          ],
+          "domain_overrides": {
+            "final_priority": "LOW",
+            "confidence": 0.82,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Cosmetic/trivial change: 'dark mode'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": false,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": true
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "Add minor dark mode theme option #3."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "REQ-018",
+      "group_name": "Stress-17",
+      "priority": "LOW",
+      "summary": "",
+      "silhouette_score": null,
+      "explanation": "Cluster 'Stress-17' contains 1 requirement(s) grouped by semantic similarity. Cluster priority: LOW.",
+      "requirements": [
+        {
+          "sentence": "Add minor dark mode theme option #4.",
+          "confidence": 0,
+          "priority": "LOW",
+          "priority_score": -2,
+          "priority_reasons": [
+            "Cosmetic/minor classification: 'minor' (-2)"
+          ],
+          "domain_overrides": {
+            "final_priority": "LOW",
+            "confidence": 0.82,
+            "override": false,
+            "agreement_with_previous_layers": true,
+            "reason": [
+              "Cosmetic/trivial change: 'dark mode'"
+            ],
+            "signals_detected": {
+              "business_critical": false,
+              "urgency": false,
+              "mandatory_language": false,
+              "high_user_impact": false,
+              "cosmetic": true
+            }
+          },
+          "requirement_type": "functional",
+          "structured": {
+            "actor": null,
+            "action": null,
+            "feature": null,
+            "all_features": [],
+            "quality_attribute": null,
+            "constraints": [],
+            "priority_indicator": null,
+            "canonical_statement": "Add minor dark mode theme option #4."
+          },
+          "entities": {
+            "actors": [],
+            "actions": [],
+            "features": [],
+            "quality_attributes": [],
+            "constraints": [],
+            "priority_indicators": []
+          }
+        }
+      ]
+    }
+  ]
+}

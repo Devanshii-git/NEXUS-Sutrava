@@ -57,6 +57,7 @@ class OutputGenerator:
                     "priority": req.get("priority", "LOW"),
                     "priority_score": req.get("priority_score", 0),
                     "priority_reasons": req.get("priority_reasons", []),
+                    "domain_overrides": req.get("final_arbitration", {}),
                     "requirement_type": structured.get("requirement_type", "unknown"),
                     "structured": {
                         "actor": structured.get("actor"),
@@ -192,7 +193,7 @@ class OutputGenerator:
                 req_pri = req.get("priority", "LOW")
                 reasons = req.get("priority_reasons", [])
                 conf = req.get("confidence", 0)
-                lines.append(f"**Priority: {req_pri}** | Confidence: {conf:.1%}")
+                lines.append(f"**Priority: {req_pri}** | Uncalibrated Classifier Score: {conf:.4f}")
                 if reasons:
                     for reason in reasons:
                         lines.append(f"  - {reason}")
@@ -201,15 +202,15 @@ class OutputGenerator:
             lines.append("---")
             lines.append("")
 
-        # Limitations & Future Scope
-        lines.append("## Limitations & Future Improvements")
+        # Limitations & Operational Scope
+        lines.append("## Limitations & Operational Scope")
         lines.append("")
-        lines.append("While the current pipeline demonstrates a functional end-to-end AI Requirements Engineering system, there are several avenues for future enhancement:")
+        lines.append("While SUTRAVA outputs structured, clustered, and prioritised drafts, the following operational boundaries apply:")
         lines.append("")
-        lines.append("- **Clustering Algorithms:** The current Agglomerative approach works well for small datasets. For larger corpora, transitioning to **BERTopic** would provide dynamic, topic-aware groupings.")
-        lines.append("- **NER Accuracy:** The Named Entity Recognition model is currently trained on a highly restricted dataset. Expanding this dataset with diverse domain-specific requirements will dramatically improve boundary detection and recall.")
-        lines.append("- **Real-time Integration:** The system currently processes static text chunks. Future iterations should integrate with **Jira, Slack, or Trello APIs** to pull requirements dynamically and log structured outputs directly into project management tools.")
-        lines.append("- **Advanced Prioritization:** Currently, prioritization is driven by a rule-based multi-signal engine. Transitioning to a **learning-based model** (e.g., fine-tuning a transformer on historical project priority data) would yield more nuanced and context-aware scoring.")
+        lines.append("- **Clustering Behaviour:** Uses Sentence-BERT embeddings with UMAP dimensionality reduction and HDBSCAN density clustering (noise points `-1` are promoted to singleton groups). Dense groups may exhibit mixed topical purity when shared technical terms co-occur.")
+        lines.append("- **NER Domain Shift:** Model performance is strong on in-distribution templates but degrades on out-of-distribution issue-tracker jargon, package paths, and stack traces; empty canonical stubs (`The system shall.`) require analyst review.")
+        lines.append("- **Ingestion Scope:** Architectural OAuth2 REST connectors exist for Jira, Slack, and JSON payloads via MongoDB persistence, while empirical validation covers annotated conversational corpora and public Apache Karaf Jira issues.")
+        lines.append("- **Prioritisation Governance:** Deterministic 3-layer cascade (10-signal heuristic scoring, unified semantic arbitration, and post-arbitration 30% HIGH batch guard with optional uninvoked LLM audit hook). Priority labels are triage drafts and not substitutes for practitioner judgement.")
         lines.append("")
         lines.append("---")
         lines.append("")
@@ -274,7 +275,7 @@ class OutputGenerator:
                 req_pri = req.get("priority", "LOW")
                 score = req.get("priority_score", 0)
                 conf = req.get("confidence", 0)
-                print(f"{prefix}    Priority: {req_pri} (score: {score}) | Confidence: {conf:.1%}")
+                print(f"{prefix}    Priority: {req_pri} (score: {score}) | Uncalibrated Classifier Score: {conf:.4f}")
 
                 # Show priority reasons
                 reasons = req.get("priority_reasons", [])

@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+Not Requirement,0.98,0.98,0.98,50.0
+Requirement,0.98,0.98,0.98,50.0
+accuracy,0.98,0.98,0.98,0.98
+macro avg,0.98,0.98,0.98,100.0
+weighted avg,0.98,0.98,0.98,100.0
